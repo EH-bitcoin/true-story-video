@@ -2,11 +2,21 @@
 
 Turn a primary source into a short documentary with an AI agent. The skill gives the editor a question to open on, a detail the viewer can inspect, and a way to check the exported film.
 
-[Play the demo](https://eh-bitcoin.github.io/true-story-video/) · [Download the skill](https://github.com/EH-bitcoin/true-story-video/releases/latest/download/true-story-video.zip) · [Agent instructions](skills/true-story-video/SKILL.md) · [中文说明](README.zh-CN.md)
+[Finished films](https://eh-bitcoin.github.io/true-story-video/#films) · [Play the logbook demo](https://eh-bitcoin.github.io/true-story-video/) · [Download the skill](https://github.com/EH-bitcoin/true-story-video/releases/latest/download/true-story-video.zip) · [Agent instructions](skills/true-story-video/SKILL.md) · [中文说明](README.zh-CN.md)
 
 [![Three frames from the Harvard Mark II logbook film. A handwritten 15:45 entry leads to a moth taped to the page.](docs/media/logbook.gif)](https://eh-bitcoin.github.io/true-story-video/)
 
 **Can you find the bug?** In 1947, the Harvard Mark II team taped a moth into its logbook. The twelve-second film gives you the page, a clue and time to find the insect. The word *bug* was already in use for machine faults. [Watch the MP4](examples/logbook/film.mp4?raw=true) · [Download this film’s edit pack](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.1.0/logbook-edit-pack.zip) · [Original record and image rights](examples/logbook/SOURCE.md)
+
+## Finished films
+
+Open a title to watch or download the original film. All three have Mandarin narration and optional English subtitles.
+
+| Film | Runtime | What to look for |
+| --- | --- | --- |
+| [A strange signal at Parkes — B cut, corrected audio](https://eh-bitcoin.github.io/true-story-video/#parkes) | 85.1 s | A lunchtime pattern leads from the radio telescope to a kitchen experiment. [Sources and credits](examples/parkes/SOURCE.md) |
+| [DART’s last transmission — relaxed cut](https://eh-bitcoin.github.io/true-story-video/#dart) | 61.6 s | A strip of rock along the top edge is all that reached Earth from the last exposure. [Sources and credits](examples/dart/SOURCE.md) |
+| [Who moved the rocks in Death Valley?](https://eh-bitcoin.github.io/true-story-video/#death-valley) | 46.7 s | Four field photographs and GPS records show the stones in motion on Racetrack Playa. [Sources and credits](examples/death-valley/SOURCE.md) |
 
 ## Make your first short
 
@@ -52,4 +62,4 @@ A second worked example follows a radio telescope signal back to a kitchen. Its 
 
 Found a public archive with a detail that changes the story? Open an issue with the primary link, the exact detail and a note on which image or recording an editor can use. Bug reports are welcome with a small reproducible clip or its media properties. [How to contribute](CONTRIBUTING.md)
 
-The original instructions, code and editorial graphics are distributed under the MIT license. The archival photograph has its own provenance and rights statement. The demo page uses Instrument Serif under the SIL Open Font License. [MIT license](LICENSE) · [Archival image credit](examples/logbook/SOURCE.md) · [Font license](docs/media/fonts/OFL.txt)
+The original instructions, code and editorial graphics are distributed under the MIT license. Each film’s source notes identify its third-party images, data and reuse terms. The demo page uses Instrument Serif under the SIL Open Font License. [MIT license](LICENSE) · [Logbook image credit](examples/logbook/SOURCE.md) · [Font license](docs/media/fonts/OFL.txt)

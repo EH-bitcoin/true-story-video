@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>True Story Video · Find the bug</title>
-  <meta name="description" content="Watch a twelve-second documentary made from a Harvard logbook, then use the open agent skill to make a short from your own primary source.">
+  <title>True Story Video · Documentary showcase</title>
+  <meta name="description" content="Watch short documentaries about a Harvard logbook, a radio signal at Parkes, DART’s last image and Death Valley’s moving rocks. Explore the records behind each film.">
   <meta property="og:title" content="True Story Video">
-  <meta property="og:description" content="A documentary agent skill, demonstrated with the moth in a 1947 computer logbook.">
+  <meta property="og:description" content="Four short documentaries and the primary records behind them.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://eh-bitcoin.github.io/true-story-video/">
   <meta property="og:image" content="https://eh-bitcoin.github.io/true-story-video/docs/media/social-preview.jpg">
@@ -22,6 +22,7 @@
   <header class="topbar">
     <a class="name" href="./">True Story Video</a>
     <nav aria-label="Project and language">
+      <a href="#films"><span class="en">Films</span><span class="zh">成品展示</span></a>
       <a href="https://github.com/EH-bitcoin/true-story-video">GitHub <span aria-hidden="true">↗</span></a>
       <a class="en" lang="zh-CN" href="?lang=zh">中文</a><a class="zh" lang="en" href="./">English</a>
     </nav>
@@ -54,11 +55,61 @@
         <span id="copy-status" class="sr" aria-live="polite"></span>
       </section>
     </div>
+    <section class="films" id="films" aria-labelledby="films-heading">
+      <header class="films-heading">
+        <h2 id="films-heading"><span class="en">Finished films</span><span class="zh">成品展示</span></h2>
+        <p><span class="en">Mandarin narration · English subtitles available</span><span class="zh">普通话旁白 · 可选英文字幕</span></p>
+      </header>
+      <div class="film-grid">
+        <article class="film-card" id="parkes">
+          <h3 id="parkes-title"><span class="en">A strange signal at Parkes</span><span class="zh">天文台的怪信号</span></h3>
+          <p class="film-meta"><span class="en">85.1 s · B cut, corrected audio</span><span class="zh">85.1 秒 · B 版音轨校正版</span></p>
+          <video controls playsinline preload="none" width="1080" height="1920" poster="examples/parkes/poster.jpg" aria-labelledby="parkes-title">
+            <source src="examples/parkes/film.mp4" type="video/mp4">
+            <track kind="subtitles" srclang="en" label="English" src="examples/parkes/en.vtt">
+            <a href="examples/parkes/film.mp4">MP4</a>
+          </video>
+          <p class="film-note"><span class="en">Why did a radio telescope keep picking up a pulse around lunchtime?</span><span class="zh">为什么这架射电望远镜总在午饭前后收到怪脉冲？</span></p>
+          <div class="film-links">
+            <a href="https://github.com/EH-bitcoin/true-story-video/blob/main/examples/parkes/SOURCE.md"><span class="en">Sources and credits</span><span class="zh">来源与署名</span></a>
+            <a href="examples/parkes/film.mp4" download="天文台的怪信号-B版音轨校正版.mp4">MP4 ↓</a>
+          </div>
+        </article>
+        <article class="film-card" id="dart">
+          <h3 id="dart-title"><span class="en">DART’s last transmission</span><span class="zh">最后一张，没传完</span></h3>
+          <p class="film-meta"><span class="en">61.6 s · Relaxed cut</span><span class="zh">61.6 秒 · 从容版</span></p>
+          <video controls playsinline preload="none" width="1080" height="1920" poster="examples/dart/poster.jpg" aria-labelledby="dart-title">
+            <source src="examples/dart/film.mp4" type="video/mp4">
+            <track kind="subtitles" srclang="en" label="English" src="examples/dart/en.vtt">
+            <a href="examples/dart/film.mp4">MP4</a>
+          </video>
+          <p class="film-note"><span class="en">Only a strip of the spacecraft’s last photo reached Earth. Look at the rocks along its upper edge.</span><span class="zh">飞船最后一张照片只传回了一条。看上沿那一小块石面。</span></p>
+          <div class="film-links">
+            <a href="https://github.com/EH-bitcoin/true-story-video/blob/main/examples/dart/SOURCE.md"><span class="en">Sources and credits</span><span class="zh">来源与署名</span></a>
+            <a href="examples/dart/film.mp4" download="最后一张，没传完（从容版）.mp4">MP4 ↓</a>
+          </div>
+        </article>
+        <article class="film-card" id="death-valley">
+          <h3 id="death-valley-title"><span class="en">Who moved the rocks in Death Valley?</span><span class="zh">谁推了死亡谷的石头</span></h3>
+          <p class="film-meta"><span class="en">46.7 s · Racetrack Playa</span><span class="zh">46.7 秒 · 死亡谷干湖床</span></p>
+          <video controls playsinline preload="none" width="1080" height="1920" poster="examples/death-valley/poster.jpg" aria-labelledby="death-valley-title">
+            <source src="examples/death-valley/film.mp4" type="video/mp4">
+            <track kind="subtitles" srclang="en" label="English" src="examples/death-valley/en.vtt">
+            <a href="examples/death-valley/film.mp4">MP4</a>
+          </video>
+          <p class="film-note"><span class="en">Follow the same rock through four field photographs to see what pushed it across the lakebed.</span><span class="zh">盯住四张现场照片里的同一块石头，看它怎样滑过湖床。</span></p>
+          <div class="film-links">
+            <a href="https://github.com/EH-bitcoin/true-story-video/blob/main/examples/death-valley/SOURCE.md"><span class="en">Sources and credits</span><span class="zh">来源与署名</span></a>
+            <a href="examples/death-valley/film.mp4" download="谁推了死亡谷的石头.mp4">MP4 ↓</a>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
   <footer>
-    <a href="https://github.com/EH-bitcoin/true-story-video/blob/main/examples/logbook/SOURCE.md"><span class="en">Photograph &amp; primary record</span><span class="zh">摄影署名与一手记录</span> ↗</a>
-    <a href="examples/logbook/cut.json"><span class="en">Inspect the cut</span><span class="zh">查看分镜配置</span> ↗</a>
-    <a href="https://github.com/EH-bitcoin/true-story-video/releases/download/v1.1.0/logbook-edit-pack.zip"><span class="en">Download the film’s edit pack</span><span class="zh">下载这条片的剪辑包</span> ↓</a>
+    <a href="https://github.com/EH-bitcoin/true-story-video/blob/main/examples/logbook/SOURCE.md"><span class="en">Logbook photograph &amp; record</span><span class="zh">日志照片与馆藏记录</span> ↗</a>
+    <a href="examples/logbook/cut.json"><span class="en">Logbook shot list</span><span class="zh">日志短片分镜</span> ↗</a>
+    <a href="https://github.com/EH-bitcoin/true-story-video/releases/download/v1.1.0/logbook-edit-pack.zip"><span class="en">Logbook edit pack</span><span class="zh">日志短片剪辑包</span> ↓</a>
     <a href="https://github.com/EH-bitcoin/true-story-video/blob/main/LICENSE">MIT ↗</a>
   </footer>
   <script src="docs/showcase.js" defer></script>

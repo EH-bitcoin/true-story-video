@@ -1,9 +1,24 @@
 const chinese = document.documentElement.lang === "zh-CN";
-const video = document.querySelector("video");
+const demo = document.querySelector(".player video");
 if (chinese) {
-  document.title = "True Story Video · 找到那只虫";
-  if (video.textTracks.length) video.textTracks[0].mode = "showing";
+  document.title = "True Story Video · 成品展示";
+  if (demo.textTracks.length) demo.textTracks[0].mode = "showing";
 }
+const players = document.querySelectorAll("video");
+for (const player of players) {
+  if (!chinese && player !== demo) player.textTracks[0].mode = "showing";
+  player.addEventListener("play", () => {
+    for (const other of players) {
+      if (other !== player && !other.paused) other.pause();
+    }
+  });
+}
+function keepFilmInView() {
+  for (const link of document.querySelectorAll("nav a[lang]")) link.hash = location.hash;
+}
+keepFilmInView();
+window.addEventListener("hashchange", keepFilmInView);
+
 const copy = document.getElementById("copy");
 if (navigator.clipboard && navigator.clipboard.writeText) {
   copy.hidden = false;

@@ -36,4 +36,47 @@ button[hidden]{display:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 footer{display:flex;flex-wrap:wrap;gap:12px 25px;border-top:1px solid var(--rule);padding-block:22px;color:var(--muted);font-size:13px}
 footer a{text-decoration:none}
+.films {
+  padding: 38px 0 48px;
+  border-top: 1px solid var(--rule);
+}
+.films, .film-card { scroll-margin-top: 20px; }
+.films-heading { margin-bottom: 26px; }
+.films-heading h2 {
+  font: 400 clamp(42px, 5vw, 68px)/1.05 "Instrument Serif", Georgia, serif;
+  letter-spacing: -.035em;
+}
+html[lang="zh-CN"] .films-heading h2 {
+  font-family: "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+  font-size: clamp(34px, 4.3vw, 52px);
+}
+.films-heading p, .film-meta, .film-note { color: var(--muted); }
+.films-heading p { margin: 9px 0 0; font-size: 14px; }
+.film-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 36px);
+}
+.film-card { min-width: 0; }
+.film-card h3 {
+  margin: 0 0 6px;
+  font-size: clamp(19px, 2.1vw, 26px);
+  line-height: 1.17;
+  letter-spacing: -.025em;
+}
+.film-meta { margin: 0 0 12px; font: 12px/1.5 ui-monospace, monospace; }
+.film-note { margin: 14px 0 10px; font-size: 15px; line-height: 1.55; }
+.film-links { display: flex; align-items: center; gap: 1.25rem; font-size: 13px; }
+.film-links a { text-decoration-color: var(--rule); }
+@media (min-width: 761px) {
+  html[lang="en"] .film-card h3 { min-height: 2.34em; }
+}
+@media (max-width: 760px) {
+  .film-grid { grid-template-columns: 1fr; gap: 34px; }
+  .film-card { width: min(100%, 350px); margin-inline: auto; }
+  .films { padding-block: 28px 36px; }
+}
+@media (max-width: 400px) {
+  .topbar { flex-wrap: wrap; gap: 8px; padding-block: 12px; }
+}
 @media(max-width:760px){.topbar,main,footer{width:min(100% - 36px,560px)}.topbar{min-height:65px}.name{font-size:27px}nav{gap:18px}.exhibit{grid-template-columns:1fr;grid-template-areas:"intro" "player" "start";padding:33px 0 24px;gap:23px}.source-tag{margin-bottom:13px}h1{font-size:clamp(66px,15vw,94px);margin-bottom:15px}.lede{margin:0;line-height:1.48}.player{justify-self:center;width:min(100%,280px)}.start{padding-top:20px}.buttons{margin-top:16px}.command{font-size:12px}footer{padding-block:20px}}

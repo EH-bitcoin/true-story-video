@@ -2,11 +2,21 @@
 
 给 Agent 一份一手资料，让它把真事剪成一条可以核实的短纪录片。观众先看到疑问，再亲自找到答案所在的那一帧。
 
-[在线看演示](https://eh-bitcoin.github.io/true-story-video/?lang=zh) · [下载 Skill 包](https://github.com/EH-bitcoin/true-story-video/releases/latest/download/true-story-video.zip) · [可复制的中文指令](skills/true-story-video/START-HERE.zh-CN.md) · [English](README.md)
+[成品展示](https://eh-bitcoin.github.io/true-story-video/?lang=zh#films) · [看日志短片](https://eh-bitcoin.github.io/true-story-video/?lang=zh) · [下载 Skill 包](https://github.com/EH-bitcoin/true-story-video/releases/latest/download/true-story-video.zip) · [可复制的中文指令](skills/true-story-video/START-HERE.zh-CN.md) · [English](README.md)
 
 [![哈佛 Mark II 工作日志的三个镜头。沿着 15:45 的记录，可以找到贴在纸上的飞蛾。](docs/media/logbook.gif)](https://eh-bitcoin.github.io/true-story-video/?lang=zh)
 
 **你能在日志里找到那只虫吗？** 1947 年，哈佛 Mark II 团队把一只飞蛾贴进了工作日志。短片先给整页，再带你读 15:45 那一行。当时工程师已经用 *bug* 称呼机器故障。[看 12 秒成片](examples/logbook/film.mp4?raw=true) · [下载这条片的剪辑包](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.1.0/logbook-edit-pack.zip) · [藏品记录与图像出处](examples/logbook/SOURCE.md)
+
+## 成品展示
+
+点击片名可直接播放或下载原片。三部短片均为普通话旁白，播放器提供可选英文字幕。
+
+| 成片 | 时长 | 片中可以看什么 |
+| --- | --- | --- |
+| [天文台的怪信号（B 版音轨校正版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#parkes) | 85.1 秒 | 从午间的怪脉冲，追到帕克斯天文台的厨房实验。[来源与署名](examples/parkes/SOURCE.md) |
+| [最后一张，没传完（从容版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#dart) | 61.6 秒 | 看 DART 撞击前最后一张照片，上沿只传回一条石面。[来源与署名](examples/dart/SOURCE.md) |
+| [谁推了死亡谷的石头](https://eh-bitcoin.github.io/true-story-video/?lang=zh#death-valley) | 46.7 秒 | 对照四张现场照片和 GPS 记录，追踪石头在湖床上的移动。[来源与署名](examples/death-valley/SOURCE.md) |
 
 ## 做你的第一条片
 
@@ -45,4 +55,4 @@ python skills/true-story-video/scripts/review_cut.py examples/logbook/film.mp4 -
 
 包里还有帕克斯天文台的完整案例。拍到的星系照片、望远镜的实测曲线和根据强度制成的声音各有出处。案例自带的时长和秒点只属于这条片。[查看分镜与证据](skills/true-story-video/assets/parkes.cut.json)
 
-如果你发现一份值得拍的档案，欢迎带上一手链接、观众能看见的细节和图像使用条件来提选题。原创指令、代码和编排采用 MIT 许可，馆藏图片按其权利说明使用，演示页字体 Instrument Serif 采用 SIL 开放字体许可。[参与方式](CONTRIBUTING.md) · [MIT 许可](LICENSE) · [馆藏图像说明](examples/logbook/SOURCE.md) · [字体许可](docs/media/fonts/OFL.txt)
+如果你发现一份值得拍的档案，欢迎带上一手链接、观众能看见的细节和图像使用条件来提选题。原创指令、代码和编排采用 MIT 许可。各片的“来源与署名”列有第三方图片和数据的使用条件。演示页字体 Instrument Serif 采用 SIL 开放字体许可。[参与方式](CONTRIBUTING.md) · [MIT 许可](LICENSE) · [日志馆藏图像说明](examples/logbook/SOURCE.md) · [字体许可](docs/media/fonts/OFL.txt)
