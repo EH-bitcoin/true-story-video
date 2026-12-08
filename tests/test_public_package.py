@@ -16,16 +16,18 @@ DEMO = ROOT / "examples" / "logbook"
 NAME = "true-story-video"
 
 
+def local_targets(doc):
+    for match in re.finditer(r"\[[^\]\n]*\]\(([^)\s]+)\)", doc.read_text(encoding="utf-8")):
+        parsed = urlsplit(match.group(1))
+        if not parsed.scheme and parsed.path:
+            yield (doc.parent / unquote(parsed.path)).resolve()
+
+
 def assert_links(test, docs, root):
-    links = re.compile(r"\[[^\]\n]*\]\(([^)\s]+)\)")
     for doc in docs:
-        for match in links.finditer(doc.read_text(encoding="utf-8")):
-            parsed = urlsplit(match.group(1))
-            if parsed.scheme or not parsed.path:
-                continue
-            local = (doc.parent / unquote(parsed.path)).resolve()
-            test.assertIn(root.resolve(), (local, *local.parents), f"Out-of-package link in {doc.name}: {parsed.path}")
-            test.assertTrue(local.is_file(), f"Missing link target in {doc.name}: {parsed.path}")
+        for local in local_targets(doc):
+            test.assertIn(root.resolve(), (local, *local.parents), f"Out-of-package link in {doc.name}: {local}")
+            test.assertTrue(local.is_file(), f"Missing link target in {doc.name}: {local}")
 
 
 class PublicPackage(unittest.TestCase):
@@ -70,6 +72,17 @@ class PublicPackage(unittest.TestCase):
         again = self.work / "second.zip"
         subprocess.run([sys.executable, str(ROOT / "tools/package_skill.py"), str(again)], check=True, capture_output=True)
         self.assertEqual(hashlib.sha256(again.read_bytes()).digest(), hashlib.sha256(self.zip.read_bytes()).digest())
+
+    def test_optional_project_guide_is_reachable_after_install(self):
+        guide = Path("references/motionharness.md")
+        installed = self.skill / guide
+        source = ROOT / "skills" / NAME / guide
+        self.assertTrue(installed.is_file(), "The release ZIP must contain the optional editor guide.")
+        self.assertEqual(installed.read_text(encoding="utf-8"), source.read_text(encoding="utf-8"))
+        for entry in (self.skill / "SKILL.md", self.skill / "START-HERE.zh-CN.md"):
+            self.assertIn(installed, local_targets(entry), entry.name)
+        for readme in (ROOT / "README.md", ROOT / "README.zh-CN.md"):
+            self.assertIn(source, local_targets(readme), readme.name)
 
     def test_reference_doc_and_two_caption_languages(self):
         frames = self.work / "frames from museum film"

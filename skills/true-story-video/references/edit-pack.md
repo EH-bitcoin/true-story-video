@@ -1,6 +1,6 @@
 # Hand over a film another editor can change
 
-A finished-film request has two deliverables in the delivery folder. Put the approved master MP4 beside a ZIP containing the editable production. “Show me the film first” sets the review and publication order. A request that explicitly limits delivery to the MP4, a pitch, a script or an audit sets a narrower scope.
+The default finished-film delivery is an approved master MP4 beside a ZIP containing the editable production. “Show me the film first” sets the review and publication order. A request that explicitly limits delivery to the MP4, a pitch, a script or an audit sets a narrower scope.
 
 ## Keep the edit while making the film
 

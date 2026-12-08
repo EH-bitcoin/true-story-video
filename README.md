@@ -37,7 +37,9 @@ Show how the handwritten entry identifies it. Deliver a playable MP4
 and a separate editable production ZIP. Keep both local for review.
 ```
 
-For a finished film, expect two files side by side. Play the MP4, then unzip the editing materials to change a subtitle, mute the narration or reframe a shot. The pack includes a clean picture, the sound layers used in the film, an editable timeline, covers, evidence and assembly instructions. You can still ask for just the script or just the MP4. An agent that can only write can deliver a timed handoff and identify the remaining render step. The local checkers use Python 3.8+ and FFmpeg. [Edit-pack contents and acceptance test](skills/true-story-video/references/edit-pack.md)
+By default, a finished film comes as two files side by side. Play the MP4, then unzip the editing materials to change a subtitle, mute the narration or reframe a shot. The pack includes a clean picture, the sound layers used in the film, an editable timeline, covers, evidence and assembly instructions. You can still ask for just the script or just the MP4. An agent that can only write can deliver a timed handoff and identify the remaining render step. The local checkers use Python 3.8+ and FFmpeg. [Edit-pack contents and acceptance test](skills/true-story-video/references/edit-pack.md)
+
+To continue editing in MotionHarness Studio, add “Also deliver an editable MotionHarness Pro project.” The agent supplies a third file, a separate `.vmg` in which you can retime a caption, adjust an evidence shot or mute a sound layer, and reports which edits it verified after reopening the file. [MotionHarness project handoff](skills/true-story-video/references/motionharness.md)
 
 ## Check a real export
 

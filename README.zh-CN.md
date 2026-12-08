@@ -36,6 +36,8 @@ npx skills add EH-bitcoin/true-story-video --skill true-story-video
 
 通常会拿到两个文件。MP4 用来审片，剪辑 ZIP 用来换字幕、静音旁白或替换证据画面。包内有干净画面底片、本片实际使用的声音分轨、可编辑字幕、分镜、封面、证据素材和组装说明。明确只要脚本或只要 MP4 时，按所选范围交付。文字 Agent 可以交付逐镜台词和素材清单，并注明待完成的渲染步骤。检查工具需要 Python 3.8+ 和 FFmpeg。[剪辑包内容与验收方法](skills/true-story-video/references/edit-pack.md)
 
+想接着用帧驭 Studio 剪，可以补一句「请另外交付帧驭（MotionHarness）Pro 可编辑工程」。这样会在 MP4 和剪辑 ZIP 旁多一份独立的 `.vmg`。你可以改字幕文字和入出点、调整证据镜头或单独静音一轨。Agent 交片时会写明重新打开工程后试改过什么。[帧驭工程交付与验收](skills/true-story-video/references/motionharness.md)
+
 ## 用仓库里的成片试跑
 
 在仓库根目录运行以下命令。

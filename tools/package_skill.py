@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL_NAME = "true-story-video"
 MANIFEST = (
     "LICENSE", "SKILL.md", "START-HERE.zh-CN.md", "agents/openai.yaml", "assets/parkes.cut.json",
-    "references/audience.md", "references/edit-room.md", "references/edit-pack.md",
+    "references/audience.md", "references/edit-room.md", "references/edit-pack.md", "references/motionharness.md",
     "scripts/review_cut.py", "scripts/check_edit_pack.py",
 )
 

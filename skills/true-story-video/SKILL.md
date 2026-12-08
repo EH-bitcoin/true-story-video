@@ -9,7 +9,11 @@ Make a short a stranger can understand, check and retell. The most valuable shot
 
 ## Match the commission
 
-Carry forward the selected story, opening, audience and language. For a finished film, including a first cut for local review or an extension of a chosen cut, deliver **a playable master MP4 and a separate editable production ZIP** side by side. Read the [edit-pack specification](references/edit-pack.md) before rendering so you retain the material needed to recut. A script-only request, an audit of an existing export or an explicitly MP4-only brief has its own narrower finish. An open topic permits proposing leads. An approved topic goes directly to verification. A reach target belongs in the release brief as a goal.
+Carry forward the selected story, opening, audience and language. For a finished film, including a first cut for local review or an extension of a chosen cut, the default deliverables are **a playable master MP4 and a separate editable production ZIP** in the same folder. For that pair, read the [edit-pack specification](references/edit-pack.md) before rendering so you retain the material needed to recut. A script-only request, an audit of an existing export or an explicitly MP4-only brief has its own narrower finish.
+
+Add a third file only when the user names **MotionHarness (帧驭)** and asks you to deliver its editable project. Follow the [MotionHarness Pro handoff](references/motionharness.md) and link the Pro `.vmg` beside the master and ZIP. A general request for editing files uses the ordinary ZIP. A question about using MotionHarness calls for an answer. If the user asks for the project alone, deliver just the project.
+
+An open topic permits proposing leads. An approved topic goes directly to verification. A reach target belongs in the release brief as a goal.
 
 ## Build the cut
 
@@ -21,7 +25,9 @@ Carry forward the selected story, opening, audience and language. For a finished
 
 ## Deliver and learn
 
-For a finished short, link the master and the edit ZIP separately. Open the master, unpack the delivered ZIP in a fresh directory and rebuild a viewing copy using only its contents. Change a subtitle or mute a stem to verify a real edit. Use the [pair checker](scripts/check_edit_pack.py) and the [handoff test](references/edit-pack.md#test-the-delivered-pair). If a tool or source is unavailable, deliver the usable files and name the exact missing piece. Mark a partial handoff as partial. For a text-only commission, hand over the requested script or shot treatment. A local delivery ends with the files available for the user's review.
+When the brief includes both the master and the production ZIP, explicitly or by default, link them separately. Open the master, unpack the delivered ZIP in a fresh directory and rebuild a viewing copy using only its contents. Change a subtitle or mute a stem to verify a real edit. Use the [pair checker](scripts/check_edit_pack.py) and the [handoff test](references/edit-pack.md#test-the-delivered-pair).
+
+If a tool or source is unavailable, deliver the usable files and name the exact missing piece. Mark a partial handoff as partial. For a text-only commission, hand over the requested script or shot treatment. A local delivery ends with the files available for the user's review.
 
 For an audience test, a large reach target or an actual post, use the [audience and release guide](references/audience.md). Distinguish measured outcomes, editorial hypotheses and targets. Test a single change that a specific observation could justify. Carry the decision and the evidence for it into the next cut.
 
