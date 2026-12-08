@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>True Story Video · Find the bug</title>
+  <meta name="description" content="Watch a twelve-second documentary made from a Harvard logbook, then use the open agent skill to make a short from your own primary source.">
+  <meta property="og:title" content="True Story Video">
+  <meta property="og:description" content="A documentary agent skill, demonstrated with the moth in a 1947 computer logbook.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eh-bitcoin.github.io/true-story-video/">
+  <meta property="og:image" content="https://eh-bitcoin.github.io/true-story-video/docs/media/social-preview.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="True Story Video beside the historical Harvard Mark II logbook photograph.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="docs/showcase.css">
+  <script>if (new URLSearchParams(location.search).get('lang') === 'zh') document.documentElement.lang = 'zh-CN';</script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="name" href="./">True Story Video</a>
+    <nav aria-label="Project and language">
+      <a href="https://github.com/EH-bitcoin/true-story-video">GitHub <span aria-hidden="true">↗</span></a>
+      <a class="en" lang="zh-CN" href="?lang=zh">中文</a><a class="zh" lang="en" href="./">English</a>
+    </nav>
+  </header>
+  <main>
+    <div class="exhibit">
+      <div class="intro">
+        <p class="source-tag">Harvard Mark II &nbsp; / &nbsp; 1947</p>
+        <h1><span class="en">Find the bug.</span><span class="zh">找到那只虫。</span></h1>
+        <p class="lede en">What did the operators tape into their computer log? Watch the 15:45 entry in this twelve-second film.</p>
+        <p class="lede zh">操作人员把什么贴进了计算机日志？这条片只有 12 秒，留意 15:45 的手写记录。</p>
+      </div>
+      <figure class="player">
+        <video controls playsinline muted preload="metadata" width="720" height="1280" poster="docs/media/film-poster.jpg" aria-label="The moth in the Harvard Mark II logbook">
+          <source src="examples/logbook/film.mp4" type="video/mp4">
+          <track src="docs/media/zh.vtt" kind="subtitles" srclang="zh-CN" label="简体中文">
+          <a href="examples/logbook/film.mp4">Download MP4</a>
+        </video>
+        <figcaption><span class="en">12 s · Silent documentary</span><span class="zh">12 秒 · 无声纪录短片</span><a href="examples/logbook/film.mp4" download>MP4 ↓</a></figcaption>
+      </figure>
+      <section class="start">
+        <h2 class="en">Make one from your own source.</h2><h2 class="zh">用你的一手资料做一条片。</h2>
+        <p class="en">Give your agent the original record. The skill helps it choose the reveal, build a cut and inspect the exported film.</p>
+        <p class="zh">把原始记录交给 Agent，让它找到揭晓答案的细节，完成剪辑，再检查导出的文件。</p>
+        <div class="buttons">
+          <a class="primary" href="https://github.com/EH-bitcoin/true-story-video/releases/latest/download/true-story-video.zip"><span class="en">Download the skill</span><span class="zh">下载 Skill</span> ↓</a>
+          <a class="text-link" href="https://github.com/EH-bitcoin/true-story-video/blob/main/skills/true-story-video/SKILL.md"><span class="en">Read the instructions</span><span class="zh">阅读工作流</span> ↗</a>
+        </div>
+        <div class="command"><code id="install">npx skills add EH-bitcoin/true-story-video --skill true-story-video</code><button id="copy" type="button" hidden>Copy</button></div>
+        <span id="copy-status" class="sr" aria-live="polite"></span>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <a href="https://github.com/EH-bitcoin/true-story-video/blob/main/examples/logbook/SOURCE.md"><span class="en">Photograph &amp; primary record</span><span class="zh">摄影署名与一手记录</span> ↗</a>
+    <a href="examples/logbook/cut.json"><span class="en">Inspect the cut</span><span class="zh">查看分镜配置</span> ↗</a>
+    <a href="https://github.com/EH-bitcoin/true-story-video/blob/main/LICENSE">MIT ↗</a>
+  </footer>
+  <script src="docs/showcase.js" defer></script>
+</body>
+</html>

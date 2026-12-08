@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:03,000
+What is taped to this page?
+Harvard Mark II computer logbook, 1947.
+
+2
+00:00:03,000 --> 00:00:06,000
+Look beside the 15:45 entry.
+Follow the entry across the ruled page.
+
+3
+00:00:06,000 --> 00:00:09,250
+A moth from relay 70.
+The operators taped the insect into the log.
+
+4
+00:00:09,250 --> 00:00:12,000
+The word “bug” came first.
+Engineers had used “bug” for a fault decades earlier.

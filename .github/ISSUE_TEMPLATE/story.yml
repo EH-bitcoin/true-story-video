@@ -1,0 +1,23 @@
+name: Pitch a filmable source
+description: Suggest a primary record with a detail a viewer can discover.
+title: "[Story] "
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Where is the original record?
+      description: Link the archive, collection item, recording, paper or firsthand account.
+    validations:
+      required: true
+  - type: textarea
+    id: reveal
+    attributes:
+      label: What should someone look at or listen for?
+      description: Give the figure, page or timecode and the question it could answer on screen.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Which asset can an editor use?
+      description: Include the specific asset, credit or reuse terms if known.

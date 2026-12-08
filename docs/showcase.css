@@ -1,0 +1,39 @@
+@font-face{font-family:"Instrument Serif";src:url("media/fonts/InstrumentSerif-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+:root{--paper:#f6f2e7;--ink:#1d2926;--muted:#4e5c53;--rule:#c5c7b9;--copper:#934b2a;color:var(--ink);background:var(--paper);font-family:Inter,"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #9b5829;outline-offset:5px}
+.zh{display:none!important}
+html[lang="zh-CN"] .en{display:none!important}
+html[lang="zh-CN"] .zh{display:revert!important}
+.topbar,main,footer{width:min(1120px,calc(100% - 96px));margin-inline:auto}
+.topbar{display:flex;align-items:center;justify-content:space-between;min-height:78px;border-bottom:1px solid var(--rule)}
+.name{font:30px "Instrument Serif",Georgia,serif;text-decoration:none;letter-spacing:-.6px}
+nav{display:flex;align-items:center;gap:26px;font-size:14px}
+nav a{text-decoration:none}nav a:hover,footer a:hover,.text-link:hover{text-decoration:underline}
+.exhibit{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);grid-template-areas:"intro player" "start player";column-gap:clamp(40px,8vw,125px);padding:48px 5% 42px 3%;align-items:start}
+.intro{grid-area:intro;align-self:end}
+.source-tag{color:var(--copper);font:600 12px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;margin:0 0 18px}
+h1{font:400 clamp(74px,8.9vw,132px)/.94 "Instrument Serif",Georgia,serif;letter-spacing:-.045em;margin:0 0 28px}
+html[lang="zh-CN"] h1{font-family:"Songti SC","Noto Serif CJK SC",SimSun,serif;font-size:clamp(50px,6.4vw,86px);line-height:1.15}
+.lede{font-size:clamp(17px,1.7vw,22px);line-height:1.55;max-width:29em;margin:0 0 30px}
+.player{grid-area:player;margin:0;max-width:100%;width:min(100%,334px);justify-self:end}
+video{display:block;background:#1d2926;width:100%;height:auto;aspect-ratio:9/16;box-shadow:0 10px 25px #173a201a}
+video::cue{font:1em system-ui;background:#15221be6;color:white}
+figcaption{display:flex;justify-content:space-between;gap:10px;padding-block:12px;font:12px ui-monospace,monospace;color:var(--muted)}
+figcaption a{text-decoration:none}
+.start{grid-area:start;align-self:start;padding-top:23px;border-top:1px solid var(--rule)}
+h2{font-size:clamp(21px,2vw,27px);font-weight:600;letter-spacing:-.035em;margin:0 0 10px}
+.start p{color:var(--muted);font-size:16px;line-height:1.6;margin:0;max-width:35em}
+.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:16px 22px;margin:22px 0 17px;font-size:14px}
+.primary{padding:13px 17px;background:var(--ink);color:var(--paper);text-decoration:none;border-radius:3px}
+.primary:hover{background:#36463e}.text-link{text-decoration:none}
+.command{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 10px 9px 12px;border:1px solid var(--rule);border-radius:3px;font:12px/1.65 ui-monospace,monospace}
+.command code{overflow-wrap:anywhere}
+button{font:inherit;color:var(--ink);padding:4px 6px;border:1px solid var(--rule);border-radius:2px;background:transparent;cursor:pointer}
+button[hidden]{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+footer{display:flex;flex-wrap:wrap;gap:12px 25px;border-top:1px solid var(--rule);padding-block:22px;color:var(--muted);font-size:13px}
+footer a{text-decoration:none}
+@media(max-width:760px){.topbar,main,footer{width:min(100% - 36px,560px)}.topbar{min-height:65px}.name{font-size:27px}nav{gap:18px}.exhibit{grid-template-columns:1fr;grid-template-areas:"intro" "player" "start";padding:33px 0 24px;gap:23px}.source-tag{margin-bottom:13px}h1{font-size:clamp(66px,15vw,94px);margin-bottom:15px}.lede{margin:0;line-height:1.48}.player{justify-self:center;width:min(100%,280px)}.start{padding-top:20px}.buttons{margin-top:16px}.command{font-size:12px}footer{padding-block:20px}}

@@ -1,0 +1,27 @@
+{
+  "expected": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "duration_s": 12,
+    "audio": "absent"
+  },
+  "markers": [
+    {
+      "at_s": 0.75,
+      "look_for": "Look for the tape on the full logbook page."
+    },
+    {
+      "at_s": 5.2,
+      "look_for": "Locate the entry written as 1545 and the handwritten relay number."
+    },
+    {
+      "at_s": 8.1,
+      "look_for": "Identify the real moth inside the editor's four corner marks."
+    },
+    {
+      "at_s": 11.5,
+      "look_for": "Check that the last title gives the earlier sense of 'bug'."
+    }
+  ]
+}

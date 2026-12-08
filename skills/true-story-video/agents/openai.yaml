@@ -1,0 +1,4 @@
+interface:
+  display_name: "True Story Video"
+  short_description: "Turn a documented true story into a watchable short film"
+  default_prompt: "Use $true-story-video to turn my selected story into a verified, locally rendered short for review."
