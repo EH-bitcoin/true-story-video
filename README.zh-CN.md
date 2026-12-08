@@ -6,7 +6,7 @@
 
 [![哈佛 Mark II 工作日志的三个镜头。沿着 15:45 的记录，可以找到贴在纸上的飞蛾。](docs/media/logbook.gif)](https://eh-bitcoin.github.io/true-story-video/?lang=zh)
 
-**你能在日志里找到那只虫吗？** 1947 年，哈佛 Mark II 团队把一只飞蛾贴进了工作日志。短片先给整页，再带你读 15:45 那一行。当时工程师已经用 *bug* 称呼机器故障。[看 12 秒成片](examples/logbook/film.mp4?raw=true) · [查看静态图](docs/media/logbook-poster.jpg) · [藏品记录与图像出处](examples/logbook/SOURCE.md)
+**你能在日志里找到那只虫吗？** 1947 年，哈佛 Mark II 团队把一只飞蛾贴进了工作日志。短片先给整页，再带你读 15:45 那一行。当时工程师已经用 *bug* 称呼机器故障。[看 12 秒成片](examples/logbook/film.mp4?raw=true) · [下载这条片的剪辑包](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.1.0/logbook-edit-pack.zip) · [藏品记录与图像出处](examples/logbook/SOURCE.md)
 
 ## 做你的第一条片
 
@@ -21,10 +21,10 @@ npx skills add EH-bitcoin/true-story-video --skill true-story-video
 ```text
 用 $true-story-video，把哈佛 Mark II 的工作日志做成一条中文短片。
 先让观众自己找飞蛾，再给他们看手写记录如何确认它的身份。
-交付能播放的成片和摄影署名，先在本地给我审片。
+在同一个目录交付能播放的 MP4 和可重新剪辑的 ZIP，我先在本地审片。
 ```
 
-换题时，给出新的一手出处、观众和你需要的成品。能渲染的 Agent 可以交付 MP4。文字 Agent 可以交付逐镜台词、画面和出处。可选的本地成片检查工具需要 Python 3.8+ 和 FFmpeg，支持 PATH、`--ffmpeg` 指定路径或已安装的 `imageio-ffmpeg`。
+通常会拿到两个文件。MP4 用来审片，剪辑 ZIP 用来换字幕、静音旁白或替换证据画面。包内有干净画面底片、本片实际使用的声音分轨、可编辑字幕、分镜、封面、证据素材和组装说明。明确只要脚本或只要 MP4 时，按所选范围交付。文字 Agent 可以交付逐镜台词和素材清单，并注明待完成的渲染步骤。检查工具需要 Python 3.8+ 和 FFmpeg。[剪辑包内容与验收方法](skills/true-story-video/references/edit-pack.md)
 
 ## 用仓库里的成片试跑
 

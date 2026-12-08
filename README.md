@@ -6,7 +6,7 @@ Turn a primary source into a short documentary with an AI agent. The skill gives
 
 [![Three frames from the Harvard Mark II logbook film. A handwritten 15:45 entry leads to a moth taped to the page.](docs/media/logbook.gif)](https://eh-bitcoin.github.io/true-story-video/)
 
-**Can you find the bug?** In 1947, the Harvard Mark II team taped a moth into its logbook. The twelve-second film gives you the page, a clue and time to find the insect. The word *bug* was already in use for machine faults. [Watch the MP4](examples/logbook/film.mp4?raw=true) · [Still image](docs/media/logbook-poster.jpg) · [Original record and image rights](examples/logbook/SOURCE.md)
+**Can you find the bug?** In 1947, the Harvard Mark II team taped a moth into its logbook. The twelve-second film gives you the page, a clue and time to find the insect. The word *bug* was already in use for machine faults. [Watch the MP4](examples/logbook/film.mp4?raw=true) · [Download this film’s edit pack](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.1.0/logbook-edit-pack.zip) · [Original record and image rights](examples/logbook/SOURCE.md)
 
 ## Make your first short
 
@@ -23,11 +23,11 @@ Try this with the museum entry linked above.
 ```text
 Use $true-story-video to make a short about the Harvard Mark II logbook.
 Give the viewer a moment to find the moth in the original photograph.
-Show how the handwritten entry identifies it. Deliver a playable film
-and the image credit for review. Keep the release local.
+Show how the handwritten entry identifies it. Deliver a playable MP4
+and a separate editable production ZIP. Keep both local for review.
 ```
 
-For your own film, swap in a source, choose a language and name the deliverable. A writing-only agent can produce a timed handoff. An agent with access to a renderer can deliver an MP4. The optional local checker needs Python 3.8+ and FFmpeg. It can use an executable on PATH, an explicit `--ffmpeg` path or an installed `imageio-ffmpeg` package.
+For a finished film, expect two files side by side. Play the MP4, then unzip the editing materials to change a subtitle, mute the narration or reframe a shot. The pack includes a clean picture, the sound layers used in the film, an editable timeline, covers, evidence and assembly instructions. You can still ask for just the script or just the MP4. An agent that can only write can deliver a timed handoff and identify the remaining render step. The local checkers use Python 3.8+ and FFmpeg. [Edit-pack contents and acceptance test](skills/true-story-video/references/edit-pack.md)
 
 ## Check a real export
 

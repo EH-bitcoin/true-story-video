@@ -108,6 +108,55 @@ class PublicPackage(unittest.TestCase):
         relaxed = self.contract("intentional gap", {"expected": expected, "tolerances": {"audio_gap_ms": 300}})
         self.assertEqual(self.call(video, "--contract", relaxed)["status"], "passed")
 
+    def test_finished_film_requires_an_independently_usable_archive(self):
+        master = DEMO / "film.mp4"
+        digest = hashlib.sha256(master.read_bytes()).hexdigest()
+        spec = {"master_sha256": digest, "picture": "clean.mp4", "guide": "read.md",
+                "shots": "shots.csv", "credits": "source.md", "cover": "image.jpg",
+                "visuals": ["image.jpg"], "captions": ["en.srt"], "audio": {}}
+        files = {"clean.mp4": master.read_bytes(), "read.md": b"Open at zero.", "shots.csv": b"in,out,shot\n0,12,logbook",
+                 "source.md": b"Museum collection record", "image.jpg": (ROOT / "docs/media/film-poster.jpg").read_bytes(),
+                 "en.srt": (DEMO / "en.srt").read_bytes()}
+        zip_path = self.work / "editor handoff.zip"
+
+        def write_pack(meta, members):
+            with zipfile.ZipFile(zip_path, "w") as z:
+                z.writestr("my edit/edit-pack.json", json.dumps(meta))
+                for name, data in members.items():
+                    z.writestr("my edit/" + name, data)
+
+        def check(movie, expected):
+            result = subprocess.run([sys.executable, "-I", "-S", str(self.skill / "scripts/check_edit_pack.py"),
+                                     str(movie), str(zip_path), "--ffmpeg", self.ff],
+                                    cwd=self.work, capture_output=True, encoding="utf8", errors="replace")
+            self.assertEqual(result.returncode, expected, result.stdout + result.stderr)
+            return json.loads(result.stdout)
+
+        write_pack(spec, files)
+        self.assertEqual(check(master, 0)["frames"], 288)
+        write_pack(dict(spec, master_sha256="0" * 64), files)
+        self.assertIn("SHA-256", check(master, 1)["reason"])
+        write_pack(spec, {k: v for k, v in files.items() if k != "clean.mp4"})
+        self.assertIn("clean.mp4", check(master, 1)["reason"])
+
+        tone = self.work / "single voice.wav"
+        spoken = self.work / "with sound.mp4"
+        subprocess.run([self.ff, "-v", "error", "-f", "lavfi", "-i", "sine=frequency=440:duration=12", str(tone)], check=True)
+        subprocess.run([self.ff, "-v", "error", "-i", str(master), "-i", str(tone), "-map", "0:v:0",
+                        "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", str(spoken)], check=True)
+        spec["master_sha256"] = hashlib.sha256(spoken.read_bytes()).hexdigest()
+        write_pack(spec, files)
+        self.assertIn("audio", check(spoken, 1)["reason"].lower())
+        spec["audio"] = {"mix": "voice.wav", "narration": "voice.wav"}
+        files["voice.wav"] = tone.read_bytes()
+        write_pack(spec, files)
+        self.assertEqual(check(spoken, 0)["audio_roles"], ["mix", "narration"])
+        short = self.work / "short track.wav"
+        subprocess.run([self.ff, "-v", "error", "-i", str(tone), "-t", "1", str(short)], check=True)
+        files["voice.wav"] = short.read_bytes()
+        write_pack(spec, files)
+        self.assertIn("duration", check(spoken, 1)["reason"].lower())
+
 
 if __name__ == "__main__":
     unittest.main()
