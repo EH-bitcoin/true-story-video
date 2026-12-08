@@ -75,7 +75,7 @@ class PublicPackage(unittest.TestCase):
 
     def test_optional_project_guide_is_reachable_after_install(self):
         guide = Path("references/motionharness.md")
-        installed = self.skill / guide
+        installed = (self.skill / guide).resolve()
         source = ROOT / "skills" / NAME / guide
         self.assertTrue(installed.is_file(), "The release ZIP must contain the optional editor guide.")
         self.assertEqual(installed.read_text(encoding="utf-8"), source.read_text(encoding="utf-8"))
