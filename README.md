@@ -10,12 +10,12 @@ Turn a primary source into a short documentary with an AI agent. The skill gives
 
 ## Finished films
 
-Open a title to watch or download the original film. All three have Mandarin narration and optional English subtitles.
+Open a title to watch or download the film. All three have Mandarin narration by Yui and optional English subtitles.
 
 | Film | Runtime | What to look for |
 | --- | --- | --- |
-| [A strange signal at Parkes — B cut, corrected audio](https://eh-bitcoin.github.io/true-story-video/#parkes) | 85.1 s | A lunchtime pattern leads from the radio telescope to a kitchen experiment. [Sources and credits](examples/parkes/SOURCE.md) |
-| [DART’s last transmission — relaxed cut](https://eh-bitcoin.github.io/true-story-video/#dart) | 61.6 s | A strip of rock along the top edge is all that reached Earth from the last exposure. [Sources and credits](examples/dart/SOURCE.md) |
+| [A strange signal at Parkes · B audio remaster](https://eh-bitcoin.github.io/true-story-video/#parkes) | 52.2 s | What did the telescope pick up when someone opened a microwave door? Follow the cursor to hear the measured pulse translated into pitch. [Sources and credits](examples/parkes/SOURCE.md) |
+| [DART’s last transmission · relaxed remaster](https://eh-bitcoin.github.io/true-story-video/#dart) | 63.6 s | The last two exposures are 0.963 seconds apart. A partial row marks exactly where the final transmission ended. [Sources and credits](examples/dart/SOURCE.md) |
 | [Who moved the rocks in Death Valley? · Yui edition](https://eh-bitcoin.github.io/true-story-video/#death-valley) | 47.6 s | Two stones stay put while a third slides across four field photographs. [Sources and credits](examples/death-valley/SOURCE.md) |
 
 ## Make your first short
@@ -58,7 +58,7 @@ The example produces a JSON report with **288 frames, 12 seconds and four Englis
 | A finished cut | A technical report and frames for checking the actual evidence |
 | Audience data from a published short | A time-specific editing hypothesis and one change to test |
 
-A second worked example follows a radio telescope signal back to a kitchen. Its shot record distinguishes a measured pulse, a sound made from that measurement, and an optical photograph of a different astronomical source. [Parkes edit record](skills/true-story-video/assets/parkes.cut.json)
+A separate shot record follows the earlier 85.12-second Parkes cut from a radio telescope to a kitchen. Its shot record distinguishes a measured pulse, a sound made from that measurement, and an optical photograph of a different astronomical source. [Parkes edit record](skills/true-story-video/assets/parkes.cut.json)
 
 ## Bring a filmable source
 

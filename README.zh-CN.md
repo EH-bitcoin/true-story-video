@@ -10,12 +10,12 @@
 
 ## 成品展示
 
-点击片名可直接播放或下载原片。三部短片均为普通话旁白，播放器提供可选英文字幕。
+点击片名可播放或下载成片。三部短片都由 Yui 配普通话旁白，播放器可开启英文字幕。
 
 | 成片 | 时长 | 片中可以看什么 |
 | --- | --- | --- |
-| [天文台的怪信号（B 版音轨校正版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#parkes) | 85.1 秒 | 从午间的怪脉冲，追到帕克斯天文台的厨房实验。[来源与署名](examples/parkes/SOURCE.md) |
-| [最后一张，没传完（从容版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#dart) | 61.6 秒 | 看 DART 撞击前最后一张照片，上沿只传回一条石面。[来源与署名](examples/dart/SOURCE.md) |
+| [天文台的怪信号（B 版音轨校正重制）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#parkes) | 52.2 秒 | 微波炉门打开时，望远镜收到了什么？跟着游标听实测曲线的起伏。 [来源与署名](examples/parkes/SOURCE.md) |
+| [最后一张，没传完（从容重制版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#dart) | 63.6 秒 | 末两次曝光相隔 0.963 秒。最后一行只传回一部分，原始数据留下了边界。 [来源与署名](examples/dart/SOURCE.md) |
 | [谁推了死亡谷的石头（Yui 普通话版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#death-valley) | 47.6 秒 | 把四张原照对齐，上面两块石头停在原处，下面那块向右挪了。 [来源与署名](examples/death-valley/SOURCE.md) |
 
 ## 做你的第一条片
@@ -55,6 +55,6 @@ python skills/true-story-video/scripts/review_cut.py examples/logbook/film.mp4 -
 | 一条成片 | 解码检查，提取证据出现的真实帧 |
 | 上线后的留存或分享数据 | 对准一个秒点提出改法，保留可比较的版本 |
 
-包里还有帕克斯天文台的完整案例。拍到的星系照片、望远镜的实测曲线和根据强度制成的声音各有出处。案例自带的时长和秒点只属于这条片。[查看分镜与证据](skills/true-story-video/assets/parkes.cut.json)
+包内分镜记录保留了帕克斯 85.12 秒原剪版的时间点。拍到的星系照片、望远镜的实测曲线和根据强度制成的声音各有出处。案例自带的时长和秒点只属于这条片。[查看分镜与证据](skills/true-story-video/assets/parkes.cut.json)
 
 如果你发现一份值得拍的档案，欢迎带上一手链接、观众能看见的细节和图像使用条件来提选题。原创指令、代码和编排采用 MIT 许可。各片的“来源与署名”列有第三方图片和数据的使用条件。演示页字体 Instrument Serif 采用 SIL 开放字体许可。[参与方式](CONTRIBUTING.md) · [MIT 许可](LICENSE) · [日志馆藏图像说明](examples/logbook/SOURCE.md) · [字体许可](docs/media/fonts/OFL.txt)
