@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | [天文台的怪信号（B 版音轨校正版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#parkes) | 85.1 秒 | 从午间的怪脉冲，追到帕克斯天文台的厨房实验。[来源与署名](examples/parkes/SOURCE.md) |
 | [最后一张，没传完（从容版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#dart) | 61.6 秒 | 看 DART 撞击前最后一张照片，上沿只传回一条石面。[来源与署名](examples/dart/SOURCE.md) |
-| [谁推了死亡谷的石头](https://eh-bitcoin.github.io/true-story-video/?lang=zh#death-valley) | 46.7 秒 | 对照四张现场照片和 GPS 记录，追踪石头在湖床上的移动。[来源与署名](examples/death-valley/SOURCE.md) |
+| [谁推了死亡谷的石头（Yui 普通话版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#death-valley) | 47.6 秒 | 把四张原照对齐，上面两块石头停在原处，下面那块向右挪了。 [来源与署名](examples/death-valley/SOURCE.md) |
 
 ## 做你的第一条片
 

@@ -16,7 +16,7 @@ Open a title to watch or download the original film. All three have Mandarin nar
 | --- | --- | --- |
 | [A strange signal at Parkes — B cut, corrected audio](https://eh-bitcoin.github.io/true-story-video/#parkes) | 85.1 s | A lunchtime pattern leads from the radio telescope to a kitchen experiment. [Sources and credits](examples/parkes/SOURCE.md) |
 | [DART’s last transmission — relaxed cut](https://eh-bitcoin.github.io/true-story-video/#dart) | 61.6 s | A strip of rock along the top edge is all that reached Earth from the last exposure. [Sources and credits](examples/dart/SOURCE.md) |
-| [Who moved the rocks in Death Valley?](https://eh-bitcoin.github.io/true-story-video/#death-valley) | 46.7 s | Four field photographs and GPS records show the stones in motion on Racetrack Playa. [Sources and credits](examples/death-valley/SOURCE.md) |
+| [Who moved the rocks in Death Valley? · Yui edition](https://eh-bitcoin.github.io/true-story-video/#death-valley) | 47.6 s | Two stones stay put while a third slides across four field photographs. [Sources and credits](examples/death-valley/SOURCE.md) |
 
 ## Make your first short
 
