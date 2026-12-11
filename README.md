@@ -14,7 +14,7 @@ Open a title to watch or download the film. All three have Mandarin narration by
 
 | Film | Runtime | What to look for |
 | --- | --- | --- |
-| [A strange signal at Parkes · B audio remaster](https://eh-bitcoin.github.io/true-story-video/#parkes) | 52.2 s | What did the telescope pick up when someone opened a microwave door? Follow the cursor to hear the measured pulse translated into pitch. [Sources and credits](examples/parkes/SOURCE.md) |
+| [The Sun’s record of 1021 · cinematic edition](https://eh-bitcoin.github.io/true-story-video/#viking-1021) | 72.8 s | Count 28 growth rings from the AD 993 carbon-14 spike to the bark. Three pieces of wood from Newfoundland give the same felling year. [Sources and credits](examples/viking-1021/SOURCE.md) |
 | [DART’s last transmission · relaxed remaster](https://eh-bitcoin.github.io/true-story-video/#dart) | 63.6 s | The last two exposures are 0.963 seconds apart. A partial row marks exactly where the final transmission ended. [Sources and credits](examples/dart/SOURCE.md) |
 | [Who moved the rocks in Death Valley? · Yui edition](https://eh-bitcoin.github.io/true-story-video/#death-valley) | 47.6 s | Two stones stay put while a third slides across four field photographs. [Sources and credits](examples/death-valley/SOURCE.md) |
 

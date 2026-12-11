@@ -14,7 +14,7 @@
 
 | 成片 | 时长 | 片中可以看什么 |
 | --- | --- | --- |
-| [天文台的怪信号（B 版音轨校正重制）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#parkes) | 52.2 秒 | 微波炉门打开时，望远镜收到了什么？跟着游标听实测曲线的起伏。 [来源与署名](examples/parkes/SOURCE.md) |
+| [太阳记下的1021年（电影级精修版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#viking-1021) | 72.8 秒 | 从公元 993 年留下碳-14 印记的年轮往树皮数，还有 28 圈。三块纽芬兰古木，指向同一个砍伐年份。 [来源与署名](examples/viking-1021/SOURCE.md) |
 | [最后一张，没传完（从容重制版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#dart) | 63.6 秒 | 末两次曝光相隔 0.963 秒。最后一行只传回一部分，原始数据留下了边界。 [来源与署名](examples/dart/SOURCE.md) |
 | [谁推了死亡谷的石头（Yui 普通话版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#death-valley) | 47.6 秒 | 把四张原照对齐，上面两块石头停在原处，下面那块向右挪了。 [来源与署名](examples/death-valley/SOURCE.md) |
 
