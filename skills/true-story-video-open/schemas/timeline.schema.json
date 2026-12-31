@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Single speaker at a constant frame rate",
+  "type": "object",
+  "required": [
+    "schema",
+    "fps",
+    "frames",
+    "subs"
+  ],
+  "properties": {
+    "schema": {
+      "const": "timeline/1"
+    },
+    "fps": {
+      "oneOf": [
+        {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        {
+          "type": "string",
+          "maxLength": 48,
+          "pattern": "^(?!0+(?:\\.0+|/|$))[0-9]+(?:/[1-9][0-9]*|\\.[0-9]+)?(?![\\s\\S])"
+        }
+      ]
+    },
+    "frames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "subs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "onset",
+          "offset"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "onset": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "source_in": {
+            "type": "number",
+            "minimum": 0
+          },
+          "source_out": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "a": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "b": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "dependentRequired": {
+          "a": [
+            "b"
+          ],
+          "b": [
+            "a"
+          ],
+          "source_in": [
+            "source_out"
+          ],
+          "source_out": [
+            "source_in"
+          ]
+        }
+      },
+      "minItems": 1
+    },
+    "extra_silence": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "number",
+            "minimum": 0
+          },
+          {
+            "type": "integer",
+            "minimum": 1
+          }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "minItems": 0
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "after"
+        ],
+        "properties": {
+          "after": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "event_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      },
+      "minItems": 0
+    }
+  }
+}

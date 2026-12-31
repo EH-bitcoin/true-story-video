@@ -1,0 +1,60 @@
+{
+  "fps": 24,
+  "shots": [
+    {
+      "id": "moth",
+      "frames": 72,
+      "window": [426, 792],
+      "from": [870, 1408, 698],
+      "to": [862, 1408, 434],
+      "matte": "efe8d8",
+      "claims": ["date", "meaning", "relay"],
+      "zh": "bug 这个叫法，比它早了几十年。",
+      "en": "The term came decades earlier."
+    },
+    {
+      "id": "edison",
+      "frames": 96,
+      "window": [630, 322],
+      "from": [1550, 1686, 382],
+      "to": [1550, 1680, 518],
+      "matte": "972d20",
+      "claims": ["meaning", "line"],
+      "zh": "他用这个词，指的是故障。",
+      "en": "He meant a fault."
+    },
+    {
+      "id": "relay",
+      "frames": 84,
+      "window": [0, 762],
+      "from": [1858, 1332, 1286],
+      "to": [1790, 1350, 1066],
+      "matte": "191c1c",
+      "claims": ["date", "relay"],
+      "zh": "位置也写了，在 F 面板。",
+      "en": "The note specifies panel F."
+    },
+    {
+      "id": "tape",
+      "frames": 78,
+      "window": [262, 876],
+      "from": [484, 1410, 910],
+      "to": [729, 1430, 1294],
+      "matte": "efe8d8",
+      "claims": ["relay", "date"],
+      "zh": "就在 15 点 45 分那一栏。",
+      "en": "Right there in the 15:45 entry."
+    },
+    {
+      "id": "punchline",
+      "frames": 126,
+      "window": [394, 516],
+      "from": [1320, 1370, 2430],
+      "to": [1320, 1410, 1980],
+      "matte": "efe8d8",
+      "claims": ["line", "reading", "meaning"],
+      "zh": "留意胶带下方的 actual。",
+      "en": "Look for actual below the tape."
+    }
+  ]
+}

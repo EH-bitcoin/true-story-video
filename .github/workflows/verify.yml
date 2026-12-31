@@ -6,20 +6,38 @@ permissions:
 
 jobs:
   portable:
-    name: ${{ matrix.os }}
+    name: ${{ matrix.os }} · Python ${{ matrix.python }}
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.12", "3.14"]
+        include:
+          - os: ubuntu-22.04
+            python: "3.8"
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
-          python-version: "3.12"
-      - name: Provide an FFmpeg binary
+          python-version: ${{ matrix.python }}
+      - name: Provide the legacy binary on Python 3.8
+        if: matrix.python == '3.8'
+        run: python -m pip install --disable-pip-version-check imageio-ffmpeg==0.5.1
+      - name: Provide an FFmpeg executable
+        if: matrix.python != '3.8'
         run: python -m pip install --disable-pip-version-check imageio-ffmpeg==0.6.0
-      - name: Build, unpack and exercise the public files
-        run: python -m unittest discover -s tests -v
+      - name: Install independent readers and Chromium for the expanded checks
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.12'
+        run: |
+          python -m pip install -r requirements-test.txt
+          python -m playwright install --with-deps chromium
+      - name: Verify installed artifacts and media behavior
+        run: python -B -m unittest discover -s tests -v
+      - name: Compare moving plates and a deliberately repeated frame
+        run: python -B evals/test_native_compare.py
+      - name: Require all optional checks on the expanded job
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.12'
+        run: python tools/test_extended.py

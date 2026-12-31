@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; img-src 'self' data: file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>真事短视频 · 私人试映</title>
+<style>
+:root{--back:#f3efdf;--paper:#faf8f0;--ink:#172e29;--rule:#b8b8a7;--hot:#a32d18;--muted:#52615a}
+*{box-sizing:border-box}
+body{background:var(--back);color:var(--ink);margin:0;font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--hot)}
+button{font:inherit;color:inherit;background:transparent;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid #c14828;outline-offset:4px}
+main{max-width:1180px;margin:auto;padding:0 46px}
+header,footer,.bar,.links,.take,.reel,.brand{display:flex;align-items:center;gap:16px}
+header,footer,.bar{justify-content:space-between}
+header{height:88px;border-bottom:1px solid var(--ink)}
+.brand{gap:12px;font-weight:800;font-size:18px;letter-spacing:1px}
+.mark{width:34px;height:34px;flex:none}
+small,.mono,.num{font-family:Consolas,"Courier New",monospace;font-size:13px;letter-spacing:1px}
+header small,footer small{color:var(--muted)}
+nav{display:flex;align-items:center;gap:22px;font-size:14px}
+nav a{text-decoration:none}
+.download{padding:9px 18px;background:var(--ink);color:var(--back);display:inline-flex;gap:18px;align-items:center;border-radius:2px}
+.download:hover{background:var(--hot);color:white}
+.focus{display:grid;grid-template-columns:46% 1fr;align-items:center;gap:6%;padding:40px 0 48px}
+.viewer{padding:24px 0;display:flex;align-items:center;justify-content:center;background:#162323;position:relative;isolation:isolate}
+.viewer:before,.viewer:after{content:"";position:absolute;top:20px;bottom:20px;width:6px;background:repeating-linear-gradient(#565b4d 0 9px,transparent 9px 19px);z-index:-1}
+.viewer:before{left:13px}.viewer:after{right:13px}
+video{display:block;aspect-ratio:9/16;width:min(82%,38vh);min-width:218px;max-height:76vh;object-fit:contain;background:#070909;box-shadow:0 0 0 1px #55625e}
+video::cue{background:rgba(3,12,15,.8);color:white;font-size:1em}
+.kicker{color:var(--hot);text-transform:uppercase;font-weight:700}
+h1,h2{font-family:"Noto Serif SC","Songti SC",STSong,SimSun,serif;font-weight:700;letter-spacing:-.035em}
+h1{font-size:clamp(44px,5.25vw,74px);line-height:1.22;margin:14px 0 20px}
+h2{font-size:clamp(31px,3.4vw,50px);line-height:1.25;margin:12px 0}
+p{margin:0}
+#note{font-size:17px;max-width:29em;color:#303e37;min-height:3.3em}
+#detail,.local{font-size:13px;color:var(--muted);line-height:1.7}.local{margin-top:3px}#local{font-family:Consolas,monospace}
+.links{margin:25px 0 12px;flex-wrap:wrap;gap:9px 26px;font-size:14px;font-weight:600}
+.links a:first-child{color:var(--hot)}
+.list{border-top:1px solid var(--ink);margin-top:30px}
+.reel{width:100%;border-bottom:1px solid var(--rule);text-align:left;min-height:77px;gap:15px;transition:color .14s ease}
+.reel[aria-pressed="true"],.reel:hover{color:var(--hot)}
+.reel img{height:55px;width:42px;object-fit:cover;object-position:center 22%;background:#193032}
+.num{width:22px}
+.reel span:last-child{margin-left:auto;font-size:14px}
+.reel strong{font-size:17px}
+.reel b{font-size:12px;opacity:0;margin-left:2px}
+.reel[aria-pressed="true"] b{opacity:1}
+.auditions{padding:40px 0;border-top:1px solid var(--ink);display:grid;grid-template-columns:39% 1fr;gap:9%}
+.auditions p{font-size:15px}
+.takes{border-top:1px solid var(--rule)}
+.take{padding:12px 0;border-bottom:1px solid var(--rule);min-height:70px}
+.take a{color:var(--muted);font-size:13px;white-space:nowrap}
+.play{height:36px;width:36px;background:var(--ink);color:white;border-radius:50%;font-size:14px;flex:none}
+.play.active{background:var(--hot)}
+input[type=range]{flex:1;min-width:40px;accent-color:var(--hot);cursor:pointer;height:6px}
+details{margin-top:18px;font-size:14px}
+summary{color:var(--hot);cursor:pointer;font-weight:700}
+details p{padding-top:12px}
+footer{padding:22px 0 46px;border-top:1px solid var(--ink);font-size:13px}
+@media (max-width:860px){main{padding:0 24px}.focus{grid-template-columns:43% 1fr;gap:5%}.reel{gap:9px}.reel strong{font-size:15px}header small,.reel b{display:none}.viewer{padding:22px 0}.take{gap:11px}.links{gap:8px 18px}}
+@media (max-width:680px){main{padding:0 17px}header{height:68px}.brand{font-size:16px;gap:7px}.mark{width:26px;height:26px}.download{padding:7px 9px;gap:4px}nav{font-size:13px;gap:9px}nav a:first-child{display:none}.focus,.auditions{display:flex;flex-direction:column;gap:24px;padding:22px 0 28px}.viewer{width:100%;padding:10px 0}.viewer:before,.viewer:after{top:10px;bottom:10px}video{width:min(74%,34vh);min-width:0;max-height:none}article,.takes{width:100%}h1{font-size:44px;margin:6px 0 11px}.links{margin:14px 0 9px}#note{font-size:16px;min-height:0}.list{margin-top:16px}.reel{gap:10px;min-height:68px}.reel .num{width:18px}.reel img{height:47px;width:36px}.reel strong{font-size:16px}.take{gap:10px}.take .mono{letter-spacing:0}footer{display:grid;gap:9px}footer small{font-size:12px}}
+@media(max-width:350px){.download span{display:none}.brand{font-size:15px}nav{gap:7px;font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">
+<svg viewBox="0 0 40 40" class="mark" role="img" aria-label="声波与银幕"><rect x="0" y="1" width="40" height="38" fill="#a32d18" rx="3"/><path d="M8 18v4m6-10v16m6-20v24m6-18v12m6-9v6" stroke="#faf8f0" stroke-width="3" stroke-linecap="round"/></svg>
+真事短视频 <small>OPEN / RC.3</small></div>
+<nav><a href="#audition">试听旁白</a><a href="五题盲读.html">盲读</a><a href="给其他Agent的测试说明.md">测试题</a><a class="download" href="@@RELEASE@@" download>下载技能包 <span>↓</span></a></nav>
+</header>
+<section class="focus" aria-label="试映影片">
+<div class="viewer"><video id="film" controls playsinline preload="metadata" aria-label="播放短片"></video></div>
+<article>
+<div class="bar"><span class="mono kicker" id="counter">01 / 03</span><span class="mono" id="stamp">24 FPS</span></div>
+<h1 id="title" aria-live="polite">地球这头</h1>
+<p id="note"></p>
+<div class="links"><a id="preview" target="_blank" rel="noopener" hidden>打开字幕版 ↗</a><a id="master" target="_blank" rel="noopener">打开母片 ↗</a><a id="edit" download>剪辑包 ZIP</a><a id="credits" target="_blank" rel="noopener">来源与授权</a></div>
+<p id="detail"></p><p class="local">文件在 <span id="local"></span>，也可右键另存。</p>
+<div class="list" aria-label="选择短片"></div>
+</article>
+</section>
+<section class="auditions" id="audition">
+<article><span class="mono kicker">VOICE / 01—03</span><h2>哪一条接得住原声？</h2>
+<p>同一个声音，三条导语。哪一句念得最像你身边的人？也可以三条都不选。</p>
+<div class="links"><a href="screening/listen.html">打开双轨盲听</a><a href="五题盲读.html">盲读五组新旧稿</a><a href="screening/试听与盲审.txt">查看复盘</a></div>
+</article>
+<div>
+<div class="takes"></div>
+<details><summary>揭晓三条导语</summary>
+<p>01 是 RC.3 初稿，02 是 RC.2 初稿，03 是复听后的改写。独立 Agent 选了 03。三个版本文字不同，只能比较整体听感。使用本地普通话合成，未调用付费服务。</p>
+</details>
+</div>
+</section>
+<footer><span>本机试映 · 仅供核验与再剪</span><small>TRUE STORY VIDEO OPEN &nbsp; 2.0.0-rc.3</small><a href="给其他Agent的测试说明.md">给其他 Agent 的测试说明 ↗</a></footer>
+</main>
+<script>
+'use strict';
+const films=[
+ ['radio','地球这头','23','1080 × 1920','地球这头.mp4','radio.mp4','阿姆斯特朗报了个地名。休斯敦刚要复述，就卡了一下。','试映版已带中文字幕。剪辑包对应可切换字幕的母片。'],
+ ['logbook','还真找着一只','19','720 × 1280','logbook.mp4','logbook.mp4','有人用胶带把飞蛾贴进了故障日志。再往下看一行，写日志的人还开了个玩笑。','全片静音。剪辑包有两版底片，镜头长短和取景可改。'],
+ ['apollo','倒数到零的时候','15','720 × 1280','liftoff.mp4','liftoff.mp4','广播喊到零，火箭什么时候离地？听过那几秒，再对照任务记录里的两个时刻。','NASA 发射原声。可切换中文字幕。']
+];
+const $=x=>document.getElementById(x), film=$('film'), takes=[];
+const node=(tag,cls,value)=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el};
+const apollo=/*@@CAPTIONS@@*/[];
+const subtitles=film.addTextTrack('captions','中文','zh');
+if(typeof VTTCue!=='undefined') for(const [start,end,words] of apollo){
+ const cue=new VTTCue(start,end,words),log=end===15;
+ // Keep the broadcast clear of the rocket and waveform, even with mobile transport controls visible.
+ cue.snapToLines=false;cue.position=log?50:30;cue.size=log?98:56;cue.line=log?22.2:64.5;
+ subtitles.addCue(cue)
+}
+const pad=n=>String(n).padStart(2,'0');
+let which=-1;
+function stopOthers(current){
+ [film,...takes].forEach(player=>{if(player!==current)player.pause()})
+}
+film.addEventListener('play',()=>stopOthers(film));
+function loadFilm(i,focus){
+ const [key,title,seconds,dim,show,master,note,detail]=films[i], dir='screening/'+key+'/';
+ stopOthers(null);
+ if(which!==i){
+  which=i;film.poster=dir+'poster.jpg';film.src=dir+show;film.setAttribute('aria-label','播放《'+title+'》');
+  $('counter').textContent=pad(i+1)+' / 03';$('stamp').textContent=dim+'　24 FPS';
+  $('local').textContent=dir;
+  $('title').textContent=title;$('note').textContent=note;$('detail').textContent=detail;
+  $('preview').hidden=show===master;$('preview').href=dir+show;
+  $('master').href=dir+master;
+  $('edit').href=dir+title+'-剪辑包.zip';$('edit').download=title+'-剪辑包.zip';$('credits').href=dir+'CREDITS.md';
+  document.querySelectorAll('.reel').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+  subtitles.mode=i===2?'showing':'disabled';
+ }
+ if(focus){film.currentTime=0;film.play().catch(()=>film.focus());if(matchMedia('(max-width:680px)').matches) film.scrollIntoView({block:'center'})}
+}
+film.onloadedmetadata=()=>{subtitles.mode=which===2?'showing':'disabled'};
+films.forEach(([key,title,seconds],i)=>{
+ const btn=node('button','reel',''),img=node('img','','');
+ img.src='screening/'+key+'/poster.jpg';img.alt='';
+ btn.append(node('span','num',pad(i+1)),img,node('strong','',title),node('b','','▶'),node('span','mono','00:'+seconds));
+ btn.onclick=()=>loadFilm(i,true);document.querySelector('.list').append(btn)
+});
+for(let i=1;i<=3;i++){
+ const row=node('div','take',''),play=node('button','play','▶'),time=node('span','mono','00 / —'),slider=node('input','','');
+ const link=node('a','','WAV ↗'),a=new Audio();a.preload='metadata';a.src='screening/takes/'+i+'.wav';
+ takes.push(a);link.href=a.src;link.target='_blank';link.rel='noopener';link.setAttribute('aria-label','打开试音 '+i+' WAV 文件');
+ slider.type='range';slider.min='0';slider.max='1';slider.step='0.01';slider.value=0;
+ slider.setAttribute('aria-label','试音 '+i+' 进度');play.setAttribute('aria-label','播放试音 '+i);
+ const sync=()=>{slider.value=a.currentTime;time.textContent=pad(Math.floor(a.currentTime))+' / '+pad(Math.ceil(a.duration||0))};
+ slider.oninput=()=>{if(a.readyState>=1)a.currentTime=Number(slider.value)};
+ a.onloadedmetadata=()=>{slider.max=a.duration;sync()};a.ontimeupdate=sync;
+ a.onplay=()=>{stopOthers(a);play.classList.add('active');play.textContent='Ⅱ';play.setAttribute('aria-label','暂停试音 '+i)};
+ a.onpause=()=>{play.classList.remove('active');play.textContent='▶';play.setAttribute('aria-label','播放试音 '+i)};
+ play.onclick=()=>{if(a.paused)a.play().catch(()=>time.textContent='请用 WAV');else a.pause()};
+ row.append(node('span','num',pad(i)),play,slider,time,link);document.querySelector('.takes').append(row)
+}
+loadFilm(0,false);
+</script>
+</body>
+</html>

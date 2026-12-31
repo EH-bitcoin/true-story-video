@@ -1,0 +1,14 @@
+{
+  "schema": "voice-edit/1",
+  "sample_rate": 44100,
+  "samples": 661500,
+  "clips": [
+    {
+      "source": "countdown.mp3",
+      "in_sample": 0,
+      "out_sample": 550809,
+      "at_sample": 0
+    }
+  ],
+  "fade_ms": 40
+}

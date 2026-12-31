@@ -31,6 +31,9 @@ h2{font-size:clamp(21px,2vw,27px);font-weight:600;letter-spacing:-.035em;margin:
 .primary:hover{background:#36463e}.text-link{text-decoration:none}
 .command{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 10px 9px 12px;border:1px solid var(--rule);border-radius:3px;font:12px/1.65 ui-monospace,monospace}
 .command code{overflow-wrap:anywhere}
+.preview-links{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:14px;line-height:1.5}
+.preview-links a:first-child{color:var(--copper);font-weight:600}
+.preview-links a:hover{color:var(--copper)}
 button{font:inherit;color:var(--ink);padding:4px 6px;border:1px solid var(--rule);border-radius:2px;background:transparent;cursor:pointer}
 button[hidden]{display:none}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

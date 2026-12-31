@@ -1,0 +1,22 @@
+name: Compatibility or media bug
+description: Report a small, reproducible failure without sharing private recordings
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Skill version and client
+      description: Include the edition name and client version.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python and FFmpeg versions, relevant doctor capabilities
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Minimal command, expected behavior, actual result and redacted JSON. Use the public sample or a synthetic fixture. Report vulnerabilities privately.
+    validations:
+      required: true

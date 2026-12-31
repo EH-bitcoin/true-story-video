@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source alignment in seconds",
+  "type": "object",
+  "required": [
+    "schema",
+    "unit",
+    "segments"
+  ],
+  "properties": {
+    "schema": {
+      "const": "alignment/1"
+    },
+    "unit": {
+      "enum": [
+        "character",
+        "word",
+        "phrase"
+      ]
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "start",
+          "end"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

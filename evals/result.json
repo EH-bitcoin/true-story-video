@@ -1,0 +1,21 @@
+{
+  "edition": null,
+  "zip_sha256": null,
+  "case_id": null,
+  "client": null,
+  "model": null,
+  "platform": null,
+  "versions": {
+    "python": null,
+    "ffmpeg": null
+  },
+  "invocation": null,
+  "observed_selection": null,
+  "attempts": null,
+  "checks": [],
+  "playback": null,
+  "network_used": null,
+  "external_cost": null,
+  "limitations": [],
+  "comments": null
+}

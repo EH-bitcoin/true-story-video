@@ -1,0 +1,10 @@
+{
+  "schema": "shot/1",
+  "fps": 24,
+  "frames": 84,
+  "size": [540, 960],
+  "layers": [
+    {"file": "logbook.jpg", "xy": [-564, -591], "to": [-245, -591], "width": 2190}
+  ],
+  "marks": {"find": 66}
+}

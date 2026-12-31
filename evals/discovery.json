@@ -1,0 +1,62 @@
+[
+  {
+    "id": "T1",
+    "mode": "automatic",
+    "should_select": true,
+    "prompt": "把这页航海日志做成 40 秒无声档案片，保留原始页码，别配音。"
+  },
+  {
+    "id": "T2",
+    "mode": "automatic",
+    "should_select": true,
+    "prompt": "Use my field recording and two museum entries to make a factual mini-documentary I can recut."
+  },
+  {
+    "id": "T3",
+    "mode": "automatic",
+    "should_select": true,
+    "prompt": "この史料から、出典を残した短いドキュメンタリーを作って。"
+  },
+  {
+    "id": "T4",
+    "mode": "automatic",
+    "should_select": true,
+    "prompt": "这条历史短片有一句读得像通知，只写补录意见，别改工程。"
+  },
+  {
+    "id": "T5",
+    "mode": "automatic",
+    "should_select": true,
+    "prompt": "Our documentary lost a shot source. Audit the handoff and identify which claim the shot supports."
+  },
+  {
+    "id": "T6",
+    "mode": "automatic",
+    "should_select": false,
+    "prompt": "写一个完全虚构的太空冒险喜剧，情节不需要任何史料。"
+  },
+  {
+    "id": "T7",
+    "mode": "automatic",
+    "should_select": false,
+    "prompt": "Please just transcribe this private meeting, with no film or editing project."
+  },
+  {
+    "id": "T8",
+    "mode": "automatic",
+    "should_select": false,
+    "prompt": "How do I animate a product logo using a CSS transform?"
+  },
+  {
+    "id": "T9",
+    "mode": "automatic",
+    "should_select": false,
+    "prompt": "给我的播客播音员写一封年会邀请函。"
+  },
+  {
+    "id": "T10",
+    "mode": "automatic",
+    "should_select": false,
+    "prompt": "Install FFmpeg and print its version."
+  }
+]

@@ -1,0 +1,581 @@
+{
+  "fps": 24,
+  "frames": 1812,
+  "subs": [
+    {
+      "id": "C01",
+      "zh": "我想让这匹马跑起来",
+      "source_in": 0.08,
+      "source_out": 1.6,
+      "onset": 5,
+      "offset": 41,
+      "a": 0,
+      "b": 46
+    },
+    {
+      "id": "C02",
+      "zh": "可你看，跑着跑着",
+      "source_in": 2.08,
+      "source_out": 3.84,
+      "onset": 53,
+      "offset": 95,
+      "a": 51,
+      "b": 96
+    },
+    {
+      "id": "C03",
+      "zh": "它怎么又停了？",
+      "source_in": 3.92,
+      "source_out": 4.88,
+      "onset": 97,
+      "offset": 120,
+      "a": 96,
+      "b": 125
+    },
+    {
+      "id": "C04",
+      "zh": "这十二张照片",
+      "source_in": 5.68,
+      "source_out": 6.88,
+      "onset": 139,
+      "offset": 168,
+      "a": 137,
+      "b": 168
+    },
+    {
+      "id": "C05",
+      "zh": "要是只能拿掉一张",
+      "source_in": 6.96,
+      "source_out": 8.48,
+      "onset": 170,
+      "offset": 207,
+      "a": 168,
+      "b": 206
+    },
+    {
+      "id": "C06",
+      "zh": "你会选哪张呢？",
+      "source_in": 8.56,
+      "source_out": 9.44,
+      "onset": 208,
+      "offset": 230,
+      "a": 206,
+      "b": 240
+    },
+    {
+      "id": "C07",
+      "zh": "有个提示",
+      "source_in": 10.16,
+      "source_out": 11.12,
+      "onset": 266,
+      "offset": 289,
+      "a": 264,
+      "b": 289
+    },
+    {
+      "id": "C08",
+      "zh": "就在马背上",
+      "source_in": 11.2,
+      "source_out": 12.08,
+      "onset": 291,
+      "offset": 312,
+      "a": 289,
+      "b": 326
+    },
+    {
+      "id": "C09",
+      "zh": "你看右下角",
+      "source_in": 12.56,
+      "source_out": 13.68,
+      "onset": 328,
+      "offset": 355,
+      "a": 326,
+      "b": 357
+    },
+    {
+      "id": "C10",
+      "zh": "骑手坐得笔直",
+      "source_in": 13.84,
+      "source_out": 15.12,
+      "onset": 359,
+      "offset": 390,
+      "a": 357,
+      "b": 394
+    },
+    {
+      "id": "C11",
+      "zh": "马也稳稳地站着",
+      "source_in": 15.36,
+      "source_out": 16.48,
+      "onset": 396,
+      "offset": 423,
+      "a": 394,
+      "b": 428
+    },
+    {
+      "id": "C12",
+      "zh": "少了这一张……",
+      "source_in": 17.2,
+      "source_out": 18.24,
+      "onset": 440,
+      "offset": 465,
+      "a": 438,
+      "b": 475
+    },
+    {
+      "id": "C13",
+      "zh": "果然就顺了",
+      "source_in": 18.72,
+      "source_out": 19.52,
+      "onset": 490,
+      "offset": 509,
+      "a": 488,
+      "b": 514
+    },
+    {
+      "id": "C14",
+      "zh": "这匹马叫莎莉",
+      "source_in": 20.2,
+      "source_out": 21.36,
+      "onset": 537,
+      "offset": 565,
+      "a": 535,
+      "b": 572
+    },
+    {
+      "id": "C15",
+      "zh": "拍下它的那天",
+      "source_in": 21.76,
+      "source_out": 22.8,
+      "onset": 574,
+      "offset": 599,
+      "a": 572,
+      "b": 603
+    },
+    {
+      "id": "C16",
+      "zh": "是1878年6月19号",
+      "source_in": 23.04,
+      "source_out": 25.12,
+      "onset": 605,
+      "offset": 655,
+      "a": 603,
+      "b": 660
+    },
+    {
+      "id": "C17",
+      "zh": "摄影师迈布里奇",
+      "source_in": 25.76,
+      "source_out": 27.12,
+      "onset": 673,
+      "offset": 706,
+      "a": 671,
+      "b": 704
+    },
+    {
+      "id": "C18",
+      "zh": "把十二台相机",
+      "source_in": 27.12,
+      "source_out": 28.32,
+      "onset": 706,
+      "offset": 735,
+      "a": 704,
+      "b": 733
+    },
+    {
+      "id": "C19",
+      "zh": "排在跑道旁",
+      "source_in": 28.32,
+      "source_out": 29.44,
+      "onset": 735,
+      "offset": 767,
+      "a": 733,
+      "b": 768
+    },
+    {
+      "id": "C20",
+      "zh": "想看看马跑起来的时候",
+      "source_in": 29.6,
+      "source_out": 31.28,
+      "onset": 770,
+      "offset": 811,
+      "a": 768,
+      "b": 813
+    },
+    {
+      "id": "C21",
+      "zh": "到底有没有一瞬间",
+      "source_in": 31.44,
+      "source_out": 32.64,
+      "onset": 815,
+      "offset": 843,
+      "a": 813,
+      "b": 845
+    },
+    {
+      "id": "C22",
+      "zh": "四只蹄子都不沾地",
+      "source_in": 32.8,
+      "source_out": 34.08,
+      "onset": 847,
+      "offset": 878,
+      "a": 845,
+      "b": 888
+    },
+    {
+      "id": "C23",
+      "zh": "要是让我画",
+      "source_in": 34.72,
+      "source_out": 35.52,
+      "onset": 898,
+      "offset": 917,
+      "a": 896,
+      "b": 919
+    },
+    {
+      "id": "C24",
+      "zh": "我大概也会画成这样",
+      "source_in": 35.68,
+      "source_out": 37.2,
+      "onset": 921,
+      "offset": 958,
+      "a": 919,
+      "b": 960
+    },
+    {
+      "id": "C25",
+      "zh": "前后腿都伸直了",
+      "source_in": 37.36,
+      "source_out": 38.56,
+      "onset": 962,
+      "offset": 990,
+      "a": 960,
+      "b": 995
+    },
+    {
+      "id": "C26",
+      "zh": "可是你看第七张",
+      "source_in": 39.16,
+      "source_out": 40.4,
+      "onset": 1005,
+      "offset": 1041,
+      "a": 1003,
+      "b": 1042
+    },
+    {
+      "id": "C27",
+      "zh": "这两只蹄子还踩着地呢",
+      "source_in": 40.56,
+      "source_out": 42.24,
+      "onset": 1044,
+      "offset": 1085,
+      "a": 1042,
+      "b": 1090
+    },
+    {
+      "id": "C28",
+      "zh": "咱们往回倒几张",
+      "source_in": 42.88,
+      "source_out": 44.0,
+      "onset": 1103,
+      "offset": 1130,
+      "a": 1101,
+      "b": 1140
+    },
+    {
+      "id": "C29",
+      "zh": "再看马肚子底下",
+      "source_in": 44.64,
+      "source_out": 45.68,
+      "onset": 1169,
+      "offset": 1194,
+      "a": 1167,
+      "b": 1199
+    },
+    {
+      "id": "C30",
+      "zh": "蹄子跟地面之间",
+      "source_in": 46.4,
+      "source_out": 47.76,
+      "onset": 1216,
+      "offset": 1248,
+      "a": 1214,
+      "b": 1250
+    },
+    {
+      "id": "C31",
+      "zh": "有一道缝",
+      "source_in": 47.92,
+      "source_out": 48.64,
+      "onset": 1252,
+      "offset": 1269,
+      "a": 1250,
+      "b": 1279
+    },
+    {
+      "id": "C32",
+      "zh": "原来莎莉是把腿收起来的时候",
+      "source_in": 49.2,
+      "source_out": 51.28,
+      "onset": 1287,
+      "offset": 1337,
+      "a": 1285,
+      "b": 1340
+    },
+    {
+      "id": "C33",
+      "zh": "才腾空的",
+      "source_in": 51.52,
+      "source_out": 52.08,
+      "onset": 1342,
+      "offset": 1356,
+      "a": 1340,
+      "b": 1361
+    },
+    {
+      "id": "C34",
+      "zh": "后来我在斯坦福大学",
+      "source_in": 52.8,
+      "source_out": 54.32,
+      "onset": 1382,
+      "offset": 1419,
+      "a": 1380,
+      "b": 1417
+    },
+    {
+      "id": "C35",
+      "zh": "收藏的一本相册里",
+      "source_in": 54.32,
+      "source_out": 55.6,
+      "onset": 1419,
+      "offset": 1449,
+      "a": 1417,
+      "b": 1451
+    },
+    {
+      "id": "C36",
+      "zh": "又见到了莎莉",
+      "source_in": 55.76,
+      "source_out": 56.64,
+      "onset": 1453,
+      "offset": 1474,
+      "a": 1451,
+      "b": 1479
+    },
+    {
+      "id": "C37",
+      "zh": "这一页，前两排都是四张",
+      "source_in": 57.2,
+      "source_out": 59.36,
+      "onset": 1493,
+      "offset": 1545,
+      "a": 1491,
+      "b": 1552
+    },
+    {
+      "id": "C38",
+      "zh": "你猜最后一排有几张？",
+      "source_in": 59.68,
+      "source_out": 61.2,
+      "onset": 1552,
+      "offset": 1589,
+      "a": 1552,
+      "b": 1599
+    },
+    {
+      "id": "C39",
+      "zh": "三张",
+      "source_in": 62.08,
+      "source_out": 62.4,
+      "onset": 1631,
+      "offset": 1639,
+      "a": 1629,
+      "b": 1651
+    },
+    {
+      "id": "C40",
+      "zh": "加起来十一张",
+      "source_in": 63.0,
+      "source_out": 64.08,
+      "onset": 1653,
+      "offset": 1679,
+      "a": 1651,
+      "b": 1686
+    },
+    {
+      "id": "C41",
+      "zh": "少的，正好就是",
+      "source_in": 64.64,
+      "source_out": 65.76,
+      "onset": 1695,
+      "offset": 1722,
+      "a": 1693,
+      "b": 1720
+    },
+    {
+      "id": "C42",
+      "zh": "你刚才拿掉的那一张",
+      "source_in": 65.76,
+      "source_out": 67.12,
+      "onset": 1722,
+      "offset": 1755,
+      "a": 1720,
+      "b": 1765
+    }
+  ],
+  "extra_silence": [
+    [
+      0,
+      3
+    ],
+    [
+      9.92,
+      19
+    ],
+    [
+      12.38,
+      5
+    ],
+    [
+      18.477,
+      14
+    ],
+    [
+      19.916,
+      11
+    ],
+    [
+      25.545,
+      3
+    ],
+    [
+      29.154,
+      5
+    ],
+    [
+      34.38,
+      5
+    ],
+    [
+      40.353,
+      6
+    ],
+    [
+      42.58,
+      3
+    ],
+    [
+      44.34,
+      24
+    ],
+    [
+      46.02,
+      4
+    ],
+    [
+      48.786,
+      4
+    ],
+    [
+      52.36,
+      9
+    ],
+    [
+      56.706,
+      5
+    ],
+    [
+      61.62,
+      21
+    ],
+    [
+      64.26,
+      3
+    ]
+  ],
+  "beats": [
+    {
+      "after": "C06",
+      "purpose": "observe",
+      "note": "找到可能应取走的那张，先别报出位置。"
+    },
+    {
+      "after": "C08",
+      "purpose": "observe",
+      "note": "看马背上的人。"
+    },
+    {
+      "after": "C12",
+      "purpose": "action",
+      "note": "马恢复连续奔跑，比“果然”先半秒。",
+      "event_frame": 478
+    },
+    {
+      "after": "C13",
+      "purpose": "observe",
+      "note": "等动作读清再报名字。"
+    },
+    {
+      "after": "C16",
+      "purpose": "breath",
+      "note": "日期后接人名。"
+    },
+    {
+      "after": "C19",
+      "purpose": "breath",
+      "note": "“跑道旁”与“想看看”之间。先听气口归属，别切断吸气。"
+    },
+    {
+      "after": "C22",
+      "purpose": "observe",
+      "note": "给观众想象跑姿的时间。"
+    },
+    {
+      "after": "C26",
+      "purpose": "observe",
+      "note": "定位第七张的蹄子。"
+    },
+    {
+      "after": "C27",
+      "purpose": "breath",
+      "note": "由解释转成一起倒片。"
+    },
+    {
+      "after": "C28",
+      "purpose": "action",
+      "note": "最后一次倒片声，随后看马肚子底下。",
+      "event_frame": 1160
+    },
+    {
+      "after": "C29",
+      "purpose": "observe",
+      "note": "找地面和蹄子之间的缝。"
+    },
+    {
+      "after": "C31",
+      "purpose": "observe",
+      "note": "看清缝再解释。"
+    },
+    {
+      "after": "C33",
+      "purpose": "action",
+      "note": "离开跑姿，转向相册。"
+    },
+    {
+      "after": "C36",
+      "purpose": "observe",
+      "note": "认出相册里的同一匹马。"
+    },
+    {
+      "after": "C38",
+      "purpose": "observe",
+      "note": "末排最后一次点数声，稍后才说“三张”。",
+      "event_frame": 1614
+    },
+    {
+      "after": "C40",
+      "purpose": "breath",
+      "note": "报出总数后再点明少了哪张。"
+    }
+  ]
+}

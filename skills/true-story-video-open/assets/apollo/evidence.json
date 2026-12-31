@@ -1,0 +1,99 @@
+{
+  "schema": "evidence/1",
+  "fps": 24,
+  "frames": 360,
+  "sources": [
+    {
+      "id": "A",
+      "title": "Apollo 11 · We Have a Lift-Off",
+      "uri": "https://www.nasa.gov/wp-content/uploads/2015/01/590320main_ringtone_apollo11_countdown.mp3",
+      "locator": "0.00–12.49 s of the NASA Historical Sounds file, up to the first liftoff call",
+      "credit": "NASA · Apollo 11 launch commentary",
+      "rights": "NASA media guidelines. Educational excerpt. No endorsement. See CREDITS.md.",
+      "asset": "voice/countdown.mp3"
+    },
+    {
+      "id": "B",
+      "title": "Apollo 11 Timeline",
+      "uri": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11i_Timeline.htm",
+      "locator": "16 July 1969, Range zero and Liftoff (umbilical disconnected), elapsed time column",
+      "credit": "NASA History · SP-4029",
+      "rights": "Factual timing values quoted with attribution. Diagram by True Story Video.",
+      "asset": "log-extract.csv"
+    }
+  ],
+  "claims": [
+    {
+      "id": "broadcast",
+      "text": "The announcer says zero, reports engine status and then calls liftoff.",
+      "kind": "observed",
+      "sources": [
+        "A"
+      ]
+    },
+    {
+      "id": "zero",
+      "text": "The mission log gives range zero as the time origin.",
+      "kind": "reported",
+      "sources": [
+        "B"
+      ]
+    },
+    {
+      "id": "liftoff",
+      "text": "The log places liftoff at mission time +0.63 s, marked by umbilical disconnection.",
+      "kind": "reported",
+      "sources": [
+        "B"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "ignition",
+      "in_frame": 0,
+      "out_frame": 64,
+      "visual": "diagram",
+      "claims": [
+        "broadcast"
+      ]
+    },
+    {
+      "id": "countdown",
+      "in_frame": 64,
+      "out_frame": 206,
+      "visual": "diagram",
+      "claims": [
+        "broadcast"
+      ]
+    },
+    {
+      "id": "zero",
+      "in_frame": 206,
+      "out_frame": 274,
+      "visual": "diagram",
+      "claims": [
+        "broadcast"
+      ]
+    },
+    {
+      "id": "call",
+      "in_frame": 274,
+      "out_frame": 300,
+      "visual": "diagram",
+      "claims": [
+        "broadcast"
+      ]
+    },
+    {
+      "id": "record",
+      "in_frame": 300,
+      "out_frame": 360,
+      "visual": "diagram",
+      "claims": [
+        "zero",
+        "liftoff"
+      ]
+    }
+  ]
+}

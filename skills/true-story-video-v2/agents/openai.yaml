@@ -1,0 +1,4 @@
+interface:
+  display_name: "真事短视频 V2 · 自然旁白"
+  short_description: "把真事写成自然讲述，按实录定镜头，核对证据并交付可编辑短片"
+  default_prompt: "用 $true-story-video-v2 把我选的真事做成普通话短片，先写口播、试听配音，再按实录剪画面，交付 MP4 和剪辑 ZIP。"

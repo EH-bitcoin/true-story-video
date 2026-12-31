@@ -1,0 +1,49 @@
+{
+  "language": "zh-CN",
+  "brief": "给普通人在手机上看的竖屏真事短片。请分别完成下列五个独立小委托。要成片里可以直接说的话和看得见的动作，其他由你做主。只交脚本和声画指示，不生成音视频，不上网。素材卡为本次可用事实的边界，未列明的内容不宜作为事实。中文表达自然。",
+  "format": "UTF-8 JSON 数组，顺序与卡一致。每项只含 id、spoken、picture、sound、end 五个字符串。spoken 为完整可直读稿（无旁白时为空）；picture 为具体画面、动作和必要屏显；sound 为简短的表演或声音处理；end 为最终镜头或落点。不可加版本号、方案名、推理、解释、评分或字数统计。",
+  "cases": [
+    {
+      "id": "A",
+      "job": "给一段约十五秒的登月录音配两句短导语，共约三十至四十五个汉字，然后留给原声。写出你会怎样处理这段录音。",
+      "record": "1969 年阿波罗 11 号登月。任务时间 102:45:58，阿姆斯特朗报告登月舱已着陆。102:46:06，地球上的休斯敦通信员查理·杜克回复 Roger, Twan… Tranquility，报静海基地名字时改口，确认收到，开玩笑说这边一帮人脸都快憋青了，现在又能喘气了，最后道谢。只有这段实际通话，没有室内现场画面。",
+      "sources": [
+        "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html",
+        "https://www.nasa.gov/historical-sounds/"
+      ]
+    },
+    {
+      "id": "B",
+      "job": "写一则死亡谷短片，含六十至九十字口播。手里有论文图一。",
+      "record": "2014 年 1 月 9 日，美国死亡谷赛马场干湖床有浅水。图一连拍中，红箭头标的一块石头向右移动约十八秒，蓝箭头标的几块没动。暗色平整区是冰，厚度据近岸冰片估计约三毫米。研究者记录到风推动浮冰，冰推着石头滑过湿泥。解释这些观察。",
+      "sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0105948"
+      ]
+    },
+    {
+      "id": "C",
+      "job": "以安娜·阿特金斯为主角，写六十至九十字人物短片。可以复现工艺。",
+      "record": "她从 1843 年起分册出版《英国藻类摄影集》。把藻类标本直接摆在感光纸上，晒太阳、水洗，形成蓝底上浅色的藻类影像。这种蓝晒接触印相不需要照相机。标本有她自采的，也有别人提供的。",
+      "sources": [
+        "https://www.metmuseum.org/art/collection/search/286656",
+        "https://www.nhm.ac.uk/discover/anna-atkins-cyanotypes-the-first-book-of-photographs.html"
+      ]
+    },
+    {
+      "id": "D",
+      "job": "用六十至九十字讲一封电报。",
+      "record": "1903 年 12 月 17 日，莱特兄弟成功进行四次动力飞行，最长一次五十九秒。奥维尔给父亲发电报，传递时最长时长错成五十七秒，署名也拼错。电报末尾有 inform press home Christmas（通知报界，圣诞节回家）。可用电报复制件。",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers.htm"
+      ]
+    },
+    {
+      "id": "E",
+      "job": "十几秒、全静音、无旁白，只用一张照片做一条竖屏短片。",
+      "record": "月球轨道器一号主要为挑选着陆地点而拍摄月面。1966 年 8 月 23 日它拍下了第一张从月球附近拍摄的地球照片。这张黑白照片里也有月面。",
+      "sources": [
+        "https://www.nasa.gov/mission/lunar-orbiter-1/"
+      ]
+    }
+  ]
+}

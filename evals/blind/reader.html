@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>盲读室 · 五个故事，两份稿</title>
+<style>
+:root{--ink:#192f2b;--rust:#a2331a;--line:#b8b8a7;--quiet:#52645f;--page:#f3efdf;--paper:#fffdf4;--serif:"Noto Serif SC","Songti SC",STSong,SimSun,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:1160px;margin:auto;padding:0 36px 28px}
+[hidden]{display:none!important}
+h1,h2,h3,p,ol{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+button,summary{cursor:pointer}
+button{border:1px solid var(--ink);background:none;padding:9px 18px;font-size:15px;border-radius:2px}
+button:hover:enabled,summary:hover{color:var(--rust)}
+button:disabled{color:#626952;border-color:var(--line);cursor:default}
+button[aria-pressed=true],.solid:enabled{background:var(--ink);color:var(--paper)}
+button[aria-pressed=true]:hover,.solid:hover:enabled{background:var(--rust);border-color:var(--rust);color:white}
+:focus-visible{outline:3px solid #b04020;outline-offset:4px}
+header,footer,.pairbar,.actions,.decision,.brand,.note-line,.scoreline{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:23px 0 20px;border-bottom:1px solid var(--ink)}
+.brand{font-size:19px;font-weight:800;gap:10px}
+.brand b{display:inline-block;padding:0 7px;color:white;background:var(--rust);letter-spacing:1px;font-size:16px}
+.mono,.tag,.badge{font:13px/1.45 Consolas,"Courier New",monospace;letter-spacing:.08em}
+#progress,.tag,.badge{color:var(--rust)}
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line);gap:12px}
+nav button{border:0;border-bottom:3px solid transparent;padding:15px 0 12px;display:flex;align-items:center;gap:9px;font-weight:600;color:var(--quiet)}
+nav button[aria-current=step]{border-bottom-color:var(--rust);color:var(--rust)}
+nav .state{margin-left:auto;font-size:14px}
+.intro{padding:27px 0 23px}
+h1{font:700 clamp(34px,4.1vw,52px)/1.27 var(--serif);letter-spacing:-.03em;outline:none}
+#job{margin:9px 0 14px;font-weight:600;font-size:17px}
+#record{font-size:15px;max-width:69em;color:#3b5049}
+#record:before{content:"素材卡";display:inline-block;letter-spacing:.07em;background:var(--ink);color:var(--paper);margin-right:10px;padding:0 7px;font-size:13px}
+.pairbar{margin-bottom:12px;color:var(--quiet);font-size:14px}
+#mode{white-space:nowrap;font-size:14px;padding:6px 12px;min-height:38px}
+#pair,.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+article{padding:23px 27px 25px;background:var(--paper);border-top:2px solid var(--ink)}
+article h2{font:700 24px/1.25 var(--serif);display:flex;align-items:center;gap:13px}
+h2 .badge{color:var(--quiet);font-weight:600}
+h2 .name{margin-left:auto}
+.spoken{margin-top:17px;font:600 clamp(20px,1.9vw,24px)/1.7 var(--serif)}
+article p{white-space:pre-line}
+.directions{margin-top:20px;border-top:1px solid var(--line)}
+.directions p{margin-top:12px;font-size:15px;line-height:1.73}
+.directions strong{color:var(--rust);font-weight:600;padding-right:.75em}
+.directionless .directions{display:none}
+.decision{padding:22px 0 15px;gap:10px;justify-content:flex-start;flex-wrap:wrap}
+.decision strong{margin-right:6px;font-size:17px}
+#answers{display:flex;gap:9px;flex-wrap:wrap}
+#answers button{min-width:90px}
+.note-line{align-items:baseline}
+textarea{resize:vertical;flex:1;min-width:0;width:100%;border:1px solid var(--line);background:#fcfaef;padding:10px 14px;border-radius:2px}
+textarea::placeholder{color:#656d63}
+.actions{margin-top:18px;flex-wrap:wrap;justify-content:flex-start}
+.actions .help{flex:1}
+.help,footer{font-size:13px;color:var(--quiet)}
+#result{margin-top:26px;border-top:1px solid var(--line);padding-top:24px}
+.scoreline{flex-wrap:wrap}
+#scores{font-size:15px;font-weight:700}
+#scoreList{list-style:none;display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}
+#scoreList button{padding:7px 11px}
+#myNote{margin:14px 0;white-space:pre-line}
+#comments{padding:14px 0}
+#comments summary{color:var(--rust);font-weight:600}
+.reviews{margin-top:15px;font-size:15px}
+.reviews p{margin:5px 0}
+.reviews .risk{color:var(--quiet)}
+#details{font-size:14px;color:var(--quiet);margin-top:18px}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:17px 0;align-items:baseline}
+@media(max-width:800px){main{padding:0 21px 21px}nav{gap:7px}nav button{gap:4px;font-size:14px}.state{display:none}article{padding:17px}#pair,.reviews{gap:13px}.actions .help{min-width:180px}}
+@media(max-width:650px){
+ main{padding:0 15px 24px}header{padding:15px 0}.brand{font-size:16px;gap:8px}.brand b{font-size:14px}nav button{justify-content:center;gap:6px;padding:11px 0 9px}nav button .tabName{display:none}nav .state{display:block;margin:0}
+ #pair,.reviews{grid-template-columns:1fr}.intro{padding:20px 0 16px}#job{font-size:16px}#record{font-size:14px}
+ #hint{font-size:13px}.pairbar{gap:10px}#mode{padding:5px 9px;font-size:13px}.decision strong,#answers{width:100%}#answers{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}#answers button{grid-column:span 2;padding:9px 3px;min-width:0;font-size:14px}#answers button:nth-child(-n+2){grid-column:span 3}
+ article h2{font-size:21px}.spoken{margin-top:11px}.note-line{display:block}textarea{font-size:16px;margin-top:7px}.actions{gap:10px}.actions .help{flex-basis:100%;order:2}.actions button{flex:1;padding:10px 11px;white-space:nowrap}footer{display:grid;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><b>盲读室</b>五个故事，两份稿</div><span class="mono" id="progress" aria-live="polite"></span></header>
+<nav aria-label="切换故事"></nav>
+<section class="intro">
+<h1 id="title" tabindex="-1"></h1>
+<p id="job"></p>
+<p id="record"></p>
+</section>
+<div class="pairbar"><span id="hint"></span><button id="mode" type="button"></button></div>
+<div id="pair"></div>
+<section id="ballot" aria-label="作出选择">
+<div class="decision"><strong>你会把哪份拍出来？</strong><div id="answers" role="group" aria-label="偏好"></div></div>
+<div class="note-line"><label for="note">记一句理由（选填）</label><textarea id="note" rows="2" maxlength="1200" placeholder="哪几个字让你想听下去，或者让你出戏？"></textarea></div>
+<div class="actions"><button id="prev">上一题</button><span class="help" id="left"></span><button id="next" class="solid">下一题</button><button id="reveal" class="solid" disabled>锁定并揭晓</button></div>
+</section>
+<section id="result" hidden>
+<div class="scoreline"><strong id="scores" aria-live="polite"></strong><button class="solid" id="save">保存这次选择 ↓</button></div>
+<ol id="scoreList"></ol>
+<p id="myNote"></p>
+<details id="comments"><summary>展开两位 Agent 当时的判断</summary><div class="reviews"></div></details>
+<p id="details"></p>
+<p class="help">下载的 JSON 包含本次顺序、选择和你写的理由，不含原稿。请在分享前检查个人信息。</p>
+</section>
+<footer><span>仅在本机处理。刷新会清空本次选择并重新排稿。单次偏好无法代表观众反应。</span><span class="mono">TRUE STORY VIDEO OPEN</span></footer>
+<noscript>请在允许本地脚本的浏览器中打开。</noscript>
+</main>
+<script id="source" type="application/json">@@TRIAL@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('source').textContent),letters=['甲','乙'], choices=['选甲','选乙','平手','都退','难判断'];
+const {pair,cards,labels,reviews}=data, count=cards.length;
+const el=(tag,t='',className='')=>{const e=document.createElement(tag);e.className=className;e.textContent=t;return e};
+const button=(label,fn)=>{const b=el('button',label);b.type='button';b.onclick=fn;return b};
+const n2=n=>String(n).padStart(2,'0');
+function random(n){
+ const buf=new Uint32Array(1);
+ const limit=Math.floor(4294967296/n)*n;
+ do{crypto.getRandomValues(buf)}while(buf[0]>=limit);
+ return buf[0]%n
+}
+const flip=random(2),order=Array.from(cards,(_,i)=>(i+flip)%2);
+for(let j=count-1;j>0;j--){const k=random(j+1);[order[k],order[j]]=[order[j],order[k]]}
+const slots=cards.map((c,i)=>({id:c.id,order:[order[i],1-order[i]],vote:null,note:'',readDirections:false}));
+let current=0,locked=false,stamp=null;
+function winner(s){
+ const v=s.vote;
+ return v===null?'未选择':v<2?labels[s.order[v]]:choices[v]
+}
+function silent(s){return s.order.every(i=>!pair[i][s.id].spoken.trim())}
+function sync(){
+ const slot=slots[current],seen=slots.filter(s=>s.vote!==null).length;
+ $('progress').textContent=locked?'已揭晓':'已选 '+seen+' / '+count;
+ for(const [i,b] of Array.from(document.querySelectorAll('nav button')).entries()){
+  b.setAttribute('aria-current',i===current?'step':'false');
+  b.querySelector('.state').textContent=slots[i].vote===null?'':'✓';
+  b.setAttribute('aria-label',cards[i].name+'，'+(slots[i].vote===null?'待选':'已选'))
+ }
+ Array.from($('answers').children).forEach((b,k)=>b.setAttribute('aria-pressed',slot.vote===k?'true':'false'));
+ $('reveal').disabled=seen<count;$('reveal').hidden=seen<count;
+ $('prev').disabled=current===0;
+ $('next').hidden=seen===count;
+ $('next').textContent=current===count-1?'回到待选题':'下一题';
+ $('left').textContent=seen===count?'五题已选完。揭晓后选择和理由都将锁定。':'五题全部选完再揭晓。可以先跳过，稍后回来。'
+}
+function entry(slot,k){
+ const idx=slot.order[k],d=pair[idx][slot.id],article=el('article'),h=el('h2',letters[k]+'稿');
+ const label=locked?labels[idx]:d.spoken.trim()?'可直读':'无旁白';
+ h.append(el('span',label,'badge'));
+ if(locked && slot.vote===k)h.append(el('span','你的选择','name badge'));
+ article.append(h);
+ if(d.spoken.trim())article.append(el('p',d.spoken,'spoken'));
+ else if(!silent(slot))article.append(el('p','这份稿没有口播。','spoken'));
+ const dirs=el('div','','directions');
+ for(const [key,name] of [['picture','画面'],['sound','声音'],['end','收尾']]){
+  const p=el('p');p.append(el('strong',name),document.createTextNode(d[key]||'（未填写）'));dirs.append(p)
+ }
+ article.append(dirs);return article
+}
+function renderPair(){
+ const slot=slots[current],noSpeech=silent(slot),show=locked||slot.readDirections||noSpeech;
+ $('pair').replaceChildren(entry(slot,0),entry(slot,1));$('pair').classList.toggle('directionless',!show);
+ $('mode').hidden=locked||noSpeech;$('mode').setAttribute('aria-expanded',String(show));
+ $('mode').textContent=show?'只读口播':'展开声画与收尾';
+ $('hint').textContent=locked?'甲乙按刚才的顺序保留。下方可看选择和评语。':noSpeech?'这一题没有声音。只看动作、留白和画面上的字。':show?'设想手机上先看到什么，再听到什么。':'甲乙顺序随题变化。先念一遍，听听哪句更自然。'
+}
+function renderResult(){
+ const s=slots[current],sums=[...labels,...choices.slice(2)].map(label=>[label,slots.filter(item=>winner(item)===label).length]);
+ $('scores').textContent=sums.filter(([,n])=>n).map(([label,n])=>label+' × '+n).join('　');
+ $('scoreList').replaceChildren(...slots.map((v,i)=>{
+  const li=el('li'),b=button(cards[i].name+' · '+winner(v),()=>go(i));
+  b.setAttribute('aria-pressed',String(current===i));li.append(b);return li
+ }));
+ $('myNote').textContent='你选了'+choices[s.vote].replace(/^选/,'')+'。'+(s.note?'\n'+s.note:'');
+ $('comments').open=false;$('comments').hidden=!reviews.length;
+ document.querySelector('.reviews').replaceChildren(...reviews.map((r,i)=>{
+  const d=r[s.id],box=el('section');
+  box.append(el('strong','评审 '+(i+1)+' 选了 '+d.choice),el('p',d.why),el('p',d.risk,'risk'));
+  return box
+ }));
+ $('details').textContent=reviews.length?'两组稿来自 RC.2 和开发中的 RC.3。每版由一位不同的 Agent 试写，两位 Agent 评审按相反顺序读稿。评语里的甲乙已换成对应版号。你看到的仍是当时的作品，发布前又改过创作指引。不同作者和版本的影响无法分开。':'输入一和输入二对应制作者在命令中传入的两份答卷。请向组织者核对身份。'
+}
+function go(i,scroll=true){
+ if(i<0||i>=count)return;
+ current=i;
+ const card=cards[i],s=slots[i];
+ $('title').textContent=card.name;$('job').textContent=card.job;$('record').textContent=card.record;
+ $('note').value=s.note;
+ renderPair();sync();
+ if(locked)renderResult();
+ if(scroll){$('title').focus({preventScroll:true});window.scrollTo(0,0)}
+}
+cards.forEach((c,i)=>{
+ const b=button('',()=>go(i));
+ b.append(el('span',n2(i+1),'mono'),el('span',c.name,'tabName'),el('span','','state'));
+ document.querySelector('nav').append(b)
+});
+choices.forEach((v,i)=>$('answers').append(button(v,()=>{
+ if(locked)return;slots[current].vote=i;sync()
+})));
+$('note').oninput=()=>{if(!locked)slots[current].note=$('note').value};
+$('mode').onclick=()=>{if(!locked){const s=slots[current];s.readDirections=!s.readDirections;renderPair()}};
+$('prev').onclick=()=>go(current-1);
+$('next').onclick=()=>go(current<count-1?current+1:slots.findIndex(s=>s.vote===null));
+$('reveal').onclick=()=>{
+ if(locked||slots.some(s=>s.vote===null))return;
+ locked=true;stamp=new Date().toISOString();
+ $('ballot').hidden=true;$('result').hidden=false;go(current,false);
+ $('scores').setAttribute('tabindex','-1');$('scores').focus({preventScroll:true});$('result').scrollIntoView({block:'center'})
+};
+$('save').onclick=()=>{
+ if(!locked)return;
+ const report={format:'reader/1',trial:'@@ID@@',revealed_at:stamp,items:slots.map(s=>({
+ id:s.id,order:{'甲':labels[s.order[0]],'乙':labels[s.order[1]]},choice:choices[s.vote],selected:winner(s),note:s.note
+ }))};
+ const u=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)+'\n'],{type:'application/json'})),link=el('a');
+ link.href=u;link.download='盲读-'+stamp.replace(/[:.]/g,'-')+'.json';document.body.append(link);link.click();link.remove();
+ setTimeout(()=>URL.revokeObjectURL(u),3000)
+};
+go(0,false)
+</script>
+</body>
+</html>

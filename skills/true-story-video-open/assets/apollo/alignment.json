@@ -1,0 +1,56 @@
+{
+  "schema": "alignment/1",
+  "unit": "phrase",
+  "segments": [
+    {
+      "text": "Ignition sequence start.",
+      "start": 0.1,
+      "end": 1.88
+    },
+    {
+      "text": "Six.",
+      "start": 2.69,
+      "end": 2.98
+    },
+    {
+      "text": "Five.",
+      "start": 3.5,
+      "end": 4.04
+    },
+    {
+      "text": "Four.",
+      "start": 4.49,
+      "end": 4.98
+    },
+    {
+      "text": "Three.",
+      "start": 5.4,
+      "end": 5.94
+    },
+    {
+      "text": "Two.",
+      "start": 6.51,
+      "end": 7.08
+    },
+    {
+      "text": "One.",
+      "start": 7.52,
+      "end": 8.11
+    },
+    {
+      "text": "Zero.",
+      "start": 8.59,
+      "end": 9.36
+    },
+    {
+      "text": "All engines running.",
+      "start": 9.42,
+      "end": 10.83
+    },
+    {
+      "text": "Liftoff!",
+      "start": 11.44,
+      "end": 12.44
+    }
+  ]
+}

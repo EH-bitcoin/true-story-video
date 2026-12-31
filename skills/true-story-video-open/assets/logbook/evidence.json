@@ -1,0 +1,121 @@
+{
+  "schema": "evidence/1",
+  "fps": 24,
+  "frames": 456,
+  "shots": [
+    {
+      "id": "moth",
+      "in_frame": 0,
+      "out_frame": 72,
+      "claims": [
+        "date",
+        "meaning",
+        "relay"
+      ],
+      "visual": "archive"
+    },
+    {
+      "id": "edison",
+      "in_frame": 72,
+      "out_frame": 168,
+      "claims": [
+        "meaning",
+        "line"
+      ],
+      "visual": "archive"
+    },
+    {
+      "id": "relay",
+      "in_frame": 168,
+      "out_frame": 252,
+      "claims": [
+        "date",
+        "relay"
+      ],
+      "visual": "archive"
+    },
+    {
+      "id": "tape",
+      "in_frame": 252,
+      "out_frame": 330,
+      "claims": [
+        "relay",
+        "date"
+      ],
+      "visual": "archive"
+    },
+    {
+      "id": "punchline",
+      "in_frame": 330,
+      "out_frame": 456,
+      "claims": [
+        "line",
+        "reading",
+        "meaning"
+      ],
+      "visual": "archive"
+    }
+  ],
+  "sources": [
+    {
+      "id": "photo",
+      "title": "NH 96566-KN · 9 September log entry",
+      "uri": "https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg",
+      "asset": "assets/logbook/logbook.jpg",
+      "credit": "U.S. Naval Historical Center, courtesy of the Naval Surface Warfare Center, Dahlgren, Virginia.",
+      "locator": "Page 92, 1545 entry. Tape at x350–1270 / y1240–1630. Text continues below the tape.",
+      "rights": "U.S. Navy photograph, public domain in the United States. Recompressed. See CREDITS.md."
+    },
+    {
+      "id": "museum",
+      "title": "Log Book With Computer Bug · 1994.0191.01",
+      "uri": "https://www.si.edu/object/log-book-computer-bug%3Anmah_334663",
+      "credit": "Smithsonian National Museum of American History",
+      "locator": "Description, paragraphs 1 and 2. Electrical circuits in the 1870s, then the Mark II incident.",
+      "rights": "Facts paraphrased. No museum image or catalogue copy distributed."
+    }
+  ],
+  "claims": [
+    {
+      "id": "date",
+      "kind": "reported",
+      "sources": [
+        "museum"
+      ],
+      "text": "Engineers on Harvard’s Mark II found a moth in a component in 1947 and taped it into the log."
+    },
+    {
+      "id": "meaning",
+      "kind": "reported",
+      "sources": [
+        "museum"
+      ],
+      "text": "In the 1870s Edison already used bug for faults in electrical circuits."
+    },
+    {
+      "id": "relay",
+      "kind": "observed",
+      "sources": [
+        "photo"
+      ],
+      "text": "Beside the tape the 1545 entry identifies relay 70 on panel F and notes a moth in the relay."
+    },
+    {
+      "id": "line",
+      "kind": "observed",
+      "sources": [
+        "photo"
+      ],
+      "text": "First actual case of bug being found."
+    },
+    {
+      "id": "reading",
+      "kind": "inference",
+      "sources": [
+        "photo",
+        "museum"
+      ],
+      "text": "We read actual as a play on the older term. 头一回，还真找着一只。 is a free rendering."
+    }
+  ]
+}

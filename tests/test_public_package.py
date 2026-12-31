@@ -88,7 +88,9 @@ class PublicPackage(unittest.TestCase):
         frames = self.work / "frames from museum film"
         report = self.call(DEMO / "film.mp4", "--contract", DEMO / "cut.json", "--frames", frames,
                            "--srt", DEMO / "en.srt", "--srt", DEMO / "zh.srt")
-        self.assertEqual((report["measured"]["frames"], report["measured"]["picture_seconds"]), (288, 12))
+        # The frozen V1 reader only sees FFmpeg's decimal pts_time (4 decimals in 4.2).
+        self.assertEqual(report["measured"]["frames"], 288)
+        self.assertAlmostEqual(report["measured"]["picture_seconds"], 12, delta=.0002)
         self.assertFalse(report["measured"]["audio_stream"])
         self.assertEqual([s["cues"] for s in report["subtitles"]], [4, 4])
         self.assertEqual(len(list(frames.glob("*.png"))), 4)

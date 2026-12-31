@@ -2,7 +2,21 @@
 
 Turn a primary source into a short documentary with an AI agent. The skill gives the editor a question to open on, a detail the viewer can inspect, and a way to check the exported film.
 
-[Finished films](https://eh-bitcoin.github.io/true-story-video/#films) · [Play the logbook demo](https://eh-bitcoin.github.io/true-story-video/) · [Download the skill](https://github.com/EH-bitcoin/true-story-video/releases/latest/download/true-story-video.zip) · [Agent instructions](skills/true-story-video/SKILL.md) · [中文说明](README.zh-CN.md)
+[Finished films](https://eh-bitcoin.github.io/true-story-video/#films) · [Stable v1.2.1](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.2.1/true-story-video.zip) · [All releases](https://github.com/EH-bitcoin/true-story-video/releases) · [Changelog](CHANGELOG.md) · [中文说明](README.zh-CN.md)
+
+## Try True Story Video Open RC.6.1
+
+For a night rescue, should the audience see the aircraft at once or find its blinking light in the dark? Try both cuts with the same narration. Open also adds topic checks, Mandarin script editing, blind listening and a comparison between the master and a rebuild from the edit ZIP.
+
+[Download Open](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-2.0.0-rc.6.1.zip) · [Side-by-side ZIP](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-rc6-2.0.0-rc.6.1.zip) · [Release notes](https://github.com/EH-bitcoin/true-story-video/releases/tag/v2.0.0-rc.6.1) · [Workflow diagram in Chinese](https://eh-bitcoin.github.io/true-story-video/docs/media/agent-flow-rc61.html) · [Open guide](OPEN.md)
+
+```sh
+npx skills add EH-bitcoin/true-story-video --skill true-story-video-open
+```
+
+> Use $true-story-video-open to pick a true story, write and audition the narration, then cut the pictures to the recording. Include an editable MotionHarness Pro project.
+
+**2.0.0-rc.6.1 is a prerelease.** Choose the standard Open download for a first install. See [installation and rollback](docs/release-rc6.md) if you already have an Open build. The gallery and instructions for the stable release remain below.
 
 [![Three frames from the Harvard Mark II logbook film. A handwritten 15:45 entry leads to a moth taped to the page.](docs/media/logbook.gif)](https://eh-bitcoin.github.io/true-story-video/)
 
@@ -18,7 +32,7 @@ Open a title to watch or download the film. All three have Mandarin narration by
 | [DART’s last transmission · relaxed remaster](https://eh-bitcoin.github.io/true-story-video/#dart) | 63.6 s | The last two exposures are 0.963 seconds apart. A partial row marks exactly where the final transmission ended. [Sources and credits](examples/dart/SOURCE.md) |
 | [Who moved the rocks in Death Valley? · Yui edition](https://eh-bitcoin.github.io/true-story-video/#death-valley) | 47.6 s | Two stones stay put while a third slides across four field photographs. [Sources and credits](examples/death-valley/SOURCE.md) |
 
-## Make your first short
+## Make your first short with stable v1.2.1
 
 Install with the open Agent Skills CLI from the directory where you want to use the skill.
 

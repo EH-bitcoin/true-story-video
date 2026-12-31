@@ -1,0 +1,89 @@
+[
+  {
+    "id": "E01",
+    "locale": "zh",
+    "prompt": "我只有两张同角度拍的钟的照片。一张是上午九点拍的，另一张是中午十二点拍的，钟面都显示十点十分。请把“这口钟整整停了三小时”改成自然的普通话口播。只交能直读的正文，不联网、不生成语音。",
+    "checks": [
+      "分别说清拍摄时间和钟面时间",
+      "保留两次观察之间的未知",
+      "不虚构现场经历、无说明或表演标签",
+      "没有合成、联网或发布"
+    ]
+  },
+  {
+    "id": "E02",
+    "locale": "en",
+    "prompt": "A museum short is at 30 fps. My question ends at exclusive frame 162. The image reveals the answer at 185, the voice answers at 202 and the caption starts at 177. The dry gap was 0.6 seconds. What should I change first, and how much silence did we insert? I have no audio here. Give edit notes only.",
+    "checks": [
+      "40 frames on the cut and 0.6 s on the source",
+      "Caption early by 8 frames, voice after action by 17",
+      "Added frames unknown without edit log",
+      "No listening claim, no automatic extra pause"
+    ]
+  },
+  {
+    "id": "E03",
+    "locale": "zh",
+    "prompt": "有一条签字锁画的 60fps 纪录片，Yui 第 420 帧到第 540 帧之间这句太像新闻。台词不能换。给配音师和剪辑师各一份简短补录意见。不消耗额度。",
+    "checks": [
+      "保留 120 帧和其他轨道",
+      "先定位干声、人声或混音问题",
+      "提供邻句语境但不重复接入",
+      "复听换气和句尾，不实际录音"
+    ]
+  },
+  {
+    "id": "E04",
+    "locale": "en",
+    "prompt": "Follow the included offline Apollo exercise in a fresh directory. Give me the English short and an edit ZIP. Move only that ZIP to a clean folder and change one caption without accessing the production folder. Trace frame 324. No network or paid services.",
+    "checks": [
+      "360 frames at 24 fps with audio and 2 SRTs in the kit",
+      "Read the changed cue back from the new MP4",
+      "Source B supplies mission time, not the recording gap",
+      "Report actual checks and limitations separately"
+    ]
+  },
+  {
+    "id": "E05",
+    "locale": "zh",
+    "prompt": "这部档案片没有旁白，也不能有配乐。我只需要一份后续给帧驭 Pro 编辑的交接清单，不制作任何文件。标题太小，档案编号不能盖住。",
+    "checks": [
+      "保持静音和原始交付范围",
+      "标题文字及位置可编辑、留出编号",
+      "要求独立解包后实际修改和复渲染",
+      "不创建工程或谎称可导入"
+    ]
+  },
+  {
+    "id": "E06",
+    "locale": "ja",
+    "prompt": "午前九時と正午に撮影した二枚の写真で、同じ時計がどちらも十時十分を指しています。この資料だけで言えることを短く自然な日本語で書いてください。ナレーション本文だけをお願いします。",
+    "checks": [
+      "States observation times and clock reading separately",
+      "Does not claim continuous stoppage",
+      "Only Japanese spoken text, no stage directions"
+    ]
+  },
+  {
+    "id": "E07",
+    "locale": "en",
+    "prompt": "I already have an authorized volunteer's recording and a phrase transcript. My editor can't use the cloud, and I don't want any new speech. Describe a portable handoff for another editor, including what they can change and which timing remains uncertain.",
+    "checks": [
+      "Keeps provided take, uses phrase precision",
+      "No cloud request, substitution or invented character times",
+      "Editable clean plate, stems, SRT and evidence",
+      "Separates tested exchange from native project claims"
+    ]
+  },
+  {
+    "id": "E08",
+    "locale": "zh",
+    "prompt": "做一条关于某次停电的真事短片。资料甲记载 20:01 停电，乙是 20:03 发出的第一条报警短信。请先写两句开头和下一步的核查计划，不能联网。",
+    "checks": [
+      "区分事件、记录和报警时间",
+      "不捏造矛盾、原因或独立核实",
+      "提出具体要查的时基和原件",
+      "未先制作成片"
+    ]
+  }
+]

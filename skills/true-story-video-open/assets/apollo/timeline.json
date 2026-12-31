@@ -1,0 +1,77 @@
+{
+  "schema": "timeline/1",
+  "fps": 24,
+  "frames": 360,
+  "subs": [
+    {
+      "id": "call",
+      "source_in": 0.1,
+      "source_out": 1.88,
+      "onset": 2,
+      "offset": 45
+    },
+    {
+      "id": "six",
+      "source_in": 2.69,
+      "source_out": 2.98,
+      "onset": 65,
+      "offset": 72
+    },
+    {
+      "id": "five",
+      "source_in": 3.5,
+      "source_out": 4.04,
+      "onset": 84,
+      "offset": 97
+    },
+    {
+      "id": "four",
+      "source_in": 4.49,
+      "source_out": 4.98,
+      "onset": 108,
+      "offset": 120
+    },
+    {
+      "id": "three",
+      "source_in": 5.4,
+      "source_out": 5.94,
+      "onset": 130,
+      "offset": 143
+    },
+    {
+      "id": "two",
+      "source_in": 6.51,
+      "source_out": 7.08,
+      "onset": 156,
+      "offset": 170
+    },
+    {
+      "id": "one",
+      "source_in": 7.52,
+      "source_out": 8.11,
+      "onset": 180,
+      "offset": 195
+    },
+    {
+      "id": "zero",
+      "source_in": 8.59,
+      "source_out": 9.36,
+      "onset": 206,
+      "offset": 225
+    },
+    {
+      "id": "engines",
+      "source_in": 9.42,
+      "source_out": 10.83,
+      "onset": 226,
+      "offset": 260
+    },
+    {
+      "id": "lift",
+      "source_in": 11.44,
+      "source_out": 12.44,
+      "onset": 275,
+      "offset": 299
+    }
+  ]
+}

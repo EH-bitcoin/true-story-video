@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Single-lane edit recipe, native sample frames",
+  "type": "object",
+  "required": [
+    "schema",
+    "sample_rate",
+    "samples",
+    "clips"
+  ],
+  "properties": {
+    "schema": {
+      "const": "voice-edit/1"
+    },
+    "sample_rate": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "samples": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "fade_ms": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "clips": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "in_sample",
+          "out_sample",
+          "at_sample"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)(?!.*[.: ](?:/|$))[^\\\\:*?\"<>|\\u0000-\\u001f]+$"
+          },
+          "in_sample": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "out_sample": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "at_sample": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fade_in": {
+            "type": "boolean"
+          },
+          "fade_out": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false
+}

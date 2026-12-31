@@ -2,7 +2,21 @@
 
 给 Agent 一份一手资料，让它把真事剪成一条可以核实的短纪录片。观众先看到疑问，再亲自找到答案所在的那一帧。
 
-[成品展示](https://eh-bitcoin.github.io/true-story-video/?lang=zh#films) · [看日志短片](https://eh-bitcoin.github.io/true-story-video/?lang=zh) · [下载 Skill 包](https://github.com/EH-bitcoin/true-story-video/releases/latest/download/true-story-video.zip) · [可复制的中文指令](skills/true-story-video/START-HERE.zh-CN.md) · [English](README.md)
+[成品展示](https://eh-bitcoin.github.io/true-story-video/?lang=zh#films) · [看日志短片](https://eh-bitcoin.github.io/true-story-video/?lang=zh) · [下载稳定版 v1.2.1](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.2.1/true-story-video.zip) · [所有版本](https://github.com/EH-bitcoin/true-story-video/releases) · [English](README.md)
+
+## 试用新版 Open RC.6.1
+
+同一段旁白，先让观众看到整架飞机，还是让他们自己在夜空里找到一盏红灯？新版会挑出最值得试拍的片段，用同一段声音比较不同拍法。选题查重、中文改稿、难句试听和剪辑包复核也都有了独立工具或指南。
+
+[下载 Open 标准包](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-2.0.0-rc.6.1.zip) · [并行测试包](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-rc6-2.0.0-rc.6.1.zip) · [中文更新日志](CHANGELOG.md) · [交互流程图](https://eh-bitcoin.github.io/true-story-video/docs/media/agent-flow-rc61.html) · [试用指南](OPEN.zh-CN.md)
+
+```sh
+npx skills add EH-bitcoin/true-story-video --skill true-story-video-open
+```
+
+> 用 $true-story-video-open 找一件值得讲的真事，做成中文旁白短片。先写稿试音，再按录音做画面，另交一份能导入帧驭的 Pro 工程。
+
+这是 **2.0.0-rc.6.1 预览版**。第一次试用选标准包。已经装了其他 Open 版本、希望并排比较时，阅读[安装和回退说明](docs/release-rc6.md)。下方影片和稳定版用法继续保留。
 
 [![哈佛 Mark II 工作日志的三个镜头。沿着 15:45 的记录，可以找到贴在纸上的飞蛾。](docs/media/logbook.gif)](https://eh-bitcoin.github.io/true-story-video/?lang=zh)
 
@@ -18,7 +32,7 @@
 | [最后一张，没传完（从容重制版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#dart) | 63.6 秒 | 末两次曝光相隔 0.963 秒。最后一行只传回一部分，原始数据留下了边界。 [来源与署名](examples/dart/SOURCE.md) |
 | [谁推了死亡谷的石头（Yui 普通话版）](https://eh-bitcoin.github.io/true-story-video/?lang=zh#death-valley) | 47.6 秒 | 把四张原照对齐，上面两块石头停在原处，下面那块向右挪了。 [来源与署名](examples/death-valley/SOURCE.md) |
 
-## 做你的第一条片
+## 用稳定版 v1.2.1 做第一条片
 
 在想使用这个 Skill 的项目目录中运行以下命令。
 

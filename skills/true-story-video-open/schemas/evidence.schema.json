@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frame to claim to source map",
+  "type": "object",
+  "required": [
+    "schema",
+    "fps",
+    "frames",
+    "sources",
+    "claims",
+    "shots"
+  ],
+  "properties": {
+    "schema": {
+      "const": "evidence/1"
+    },
+    "fps": {
+      "oneOf": [
+        {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        {
+          "type": "string",
+          "maxLength": 48,
+          "pattern": "^(?!0+(?:\\.0+|/|$))[0-9]+(?:/[1-9][0-9]*|\\.[0-9]+)?(?![\\s\\S])"
+        }
+      ]
+    },
+    "frames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "uri",
+          "locator",
+          "credit",
+          "rights"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uri": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "credit": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "rights": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "asset": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)(?!.*[.: ](?:/|$))[^\\\\:*?\"<>|\\u0000-\\u001f]+$"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text",
+          "kind",
+          "sources"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "kind": {
+            "enum": [
+              "observed",
+              "reported",
+              "inference",
+              "hypothesis"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "in_frame",
+          "out_frame",
+          "claims",
+          "visual"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "in_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "out_frame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "visual": {
+            "enum": [
+              "archive",
+              "diagram",
+              "reconstruction",
+              "caption",
+              "footage",
+              "illustration"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "if": {
+          "properties": {
+            "visual": {
+              "const": "reconstruction"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "label"
+          ]
+        }
+      },
+      "minItems": 1
+    }
+  }
+}

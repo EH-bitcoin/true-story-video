@@ -1,0 +1,28 @@
+[
+  {
+    "ver": "true-story-video",
+    "status": "failed",
+    "exit": 1,
+    "problems": [
+      "Expected 14 seconds, decoded 15.0.",
+      "At least one review marker falls outside the decoded picture."
+    ],
+    "extracted": 0,
+    "skipped": null,
+    "duration": 15.0
+  },
+  {
+    "ver": "true-story-video-open-rc6",
+    "status": "failed",
+    "exit": 1,
+    "problems": [
+      "Expected 14 seconds, decoded 15.0.",
+      "At least one review marker falls outside the decoded picture."
+    ],
+    "extracted": 1,
+    "skipped": [
+      16
+    ],
+    "duration": 15.0
+  }
+]

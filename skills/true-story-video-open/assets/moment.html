@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';media-src data:;connect-src 'none';base-uri 'none';form-action 'none'">
+<title>First look · 第一遍</title>
+<style>
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:auto;padding:20px clamp(14px,4vw,52px);max-width:1040px;background:#112828;color:#f6f1df;font:16px/1.6 system-ui,sans-serif}
+header,.row{display:flex;flex-wrap:wrap;align-items:center;gap:9px}header{justify-content:space-between;border-bottom:1px solid #48615b;padding-bottom:14px}
+main{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,56px)}
+small,.label{font:600 12px ui-monospace,monospace;letter-spacing:.13em;color:#ecc68c}h1{font:normal clamp(26px,3vw,36px)/1.3 Georgia,"Songti SC",serif;margin:8px 0 14px}
+figure{margin:0;min-width:0}video{background:#061819;width:100%;max-height:70vh;min-height:140px;display:block;object-fit:contain}figure .row{margin-bottom:10px}
+button,textarea{font:inherit;color:inherit}button{border:1px solid #729188;border-radius:6px;min-height:40px;padding:5px 14px;background:#1a3938;cursor:pointer}
+button[aria-pressed=true],.go{background:#edc083;color:#1b302f;border-color:#edc083}
+button:focus-visible,textarea:focus-visible{outline:3px solid #f9a262;outline-offset:3px}
+p{color:#c7d6cd;font-size:14px}textarea{background:#0a2223;width:100%;padding:12px;border:1px solid #65847a;border-radius:5px;margin:16px 0 10px}
+#report{border-top:1px solid #65847a;margin-top:20px;padding-top:12px}#report p{margin:6px 0;overflow-wrap:anywhere}button:disabled{cursor:default;opacity:.45}
+@media(max-width:730px){body{padding-top:12px}main{display:block;margin-top:16px}figure{margin-bottom:22px}video{max-height:48vh}header{padding-bottom:8px}}
+</style>
+<header><small>TRUE STORY &nbsp;/&nbsp; FIRST LOOK</small><button id="lang">中文</button></header>
+<main><figure><div class="row" id="queue"></div><video playsinline controls preload="metadata" id="v"></video>
+<p id="msg" role="status"></p></figure>
+<section><span class="label" id="scope"></span><h1 id="head"></h1><p id="cue"></p>
+<div class="row" id="votes"></div><textarea id="note" rows="3" aria-label="First impression / 第一印象"></textarea>
+<div class="row"><button class="go" id="continue" hidden></button><button class="go" id="reveal" disabled></button><button id="save" hidden></button></div><p id="privacy"></p>
+<div id="report" hidden></div></section></main>
+<script>
+'use strict';
+const payload="__LOCAL_REVIEW__";
+const $=id=>document.getElementById(id),v=$('v'),clips=payload.clips||[];
+let cn=navigator.language.startsWith('zh'),order=clips.map((_,i)=>i),index=0,decision,choice=null;
+if(order.length===2&&crypto.getRandomValues(new Uint8Array(1))[0]%2)order.reverse();
+const tr=(zh,en)=>cn?zh:en;
+let opening=!!clips[0]?.lead_mp4,firstLook=null;
+const notes=clips.map(()=>'');
+$('note').oninput=()=>{if(opening)notes[index]=$('note').value};
+$('continue').onclick=()=>{
+ if(!opening)return;
+ notes[index]=$('note').value;
+ firstLook={notes:notes.slice(),order:order.map(x=>x+1),at:new Date().toISOString()};
+ opening=false;$('note').value='';playClip(0,false)
+};
+const prompts={
+ effect_before_contact:['结果比接触更早出现。是倒叙、误标还是动作错误？','The result precedes contact. Check chronology and marks.'],
+ cut_near_action:['动作与切镜挨得很近。提前切入能否看清起点？','Would entering before contact make the change easier to see?'],
+ little_setup_time:['看得清东西原来在哪儿吗？','Can you locate the subject before it changes?'],
+ early_written_answer:['文字先给了答案。提前透露有帮助吗？','Does the earlier written answer help or spoil the discovery?'],
+ possible_renarration:['看见结果后又听到讲述。它补了什么？撤掉后是否漏掉关键信息？','What do the words add after the image? Would anyone lose the thread without them?']
+};
+const marks={visible:['起点','Subject'],contact:['接触','Contact'],shown:['可见结果','Result'],spoken:['讲述','Spoken'],caption:['字幕','Caption'],cut:['切镜','Cut']};
+function btn(host,txt,fn,pressed){const b=document.createElement('button');b.textContent=txt;b.onclick=fn;if(pressed!==undefined)b.setAttribute('aria-pressed',pressed);$(host).appendChild(b);return b}
+function playClip(i,play=true){
+ if(opening){notes[index]=$('note').value;$('note').value=notes[i]}
+ index=i;v.pause();v.src='data:video/mp4;base64,'+clips[order[i]][opening?'lead_mp4':'mp4'];
+ $('msg').textContent=''; if(play)v.play().catch(()=>{$('msg').textContent=tr('请用播放器播放。','Press play on the video.')});paint();
+}
+function result(){
+ const box=$('report'); box.hidden=false;box.replaceChildren();
+ function line(s){let p=document.createElement('p');p.textContent=s;box.appendChild(p)}
+ line(order.map((x,i)=>'AB'[i]+tr(' 是输入 ',' is input ')+(x+1)).join('  /  '));
+ if(firstLook){
+   firstLook.notes.forEach((note,i)=>line('AB'[i]+tr(' · 首看  ',' · First look  ')+(note||'—')));
+ }
+ if(Object.keys(clips[0].marks).length)line(tr('以下是输入 1 的人工标记，定位为近似预览。','Supplied marks for input 1. Browser seeking is approximate.'));
+ const m=clips[0].marks;
+ for(const k of Object.keys(m).sort((a,b)=>m[a].frame-m[b].frame)){
+   btn('report',tr(...marks[k])+' · '+m[k].frame,()=>{
+     const jump=()=>{v.pause();v.currentTime=m[k].relative};
+     if(order[index]!==0){playClip(order.indexOf(0),false)}
+     if(v.readyState>0)jump();else v.addEventListener('loadedmetadata',jump,{once:true});
+   })
+ }
+ for(const q of payload.cues)line(tr(...prompts[q]));
+}
+function paint(){
+ document.documentElement.lang=cn?'zh-CN':'en';$('lang').textContent=tr('English','中文');
+ $('scope').textContent=tr('本机看片  /  不上传','LOCAL REVIEW  /  OFFLINE');
+ $('head').textContent=tr('你先看见了什么？','What did you notice first?');
+ $('cue').textContent=tr('先按原速看。哪一刻想倒回去，或者已经看懂了，片子还在解释？','Watch at normal speed first. Where did you need a replay, or feel the film was explaining something you already saw?');
+ $('note').placeholder=tr('第一印象，或一个具体秒点','First impression or a time to revisit');
+ $('privacy').textContent=(
+   payload.sound==='first'?tr('两段共用同一条声音。','One soundtrack for both edits. '):
+   payload.sound==='silent'?tr('无声看画面。','Silent previews. '):tr('各自保留原声（如有）。','Original sound when present. ')
+ )+tr('软字幕另看。仅在本机记录，刷新即清空。','Check soft subtitles separately. Local only. Reload clears your notes.');
+ $('continue').hidden=!opening;$('reveal').hidden=opening;$('votes').hidden=opening;
+ if(opening){
+  $('head').textContent=tr('看到这里，你怎么理解？','What do you think is happening?');
+  $('cue').textContent=tr('先记下你看见了什么，还有什么拿不准。每一段都可以单独留空。确认后看完整片段。','What do you see? What is still open? Notes are separate and optional. Lock them to see the full excerpts.');
+  $('note').placeholder=tr('此刻的判断，哪处画面让你这么想？','What led you to that reading?');
+  $('continue').textContent=tr('保存首看印象，继续看片','Lock notes & see full clips')
+ }
+ $('queue').replaceChildren();$('votes').replaceChildren();
+ order.forEach((x,i)=>btn('queue',tr('播放 ','Play ')+'AB'[i],()=>playClip(i),i===index));
+ const opts=opening?[]:order.length===2?[['A','A','A'],['B','B','B'],['tie','一样好','Tie'],['neither','都退','Neither'],['unsure','说不准','Unsure']]:[['clear','看懂了','Clear'],['unclear','没看懂','Unclear'],['unsure','说不准','Unsure']];
+ for(const [value,zh,en] of opts)btn('votes',tr(zh,en),()=>{choice=value;paint()},choice===value).disabled=!!decision;
+ $('reveal').textContent=tr('锁定并看剪点','Lock & see timing');$('reveal').disabled=!!decision||choice===null;
+ $('save').textContent=tr('保存记录','Save notes');$('save').hidden=!decision;
+ if(decision)result()
+}
+$('lang').onclick=()=>{cn=!cn;paint()};
+$('reveal').onclick=()=>{
+ if(decision||choice===null)return;
+ decision={choice,note:$('note').value,at:new Date().toISOString(),order:order.map(x=>x+1),
+ first_look:firstLook,sound:payload.sound,inputs:clips.map(({mp4,lead_mp4,...info})=>info),questions:payload.cues,coverage:'unverified'};
+ $('note').readOnly=true;paint()
+};
+$('save').onclick=()=>{if(!decision)return;const link=document.createElement('a');link.download='first-look.json';
+ link.href=URL.createObjectURL(new Blob([JSON.stringify(decision,null,2)],{type:'application/json'}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
+v.onerror=()=>{$('msg').textContent=tr('浏览器未能播放预览。请另用原片。','Playback unavailable. Review the source instead.')};
+if(clips.length)playClip(0,false);else $('msg').textContent='Use review_moment.py to prepare this page. 请先用 review_moment.py 生成看片页。';
+</script></html>

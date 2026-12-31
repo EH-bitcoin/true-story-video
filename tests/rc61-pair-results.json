@@ -1,0 +1,324 @@
+[
+  {
+    "case": "original",
+    "edition": "true-story-video",
+    "exit": 0,
+    "status": "passed",
+    "frames": 360,
+    "reason": null,
+    "integrity": null,
+    "rebuild": null,
+    "content": null
+  },
+  {
+    "case": "original",
+    "edition": "true-story-video-open-rc6",
+    "exit": 0,
+    "status": "passed",
+    "frames": 360,
+    "reason": null,
+    "integrity": {
+      "status": "passed"
+    },
+    "rebuild": {
+      "status": "passed",
+      "source": "zip_only",
+      "frames": 360,
+      "seconds": 15.0,
+      "audio_role": "mix",
+      "selectable_captions": true,
+      "warnings": [],
+      "listening": "required"
+    },
+    "content": {
+      "status": "passed",
+      "picture": {
+        "status": "passed",
+        "method": "decoded_frame_psnr",
+        "frames_checked": 360,
+        "different_frames": 0,
+        "max_timing_error_s": 0.0
+      },
+      "mix": {
+        "status": "passed",
+        "method": "pcm_relative_rms_error",
+        "channels": 2,
+        "sample_rate": 48000,
+        "samples_per_channel": 720000,
+        "window_s": 0.5,
+        "worst_s": 0.0,
+        "max_error": 0,
+        "overall_error": 0.0
+      },
+      "soft_captions": {
+        "status": "passed",
+        "method": "first_subtitle_srt",
+        "master_cues": 11,
+        "rebuilt_cues": 11
+      },
+      "can_stage_for_review": false
+    }
+  },
+  {
+    "case": "picture",
+    "edition": "true-story-video",
+    "exit": 0,
+    "status": "passed",
+    "frames": 360,
+    "reason": null,
+    "integrity": null,
+    "rebuild": null,
+    "content": null
+  },
+  {
+    "case": "picture",
+    "edition": "true-story-video-open-rc6",
+    "exit": 1,
+    "status": "failed",
+    "frames": 360,
+    "reason": "Rebuilt picture has large sustained differences. Check the plate at frame 65 (2.708 s).",
+    "integrity": {
+      "status": "passed"
+    },
+    "rebuild": {
+      "status": "passed",
+      "source": "zip_only",
+      "frames": 360,
+      "seconds": 15.0,
+      "audio_role": "mix",
+      "selectable_captions": true,
+      "warnings": [],
+      "listening": "required"
+    },
+    "content": {
+      "status": "failed",
+      "picture": {
+        "status": "failed",
+        "reason": "Rebuilt picture has large sustained differences. Check the plate at frame 65 (2.708 s).",
+        "method": "decoded_frame_psnr",
+        "frames_checked": 360,
+        "different_frames": 360,
+        "max_timing_error_s": 0.0,
+        "first_frame": 0,
+        "worst_frame": 65,
+        "worst_s": 2.708333,
+        "lowest_psnr_db": 4.75,
+        "near_black_frames": 0
+      },
+      "mix": {
+        "status": "passed",
+        "method": "pcm_relative_rms_error",
+        "channels": 2,
+        "sample_rate": 48000,
+        "samples_per_channel": 720000,
+        "window_s": 0.5,
+        "worst_s": 0.0,
+        "max_error": 0,
+        "overall_error": 0.0
+      },
+      "soft_captions": {
+        "status": "passed",
+        "method": "first_subtitle_srt",
+        "master_cues": 11,
+        "rebuilt_cues": 11
+      },
+      "can_stage_for_review": false
+    }
+  },
+  {
+    "case": "caption",
+    "edition": "true-story-video",
+    "exit": 0,
+    "status": "passed",
+    "frames": 360,
+    "reason": null,
+    "integrity": null,
+    "rebuild": null,
+    "content": null
+  },
+  {
+    "case": "caption",
+    "edition": "true-story-video-open-rc6",
+    "exit": 1,
+    "status": "failed",
+    "frames": 360,
+    "reason": "Check soft caption cue 2 at 2.690 s (text). Compare the first embedded track and the first listed SRT.",
+    "integrity": {
+      "status": "passed"
+    },
+    "rebuild": {
+      "status": "passed",
+      "source": "zip_only",
+      "frames": 360,
+      "seconds": 15.0,
+      "audio_role": "mix",
+      "selectable_captions": true,
+      "warnings": [],
+      "listening": "required"
+    },
+    "content": {
+      "status": "review_required",
+      "picture": {
+        "status": "passed",
+        "method": "decoded_frame_psnr",
+        "frames_checked": 360,
+        "different_frames": 0,
+        "max_timing_error_s": 0.0
+      },
+      "mix": {
+        "status": "passed",
+        "method": "pcm_relative_rms_error",
+        "channels": 2,
+        "sample_rate": 48000,
+        "samples_per_channel": 720000,
+        "window_s": 0.5,
+        "worst_s": 0.0,
+        "max_error": 0,
+        "overall_error": 0.0
+      },
+      "soft_captions": {
+        "status": "review_required",
+        "can_stage": true,
+        "first_cue": 2,
+        "first_s": 2.69,
+        "differences": [
+          "text"
+        ],
+        "master_range_s": [
+          2.69,
+          3.34
+        ],
+        "rebuilt_range_s": [
+          2.69,
+          3.34
+        ],
+        "reason": "Check soft caption cue 2 at 2.690 s (text). Compare the first embedded track and the first listed SRT.",
+        "method": "first_subtitle_srt",
+        "master_cues": 11,
+        "rebuilt_cues": 11
+      },
+      "can_stage_for_review": true
+    }
+  },
+  {
+    "case": "mix",
+    "edition": "true-story-video",
+    "exit": 0,
+    "status": "passed",
+    "frames": 360,
+    "reason": null,
+    "integrity": null,
+    "rebuild": null,
+    "content": null
+  },
+  {
+    "case": "mix",
+    "edition": "true-story-video-open-rc6",
+    "exit": 1,
+    "status": "failed",
+    "frames": 360,
+    "reason": "Mix differs near 10.000 s. Check the take and sync.",
+    "integrity": {
+      "status": "passed"
+    },
+    "rebuild": {
+      "status": "passed",
+      "source": "zip_only",
+      "frames": 360,
+      "seconds": 15.0,
+      "audio_role": "mix",
+      "selectable_captions": true,
+      "warnings": [],
+      "listening": "required"
+    },
+    "content": {
+      "status": "failed",
+      "picture": {
+        "status": "passed",
+        "method": "decoded_frame_psnr",
+        "frames_checked": 360,
+        "different_frames": 0,
+        "max_timing_error_s": 0.0
+      },
+      "mix": {
+        "status": "failed",
+        "reason": "Mix differs near 10.000 s. Check the take and sync.",
+        "method": "pcm_relative_rms_error",
+        "channels": 2,
+        "sample_rate": 48000,
+        "samples_per_channel": 720000,
+        "window_s": 0.5,
+        "worst_s": 10.0,
+        "max_error": 1.322306,
+        "overall_error": 1.128953
+      },
+      "soft_captions": {
+        "status": "passed",
+        "method": "first_subtitle_srt",
+        "master_cues": 11,
+        "rebuilt_cues": 11
+      },
+      "can_stage_for_review": false
+    }
+  },
+  {
+    "case": "old-demo",
+    "edition": "true-story-video",
+    "exit": 0,
+    "status": "passed",
+    "frames": 360,
+    "reason": null,
+    "integrity": null,
+    "rebuild": null,
+    "content": null
+  },
+  {
+    "case": "old-demo",
+    "edition": "true-story-video-open-rc6",
+    "exit": 0,
+    "status": "passed",
+    "frames": 360,
+    "reason": null,
+    "integrity": {
+      "status": "passed"
+    },
+    "rebuild": {
+      "status": "passed",
+      "source": "zip_only",
+      "frames": 360,
+      "seconds": 15.0,
+      "audio_role": "mix",
+      "selectable_captions": true,
+      "warnings": [],
+      "listening": "required"
+    },
+    "content": {
+      "status": "passed",
+      "picture": {
+        "status": "passed",
+        "method": "decoded_frame_psnr",
+        "frames_checked": 360,
+        "different_frames": 0,
+        "max_timing_error_s": 0.0
+      },
+      "mix": {
+        "status": "passed",
+        "method": "pcm_relative_rms_error",
+        "channels": 2,
+        "sample_rate": 48000,
+        "samples_per_channel": 720000,
+        "window_s": 0.5,
+        "worst_s": 0.0,
+        "max_error": 0,
+        "overall_error": 0.0
+      },
+      "soft_captions": {
+        "status": "passed",
+        "method": "first_subtitle_srt",
+        "master_cues": 11,
+        "rebuilt_cues": 11
+      },
+      "can_stage_for_review": false
+    }
+  }
+]

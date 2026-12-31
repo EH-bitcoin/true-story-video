@@ -1,0 +1,29 @@
+{
+  "schema": "cut/1",
+  "expected": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24,
+    "duration_s": 15,
+    "audio": "required",
+    "continuous_audio": true
+  },
+  "markers": [
+    {
+      "at_s": 0.6,
+      "look_for": "Mission, date and opening question"
+    },
+    {
+      "at_s": 5.6,
+      "look_for": "Three, following the recording. The opening credit has cleared."
+    },
+    {
+      "at_s": 9,
+      "look_for": "A spoken zero, still on broadcast time"
+    },
+    {
+      "at_s": 13.8,
+      "look_for": "Mission record, +0.63 s and source"
+    }
+  ]
+}

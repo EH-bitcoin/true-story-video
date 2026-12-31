@@ -1,0 +1,541 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 3780" width="2100" height="3780" role="img" aria-labelledby="title description" xml:lang="zh-CN" font-family="Arial, &quot;Noto Sans SC&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, sans-serif">
+<title id="title">True Story Video · 两版 Agent 执行流程</title><desc id="description">同一项中文短片委托。左侧 v1.2.1，右侧 RC.6.1。菱形为判断，沿标有结果的箭头继续，回到上游步骤后重做、复查。数字只统计本图的判断点和回退路径。实际按需执行，查重范围限于可见或已授权的记录。</desc>
+<rect width="2100" height="3780" fill="#FFFFFF"/>
+<defs>
+<marker id="tip-o" markerWidth="22" markerHeight="20" viewBox="0 0 22 20" refX="19" refY="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 2L20 10L1 18L5 10Z" fill="#414D5C"/></marker>
+<marker id="tip-n" markerWidth="22" markerHeight="20" viewBox="0 0 22 20" refX="19" refY="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 2L20 10L1 18L5 10Z" fill="#1952CC"/></marker>
+<marker id="tip-c" markerWidth="22" markerHeight="20" viewBox="0 0 22 20" refX="19" refY="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 2L20 10L1 18L5 10Z" fill="#1E2735"/></marker>
+</defs>
+<g id="heading">
+<text id="hero" class="text" x="1050" y="103.7" font-size="72" font-weight="825" text-anchor="middle" fill="#111923" letter-spacing="-0.7" >True Story Video   Agent 执行流程对比</text>
+<text id="oCountA" class="text" x="500" y="351.21" font-size="37" font-weight="670" text-anchor="start" fill="#222B37" >4 个判断点</text>
+<text id="oCountB" class="text" x="500" y="403.21" font-size="37" font-weight="650" text-anchor="start" fill="#222B37" >3 条回退路径</text>
+<text id="nCountA" class="text" x="1674" y="351.21" font-size="37" font-weight="670" text-anchor="start" fill="#114BC5" >11 个判断点</text>
+<text id="nCountB" class="text" x="1674" y="403.21" font-size="37" font-weight="650" text-anchor="start" fill="#114BC5" >12 条回退路径</text>
+<text id="caption" class="text" x="1050" y="3735.07" font-size="31" font-weight="480" text-anchor="middle" fill="#4E596B" >数字只统计本图的判断点和回退路径。实际按需执行，查重范围限于可见或已授权的记录。</text>
+</g>
+<g id="paths">
+<g id="path-e0" data-from="cBrief" data-to="oGo" data-kind="normal">
+<path fill="none" stroke="#1E2735" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-c)" d="M1005 242.5L1005 263Q1005 277 991 277L270 277Q256 277 256 291L256 316"/>
+</g>
+<g id="path-e1" data-from="cBrief" data-to="nGo" data-kind="normal">
+<path fill="none" stroke="#1E2735" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-c)" d="M1095 242.5L1095 263Q1095 277 1109 277L1416 277Q1430 277 1430 291L1430 316"/>
+</g>
+<g id="path-e2" data-from="oGo" data-to="oLead" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 414L256 493"/>
+</g>
+<g id="path-e3" data-from="oLead" data-to="oOpen" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 577L256 660"/>
+</g>
+<g id="path-e4" data-from="oOpen" data-to="oMis" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 744L256 828"/>
+</g>
+<g id="path-e5" data-from="oMis" data-to="oFact" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 972L256 1062"/>
+<text id="label-e5" class="branch" x="289" y="1025.42" font-size="32" font-weight="640" text-anchor="middle" fill="#222B37" >否</text>
+</g>
+<g id="path-e6" data-from="oFact" data-to="oRights" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 1146L256 1230"/>
+</g>
+<g id="path-e7" data-from="oRights" data-to="oWrite" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 1374L256 1462"/>
+<text id="label-e7" class="branch" x="289" y="1426.42" font-size="32" font-weight="640" text-anchor="middle" fill="#222B37" >是</text>
+</g>
+<g id="path-e8" data-from="oWrite" data-to="oRead" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 1546L256 1628"/>
+</g>
+<g id="path-e9" data-from="oRead" data-to="oTime" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 1712L256 1794"/>
+</g>
+<g id="path-e10" data-from="oTime" data-to="oCut" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 1878L256 1960"/>
+</g>
+<g id="path-e11" data-from="oCut" data-to="oExport" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 2044L256 2126"/>
+</g>
+<g id="path-e12" data-from="oExport" data-to="oWatch" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 2210L256 2292"/>
+</g>
+<g id="path-e13" data-from="oWatch" data-to="oPayoff" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 2376L256 2458"/>
+</g>
+<g id="path-e14" data-from="oPayoff" data-to="oOK" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 2542L256 2628"/>
+</g>
+<g id="path-e15" data-from="oOK" data-to="oPack" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 2772L256 2858"/>
+<text id="label-e15" class="branch" x="289" y="2823.42" font-size="32" font-weight="640" text-anchor="middle" fill="#222B37" >是</text>
+</g>
+<g id="path-e16" data-from="oPack" data-to="oRebuild" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 2942L256 3024"/>
+</g>
+<g id="path-e17" data-from="oRebuild" data-to="oEdit" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 3108L256 3190"/>
+</g>
+<g id="path-e18" data-from="oEdit" data-to="oEditOK" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M256 3274L256 3368"/>
+</g>
+<g id="path-e19" data-from="oMis" data-to="oRev" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M449 900L535 900"/>
+<text id="label-e19" class="branch" x="492" y="886.42" font-size="32" font-weight="640" text-anchor="middle" fill="#222B37" >是</text>
+</g>
+<g id="path-e20" data-from="oRev" data-to="oFact" data-kind="join">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M655 940L655 999Q655 1013 641 1013L386 1013Q372 1013 372 1027L372 1062"/>
+</g>
+<g id="path-e21" data-from="oRights" data-to="oSwap" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M449 1302L535 1302"/>
+<text id="label-e21" class="branch" x="492" y="1288.42" font-size="32" font-weight="640" text-anchor="middle" fill="#222B37" >否</text>
+</g>
+<g id="path-e22" data-from="oSwap" data-to="oFact" data-kind="back">
+<path fill="none" stroke="#414D5C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M655 1247L655 1118Q655 1104 641 1104L451 1104"/>
+<path d="M646 1183.5l9 -12 9 12" fill="none" stroke="#414D5C" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e23" data-from="oOK" data-to="oRepair" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M449 2700L535 2700"/>
+<text id="label-e23" class="branch" x="492" y="2686.42" font-size="32" font-weight="640" text-anchor="middle" fill="#222B37" >否</text>
+</g>
+<g id="path-e24" data-from="oRepair" data-to="oExport" data-kind="back">
+<path fill="none" stroke="#414D5C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M655 2660L655 2182Q655 2168 641 2168L451 2168"/>
+<path d="M646 2422l9 -12 9 12" fill="none" stroke="#414D5C" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e25" data-from="oEditOK" data-to="oRepack" data-kind="normal">
+<path fill="none" stroke="#414D5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M449 3440L535 3440"/>
+<text id="label-e25" class="branch" x="492" y="3426.42" font-size="32" font-weight="640" text-anchor="middle" fill="#222B37" >否</text>
+</g>
+<g id="path-e26" data-from="oRepack" data-to="oPack" data-kind="back">
+<path fill="none" stroke="#414D5C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-o)" d="M655 3385L655 2914Q655 2900 641 2900L451 2900"/>
+<path d="M646 3150.5l9 -12 9 12" fill="none" stroke="#414D5C" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e27" data-from="nGo" data-to="nLead" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 414L1430 493"/>
+</g>
+<g id="path-e28" data-from="nLead" data-to="nTopic" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 577L1430 635"/>
+</g>
+<g id="path-e29" data-from="nTopic" data-to="nSource" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 779L1430 837"/>
+<text id="label-e29" class="branch" x="1463" y="816.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >否</text>
+</g>
+<g id="path-e30" data-from="nSource" data-to="nProof" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 921L1430 979"/>
+</g>
+<g id="path-e31" data-from="nProof" data-to="nWrite" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 1123L1430 1181"/>
+<text id="label-e31" class="branch" x="1477" y="1150.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >通过</text>
+</g>
+<g id="path-e32" data-from="nWrite" data-to="nLogic" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 1265L1430 1323"/>
+</g>
+<g id="path-e33" data-from="nLogic" data-to="nAud" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 1467L1430 1525"/>
+<text id="label-e33" class="branch" x="1463" y="1504.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >是</text>
+</g>
+<g id="path-e34" data-from="nAud" data-to="nHow" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 1609L1430 1667"/>
+</g>
+<g id="path-e35" data-from="nHow" data-to="nRead" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 1811L1430 1869"/>
+<text id="label-e35" class="branch" x="1477" y="1838.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >自然</text>
+</g>
+<g id="path-e36" data-from="nRead" data-to="nShot" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 1953L1430 2007"/>
+</g>
+<g id="path-e37" data-from="nShot" data-to="nAngle" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 2091L1430 2149"/>
+</g>
+<g id="path-e38" data-from="nAngle" data-to="nGraphics" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 2293L1430 2347"/>
+<text id="label-e38" class="branch" x="1463" y="2328.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >是</text>
+</g>
+<g id="path-e39" data-from="nTopic" data-to="nNew" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1623 707L1701 707"/>
+<text id="label-e39" class="branch" x="1662" y="693.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >是</text>
+</g>
+<g id="path-e40" data-from="nNew" data-to="nChange" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1868 637L1868 575"/>
+<text id="label-e40" class="branch" x="1901" y="614.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >否</text>
+</g>
+<g id="path-e41" data-from="nChange" data-to="nLead" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1748 535L1625 535"/>
+</g>
+<g id="path-e42" data-from="nNew" data-to="nSource" data-kind="join">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1868 777L1868 793.82Q1868 806 1855.82 806L1561.02 806Q1548 806 1548 819.02L1548 837"/>
+<text id="label-e42" class="branch" x="1904" y="801.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >是</text>
+</g>
+<g id="path-e43" data-from="nProof" data-to="nRetopic" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1237 1051L1101 1051"/>
+<text id="label-e43" class="branch" x="1169" y="1037.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >证据弱</text>
+</g>
+<g id="path-e44" data-from="nRetopic" data-to="nLead" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M991 1011L991 549Q991 535 1005 535L1235 535"/>
+<path d="M982 781l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e45" data-from="nProof" data-to="nSub" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1623 1051L1758 1051"/>
+<text id="label-e45" class="branch" x="1690.5" y="1037.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >缺授权</text>
+</g>
+<g id="path-e46" data-from="nSub" data-to="nSource" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1868 996L1868 893Q1868 879 1854 879L1625 879"/>
+<path d="M1859 945.5l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e47" data-from="nLogic" data-to="nLeadIn" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1237 1395L1111 1395"/>
+<text id="label-e47" class="branch" x="1174" y="1381.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >否</text>
+</g>
+<g id="path-e48" data-from="nLeadIn" data-to="nWrite" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M991 1340L991 1237Q991 1223 1005 1223L1235 1223"/>
+<path d="M982 1289.5l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e49" data-from="nHow" data-to="nTry" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1237 1739L1101 1739"/>
+<text id="label-e49" class="branch" x="1169" y="1725.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >读法僵</text>
+</g>
+<g id="path-e50" data-from="nTry" data-to="nAud" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M991 1699L991 1581Q991 1567 1005 1567L1235 1567"/>
+<path d="M982 1641l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e51" data-from="nHow" data-to="nRewrite" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1623 1739L1758 1739"/>
+<text id="label-e51" class="branch" x="1690.5" y="1725.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >话不顺</text>
+</g>
+<g id="path-e52" data-from="nRewrite" data-to="nWrite" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1868 1699L1868 1237Q1868 1223 1854 1223L1625 1223"/>
+<path d="M1859 1469l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e53" data-from="nAngle" data-to="nSwitch" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1237 2221L1111 2221"/>
+<text id="label-e53" class="branch" x="1174" y="2207.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >否</text>
+</g>
+<g id="path-e54" data-from="nSwitch" data-to="nShot" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M991 2181L991 2063Q991 2049 1005 2049L1225 2049"/>
+<path d="M982 2123l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e55" data-from="nGraphics" data-to="nKeep" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1227 2419L1116 2419"/>
+<text id="label-e55" class="branch" x="1171.5" y="2405.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >是</text>
+</g>
+<g id="path-e56" data-from="nGraphics" data-to="nHide" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1633 2419L1750 2419"/>
+<text id="label-e56" class="branch" x="1691.5" y="2405.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >否</text>
+</g>
+<g id="path-e57" data-from="nKeep" data-to="nExport" data-kind="join">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M991 2459L991 2487Q991 2501 1005 2501L1321 2501Q1335 2501 1335 2515L1335 2549"/>
+</g>
+<g id="path-e58" data-from="nHide" data-to="nExport" data-kind="join">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1868 2459L1868 2487Q1868 2501 1854 2501L1539 2501Q1525 2501 1525 2515L1525 2549"/>
+</g>
+<g id="path-e59" data-from="nExport" data-to="nReview" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 2633L1430 2691"/>
+</g>
+<g id="path-e60" data-from="nReview" data-to="nRebuild" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 2835L1430 2893"/>
+<text id="label-e60" class="branch" x="1478" y="2862.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >通过</text>
+</g>
+<g id="path-e61" data-from="nRebuild" data-to="nSame" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 2977L1430 3035"/>
+</g>
+<g id="path-e62" data-from="nSame" data-to="nEdit" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 3179L1430 3237"/>
+<text id="label-e62" class="branch" x="1463" y="3216.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >是</text>
+</g>
+<g id="path-e63" data-from="nEdit" data-to="nWorked" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1430 3321L1430 3379"/>
+</g>
+<g id="path-e64" data-from="nReview" data-to="nReEdit" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1237 2763L1103 2763"/>
+<text id="label-e64" class="branch" x="1170" y="2749.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >画面</text>
+</g>
+<g id="path-e65" data-from="nReEdit" data-to="nExport" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M991 2708L991 2605Q991 2591 1005 2591L1235 2591"/>
+<path d="M982 2657.5l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e66" data-from="nReview" data-to="nRaw" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1623 2763L1701 2763"/>
+<text id="label-e66" class="branch" x="1662" y="2749.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >声音</text>
+</g>
+<g id="path-e67" data-from="nRaw" data-to="nAdjust" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1868 2693L1868 2646"/>
+<text id="label-e67" class="branch" x="1901" y="2677.92" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >否</text>
+</g>
+<g id="path-e68" data-from="nAdjust" data-to="nExport" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1748 2591L1625 2591"/>
+</g>
+<g id="path-e69" data-from="nRaw" data-to="nRecord" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M2035 2763L2050.08 2763Q2061 2763 2061 2752.08L2061 1925Q2061 1911 2047 1911L1988 1911"/>
+<path d="M2052 2345l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text id="label-e69" class="branch" x="2028" y="2714.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >是</text>
+</g>
+<g id="path-e70" data-from="nRecord" data-to="nRead" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1748 1911L1625 1911"/>
+</g>
+<g id="path-e71" data-from="nSame" data-to="nDiff" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1623 3107L1748 3107"/>
+<text id="label-e71" class="branch" x="1685.5" y="3093.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >否</text>
+</g>
+<g id="path-e72" data-from="nDiff" data-to="nRebuild" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1868 3052L1868 2949Q1868 2935 1854 2935L1625 2935"/>
+<path d="M1859 3001.5l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e73" data-from="nWorked" data-to="nZipFix" data-kind="normal">
+<path fill="none" stroke="#1952CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M1237 3451L1111 3451"/>
+<text id="label-e73" class="branch" x="1174" y="3437.42" font-size="32" font-weight="640" text-anchor="middle" fill="#114BC5" >否</text>
+</g>
+<g id="path-e74" data-from="nZipFix" data-to="nRebuild" data-kind="back">
+<path fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-n)" d="M991 3396L991 2949Q991 2935 1005 2935L1235 2935"/>
+<path d="M982 3173.5l9 -12 9 12" fill="none" stroke="#1952CC" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="path-e75" data-from="oEditOK" data-to="cDone" data-kind="normal">
+<path fill="none" stroke="#1E2735" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-c)" d="M256 3512L256 3594Q256 3608 270 3608L742 3608"/>
+<text id="label-e75" class="branch" x="290" y="3570.42" font-size="32" font-weight="640" text-anchor="middle" fill="#111923" >是</text>
+</g>
+<g id="path-e76" data-from="nWorked" data-to="cDone" data-kind="normal">
+<path fill="none" stroke="#1E2735" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip-c)" d="M1430 3523L1430 3594Q1430 3608 1416 3608L1358 3608"/>
+<text id="label-e76" class="branch" x="1466" y="3575.42" font-size="32" font-weight="640" text-anchor="middle" fill="#111923" >是</text>
+</g>
+</g>
+<g id="nodes">
+<g id="node-cBrief" data-role="term">
+<rect x="600" y="157.5" width="900" height="85" rx="42.5" stroke="#111923" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-cBrief-0" class="nodetext" x="1050" y="214.28" font-size="40" font-weight="670" text-anchor="middle" fill="#111923" >自选一个真实故事，制作一部中文旁白短片</text>
+</g>
+<g id="node-oGo" data-role="start">
+<rect x="62" y="316" width="388" height="98" rx="49" stroke="#222B37" stroke-width="0" fill="#222B37" stroke-linejoin="round"/>
+<text id="txt-oGo-0" class="nodetext" x="256" y="382.49" font-size="49" font-weight="795" text-anchor="middle" fill="#FFFFFF" >原版  v1.2.1</text>
+</g>
+<g id="node-nGo" data-role="start">
+<rect x="1236" y="316" width="388" height="98" rx="49" stroke="#114BC5" stroke-width="0" fill="#114BC5" stroke-linejoin="round"/>
+<text id="txt-nGo-0" class="nodetext" x="1430" y="382.49" font-size="49" font-weight="795" text-anchor="middle" fill="#FFFFFF" >新版  RC.6.1</text>
+</g>
+<g id="node-oLead" data-role="task">
+<rect x="61" y="493" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oLead-0" class="nodetext" x="256" y="547.5" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >比较选题线索</text>
+</g>
+<g id="node-oOpen" data-role="task">
+<rect x="61" y="660" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oOpen-0" class="nodetext" x="256" y="714.5" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >设计开头和结尾</text>
+</g>
+<g id="node-oMis" data-role="if">
+<path stroke="#222B37" stroke-width="4.35" fill="#F2F4F7" stroke-linejoin="round" d="M256 828L449 900L256 972L63 900Z"/>
+<text id="txt-oMis-0" class="nodetext" x="256" y="912.5" font-size="35" font-weight="715" text-anchor="middle" fill="#222B37" >开头会误导？</text>
+</g>
+<g id="node-oRev" data-role="fix">
+<rect x="535" y="860" width="240" height="80" rx="12" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oRev-0" class="nodetext" x="655" y="911.78" font-size="33" font-weight="600" text-anchor="middle" fill="#222B37" >修正开场</text>
+</g>
+<g id="node-oFact" data-role="task">
+<rect x="61" y="1062" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oFact-0" class="nodetext" x="256" y="1116.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >核对原件与授权</text>
+</g>
+<g id="node-oRights" data-role="if">
+<path stroke="#222B37" stroke-width="4.35" fill="#F2F4F7" stroke-linejoin="round" d="M256 1230L449 1302L256 1374L63 1302Z"/>
+<text id="txt-oRights-0" class="nodetext" x="256" y="1314.49" font-size="35" font-weight="715" text-anchor="middle" fill="#222B37" >素材能用？</text>
+</g>
+<g id="node-oSwap" data-role="fix">
+<rect x="535" y="1247" width="240" height="110" rx="12" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oSwap-0" class="nodetext" x="655" y="1292.28" font-size="33" font-weight="600" text-anchor="middle" fill="#222B37" >换素材</text>
+<text id="txt-oSwap-1" class="nodetext" x="655" y="1335.28" font-size="33" font-weight="600" text-anchor="middle" fill="#222B37" >调整说法</text>
+</g>
+<g id="node-oWrite" data-role="task">
+<rect x="61" y="1462" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oWrite-0" class="nodetext" x="256" y="1516.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >按时间写分镜和旁白</text>
+</g>
+<g id="node-oRead" data-role="task">
+<rect x="61" y="1628" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oRead-0" class="nodetext" x="256" y="1682.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >录旁白，核对读音</text>
+</g>
+<g id="node-oTime" data-role="task">
+<rect x="61" y="1794" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oTime-0" class="nodetext" x="256" y="1848.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >按录音调整镜头时长</text>
+</g>
+<g id="node-oCut" data-role="task">
+<rect x="61" y="1960" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oCut-0" class="nodetext" x="256" y="2014.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >剪辑、配字幕、混音</text>
+</g>
+<g id="node-oExport" data-role="task">
+<rect x="61" y="2126" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oExport-0" class="nodetext" x="256" y="2180.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >导出成片</text>
+</g>
+<g id="node-oWatch" data-role="task">
+<rect x="61" y="2292" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oWatch-0" class="nodetext" x="256" y="2346.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >静音看开头，单听旁白</text>
+</g>
+<g id="node-oPayoff" data-role="task">
+<rect x="61" y="2458" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oPayoff-0" class="nodetext" x="256" y="2512.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >查看关键证据帧</text>
+</g>
+<g id="node-oOK" data-role="if">
+<path stroke="#222B37" stroke-width="4.35" fill="#F2F4F7" stroke-linejoin="round" d="M256 2628L449 2700L256 2772L63 2700Z"/>
+<text id="txt-oOK-0" class="nodetext" x="256" y="2712.49" font-size="35" font-weight="715" text-anchor="middle" fill="#222B37" >审片通过？</text>
+</g>
+<g id="node-oRepair" data-role="fix">
+<rect x="535" y="2660" width="240" height="80" rx="12" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oRepair-0" class="nodetext" x="655" y="2711.78" font-size="33" font-weight="600" text-anchor="middle" fill="#222B37" >修正问题</text>
+</g>
+<g id="node-oPack" data-role="task">
+<rect x="61" y="2858" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oPack-0" class="nodetext" x="256" y="2912.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >检查清单和时长</text>
+</g>
+<g id="node-oRebuild" data-role="task">
+<rect x="61" y="3024" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oRebuild-0" class="nodetext" x="256" y="3078.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >只用剪辑包重建</text>
+</g>
+<g id="node-oEdit" data-role="task">
+<rect x="61" y="3190" width="390" height="84" rx="13" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oEdit-0" class="nodetext" x="256" y="3244.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >试改字幕或静音</text>
+</g>
+<g id="node-oEditOK" data-role="if">
+<path stroke="#222B37" stroke-width="4.35" fill="#F2F4F7" stroke-linejoin="round" d="M256 3368L449 3440L256 3512L63 3440Z"/>
+<text id="txt-oEditOK-0" class="nodetext" x="256" y="3452.49" font-size="35" font-weight="715" text-anchor="middle" fill="#222B37" >重建试改通过？</text>
+</g>
+<g id="node-oRepack" data-role="fix">
+<rect x="535" y="3385" width="240" height="110" rx="12" stroke="#424B5A" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-oRepack-0" class="nodetext" x="655" y="3430.28" font-size="33" font-weight="600" text-anchor="middle" fill="#222B37" >修复依赖</text>
+<text id="txt-oRepack-1" class="nodetext" x="655" y="3473.28" font-size="33" font-weight="600" text-anchor="middle" fill="#222B37" >重新打包</text>
+</g>
+<g id="node-nLead" data-role="task">
+<rect x="1235" y="493" width="390" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nLead-0" class="nodetext" x="1430" y="547.5" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >从原始资料里找题</text>
+</g>
+<g id="node-nTopic" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 635L1623 707L1430 779L1237 707Z"/>
+<text id="txt-nTopic-0" class="nodetext" x="1430" y="719.5" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >讲过这件事？</text>
+</g>
+<g id="node-nNew" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1868 637L2035 707L1868 777L1701 707Z"/>
+<text id="txt-nNew-0" class="nodetext" x="1868" y="719.5" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >有独立发现？</text>
+</g>
+<g id="node-nChange" data-role="fix">
+<rect x="1748" y="495" width="240" height="80" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nChange-0" class="nodetext" x="1868" y="546.78" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >换条线索</text>
+</g>
+<g id="node-nSource" data-role="task">
+<rect x="1235" y="837" width="390" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nSource-0" class="nodetext" x="1430" y="891.5" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >核对原件与授权</text>
+</g>
+<g id="node-nProof" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 979L1623 1051L1430 1123L1237 1051Z"/>
+<text id="txt-nProof-0" class="nodetext" x="1430" y="1063.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >核验结果？</text>
+</g>
+<g id="node-nSub" data-role="fix">
+<rect x="1758" y="996" width="220" height="110" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nSub-0" class="nodetext" x="1868" y="1041.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >换素材</text>
+<text id="txt-nSub-1" class="nodetext" x="1868" y="1084.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >调整说法</text>
+</g>
+<g id="node-nRetopic" data-role="fix">
+<rect x="881" y="1011" width="220" height="80" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nRetopic-0" class="nodetext" x="991" y="1062.78" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >另选故事</text>
+</g>
+<g id="node-nWrite" data-role="task">
+<rect x="1235" y="1181" width="390" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nWrite-0" class="nodetext" x="1430" y="1235.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >写稿，连读上下句</text>
+</g>
+<g id="node-nLogic" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 1323L1623 1395L1430 1467L1237 1395Z"/>
+<text id="txt-nLogic-0" class="nodetext" x="1430" y="1407.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >转折自然？</text>
+</g>
+<g id="node-nLeadIn" data-role="fix">
+<rect x="871" y="1340" width="240" height="110" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nLeadIn-0" class="nodetext" x="991" y="1385.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >补上前因</text>
+<text id="txt-nLeadIn-1" class="nodetext" x="991" y="1428.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >调整断句</text>
+</g>
+<g id="node-nAud" data-role="task">
+<rect x="1235" y="1525" width="390" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nAud-0" class="nodetext" x="1430" y="1579.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >选声，试读难句</text>
+</g>
+<g id="node-nHow" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 1667L1623 1739L1430 1811L1237 1739Z"/>
+<text id="txt-nHow-0" class="nodetext" x="1430" y="1751.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >试听结果？</text>
+</g>
+<g id="node-nTry" data-role="fix">
+<rect x="881" y="1699" width="220" height="80" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nTry-0" class="nodetext" x="991" y="1750.78" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >换种读法</text>
+</g>
+<g id="node-nRewrite" data-role="fix">
+<rect x="1758" y="1699" width="220" height="80" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nRewrite-0" class="nodetext" x="1868" y="1750.78" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >重写难句</text>
+</g>
+<g id="node-nRead" data-role="task">
+<rect x="1235" y="1869" width="390" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nRead-0" class="nodetext" x="1430" y="1923.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >录完回听整段旁白</text>
+</g>
+<g id="node-nRecord" data-role="fix">
+<rect x="1748" y="1871" width="240" height="80" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nRecord-0" class="nodetext" x="1868" y="1922.78" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >只补录问题句</text>
+</g>
+<g id="node-nShot" data-role="task">
+<rect x="1225" y="2007" width="410" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nShot-0" class="nodetext" x="1430" y="2061.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >按旁白试拍关键镜头</text>
+</g>
+<g id="node-nAngle" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 2149L1623 2221L1430 2293L1237 2221Z"/>
+<text id="txt-nAngle-0" class="nodetext" x="1430" y="2233.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >拍法奏效？</text>
+</g>
+<g id="node-nSwitch" data-role="fix">
+<rect x="871" y="2181" width="240" height="80" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nSwitch-0" class="nodetext" x="991" y="2232.78" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >换个视角</text>
+</g>
+<g id="node-nGraphics" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 2347L1633 2419L1430 2491L1227 2419Z"/>
+<text id="txt-nGraphics-0" class="nodetext" x="1430" y="2431.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >删掉角标有损失？</text>
+</g>
+<g id="node-nKeep" data-role="fix">
+<rect x="866" y="2379" width="250" height="80" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nKeep-0" class="nodetext" x="991" y="2430.78" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >保留有效图形</text>
+</g>
+<g id="node-nHide" data-role="fix">
+<rect x="1750" y="2379" width="236" height="80" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nHide-0" class="nodetext" x="1868" y="2430.78" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >撤掉角标</text>
+</g>
+<g id="node-nExport" data-role="task">
+<rect x="1235" y="2549" width="390" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nExport-0" class="nodetext" x="1430" y="2603.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >剪辑、混音、导出</text>
+</g>
+<g id="node-nAdjust" data-role="fix">
+<rect x="1748" y="2536" width="240" height="110" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nAdjust-0" class="nodetext" x="1868" y="2581.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >移剪点</text>
+<text id="txt-nAdjust-1" class="nodetext" x="1868" y="2624.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >或调混音</text>
+</g>
+<g id="node-nReview" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 2691L1623 2763L1430 2835L1237 2763Z"/>
+<text id="txt-nReview-0" class="nodetext" x="1430" y="2775.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >审片结果？</text>
+</g>
+<g id="node-nReEdit" data-role="fix">
+<rect x="879" y="2708" width="224" height="110" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nReEdit-0" class="nodetext" x="991" y="2753.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >改镜头</text>
+<text id="txt-nReEdit-1" class="nodetext" x="991" y="2796.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >或调字幕</text>
+</g>
+<g id="node-nRaw" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1868 2693L2035 2763L1868 2833L1701 2763Z"/>
+<text id="txt-nRaw-0" class="nodetext" x="1868" y="2775.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >原声有误？</text>
+</g>
+<g id="node-nRebuild" data-role="task">
+<rect x="1235" y="2893" width="390" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nRebuild-0" class="nodetext" x="1430" y="2947.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >解包重建并自动比对</text>
+</g>
+<g id="node-nSame" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 3035L1623 3107L1430 3179L1237 3107Z"/>
+<text id="txt-nSame-0" class="nodetext" x="1430" y="3119.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >声画字幕相符？</text>
+</g>
+<g id="node-nDiff" data-role="fix">
+<rect x="1748" y="3052" width="240" height="110" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nDiff-0" class="nodetext" x="1868" y="3097.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >定位差异</text>
+<text id="txt-nDiff-1" class="nodetext" x="1868" y="3140.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >修复后打包</text>
+</g>
+<g id="node-nEdit" data-role="task">
+<rect x="1235" y="3237" width="390" height="84" rx="13" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nEdit-0" class="nodetext" x="1430" y="3291.49" font-size="35" font-weight="565" text-anchor="middle" fill="#111923" >试改字幕或静音</text>
+</g>
+<g id="node-nWorked" data-role="if">
+<path stroke="#114BC5" stroke-width="4.35" fill="#EDF4FF" stroke-linejoin="round" d="M1430 3379L1623 3451L1430 3523L1237 3451Z"/>
+<text id="txt-nWorked-0" class="nodetext" x="1430" y="3463.49" font-size="35" font-weight="715" text-anchor="middle" fill="#114BC5" >修改生效？</text>
+</g>
+<g id="node-nZipFix" data-role="fix">
+<rect x="871" y="3396" width="240" height="110" rx="12" stroke="#3061CE" stroke-width="3.5" fill="#FFFFFF" stroke-linejoin="round"/>
+<text id="txt-nZipFix-0" class="nodetext" x="991" y="3441.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >修复依赖</text>
+<text id="txt-nZipFix-1" class="nodetext" x="991" y="3484.28" font-size="33" font-weight="600" text-anchor="middle" fill="#114BC5" >重新打包</text>
+</g>
+<g id="node-cDone" data-role="term">
+<rect x="742" y="3563" width="616" height="90" rx="45" stroke="#111923" stroke-width="0" fill="#111923" stroke-linejoin="round"/>
+<text id="txt-cDone-0" class="nodetext" x="1050" y="3622.99" font-size="42" font-weight="670" text-anchor="middle" fill="#FFFFFF" >交付 MP4 成片和可编辑 ZIP</text>
+</g>
+</g></svg>
