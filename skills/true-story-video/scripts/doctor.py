@@ -36,7 +36,7 @@ def doctor(args):
         "quick_listen": False,
     }
     result = dict(
-        skill=ROOT.name if ROOT.name == "true-story-video-open-rc6" else "true-story-video-open",
+        skill=ROOT.name if ROOT.name == "true-story-video-open-v2" else "true-story-video",
         version=VERSION,
         python=platform.python_version(),
         platform=platform.system(),

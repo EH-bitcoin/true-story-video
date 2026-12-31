@@ -1,8 +1,8 @@
 # First run · True Story Video Open
 
-**2.0.0-rc.6.1** · [中文](START-HERE.zh-CN.md)
+**2.0.0** · [中文](START-HERE.zh-CN.md)
 
-Extract the skill ZIP into a fresh folder. Keep `true-story-video-open` intact. Open [SKILL.md](SKILL.md) with any file-reading agent, or install the folder in a supported skill location. Use the client's own selection mechanism. RC.2 through RC.6 use this same directory name. To compare without overwriting it, open this extracted file by its full path in a fresh chat. In Codex, `$true-story-video-open` selects the installed canonical version. Verify `metadata.version` before testing.
+Extract the skill ZIP into a fresh folder. Keep `true-story-video` intact. Open [SKILL.md](SKILL.md) with any file-reading agent, or install the folder in a supported skill location. Use the client's own selection mechanism. Version 1.x uses this same directory name. To compare without overwriting it, open this extracted file by its full path in a fresh chat. In Codex, `$true-story-video` selects the installed canonical version. Verify `metadata.version` before testing.
 
 ## Start with one sentence
 
@@ -17,7 +17,7 @@ You can also request only an audition or specify your preferred editor. [Product
 
 ## Give an agent this brief
 
-> Read true-story-video-open/SKILL.md. Build the bundled Apollo short offline in a new directory. Deliver the MP4 and edit ZIP. In a different folder, using only that ZIP as media, change one visible subtitle and verify the change. Trace frame 324 to a primary record. Which interval can you actually measure from the broadcast? No network, paid services or changes to previous work. Tell me what you ran and which judgments are still open.
+> Read true-story-video/SKILL.md. Build the bundled Apollo short offline in a new directory. Deliver the MP4 and edit ZIP. In a different folder, using only that ZIP as media, change one visible subtitle and verify the change. Trace frame 324 to a primary record. Which interval can you actually measure from the broadcast? No network, paid services or changes to previous work. Tell me what you ran and which judgments are still open.
 
 For a text-only agent, ask for a 55-word voice script based on [the source note](assets/apollo/CREDITS.md). Ask for the evidence locator separately. No audio generation, listening claims or simulated files.
 

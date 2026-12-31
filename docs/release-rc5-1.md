@@ -1,6 +1,6 @@
 # 2.0.0-rc.5.1 · Chinese narration and revision
 
-[中文试用](../skills/true-story-video-open/START-HERE.zh-CN.md) · [English](../skills/true-story-video-open/START-HERE.md) · [Verified scope](../tests/RC5-1-VERIFICATION.md)
+[中文试用](../skills/true-story-video/START-HERE.zh-CN.md) · [English](../skills/true-story-video/START-HERE.md) · [Verified scope](../tests/RC5-1-VERIFICATION.md)
 
 Choose one archive. Check its SHA-256 against the separate manifest. Extract into an empty directory.
 
@@ -13,7 +13,7 @@ Read `metadata.version` in SKILL.md. A file-reading agent can use the exact path
 
 > 使用 $true-story-video-open-rc5-1，自己找一件想拍的真事，先讲一小段，带我去核对最值得讲的那个细节。先不做视频。
 
-只想再来一批时直接说“再来一批”。全新窗口默认没有选题史。要跨窗口排重，给一份明确的题意清单，或为每个账号单独指定一个本地记录文件并同意记入后续交付。可以只提供简表，不必开放成片或工作目录。先查[边界](../skills/true-story-video-open/references/topics.md)，再看[命令](../skills/true-story-video-open/references/register.md)。
+只想再来一批时直接说“再来一批”。全新窗口默认没有选题史。要跨窗口排重，给一份明确的题意清单，或为每个账号单独指定一个本地记录文件并同意记入后续交付。可以只提供简表，不必开放成片或工作目录。先查[边界](../skills/true-story-video/references/topics.md)，再看[命令](../skills/true-story-video/references/register.md)。
 
 ## Build or install from this checkout
 

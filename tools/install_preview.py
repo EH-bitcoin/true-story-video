@@ -1,4 +1,4 @@
-"""Install an explicitly named, opt-in Codex preview without touching a canonical installation."""
+"""Install the side-by-side edition for explicit use in Codex without touching a canonical installation."""
 
 import argparse
 from pathlib import Path
@@ -9,13 +9,13 @@ import zipfile
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from package_open import build, NAME
 
-ALIAS = NAME + "-rc6"
-VERSION = "2.0.0-rc.6.1"
+ALIAS = NAME + "-open-v2"
+VERSION = "2.0.0"
 
 
 def once(data, before, after):
     if data.count(before) != 1:
-        raise ValueError("Unexpected preview anchor " + before)
+        raise ValueError("Unexpected side-by-side package anchor " + before)
     return data.replace(before, after, 1)
 
 
@@ -24,26 +24,26 @@ def preview_file(relative, body):
     if relative == "SKILL.md":
         text = body.decode()
         if f'version: "{VERSION}"' not in text:
-            raise ValueError("This preview is for " + VERSION)
+            raise ValueError("This installer is for " + VERSION)
         text = once(text, f"\nname: {NAME}\n", f"\nname: {ALIAS}\n")
-        text = once(text, "description: Use when", "description: Use when explicitly testing RC.6 or when")
+        text = once(text, "description: Use when", "description: Use when explicitly selecting the side-by-side edition or when")
         return text.encode()
     if relative == "agents/openai.yaml":
         text = once(body.decode(), "$" + NAME + " ", "$" + ALIAS + " ")
-        text = once(text, "Open · 真事短视频", "Open RC.6 · 真事短视频")
+        text = once(text, "Open · 真事短视频", "Open v2 · 真事短视频（并行）")
         return (text.rstrip() + "\n\npolicy:\n  allow_implicit_invocation: false\n").encode()
     if relative in ("START-HERE.md", "START-HERE.zh-CN.md"):
         text = body.decode()
         heading, _, rest = text.split("\n\n", 2)
         if relative == "START-HERE.md":
-            note = f"**{VERSION}** · Local preview. Select " + "`" + "$" + ALIAS + "`" + " in Codex."
+            note = f"**{VERSION}** · Side-by-side installation. Select " + "`" + "$" + ALIAS + "`" + " in Codex."
         else:
-            note = f"**{VERSION}** · 本机并行试用版。请在 Codex 点名 " + "`" + "$" + ALIAS + "`" + "。"
+            note = f"**{VERSION}** · 正式版并行安装包。请在 Codex 点名 " + "`" + "$" + ALIAS + "`" + "。"
         _, body = rest.split("\n\n", 1)
         intro = ("This folder has a separate name. Keep it intact and select it explicitly. "
-                 "In another client point to its SKILL.md. This preview shares its folder name with RC.6. Keep those builds in separate locations."
+                 "In another client, open the SKILL.md in this folder. Keep other editions in their own directories."
                  if relative == "START-HERE.md" else
-                 "本版与初版 RC.6 的并行包同名。比较两版时请分别解压到不同位置，直接指定各自的 SKILL.md。")
+                 "保留整个独立目录。在其他客户端中打开本目录的 SKILL.md。与已有版本对照时请分别指定各自的路径。")
         rest = intro + "\n\n" + body
         rest = rest.replace(NAME + "/SKILL.md", ALIAS + "/SKILL.md")
         rest = rest.replace("$" + NAME + "`", "$" + ALIAS + "`")
@@ -57,7 +57,7 @@ def install(package, parent):
         raise ValueError("Specify an existing skills parent directory.")
     target = parent / ALIAS
     if target.exists() or target.is_symlink():
-        raise ValueError("The preview already exists. Choose another parent folder.")
+        raise ValueError("The side-by-side installation already exists. Choose another parent folder.")
     # Compare the complete payload against a locally built reference. Never extract arbitrary paths.
     with tempfile.TemporaryDirectory(dir=parent, prefix=".tsv-preview-") as work:
         check = Path(work) / "reference.zip"

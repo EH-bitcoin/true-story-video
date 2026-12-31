@@ -1,22 +1,22 @@
 # True Story Video
 
-Turn a primary source into a short documentary with an AI agent. The skill gives the editor a question to open on, a detail the viewer can inspect, and a way to check the exported film.
+Give your agent a source, or ask it to find a true story. Write the narration, audition the hard lines and cut to the recording. Get a film you can watch and an edit you can change.
 
-[Finished films](https://eh-bitcoin.github.io/true-story-video/#films) · [Stable v1.2.1](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.2.1/true-story-video.zip) · [All releases](https://github.com/EH-bitcoin/true-story-video/releases) · [Changelog](CHANGELOG.md) · [中文说明](README.zh-CN.md)
+[Download v2.0.0](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0/true-story-video.zip) · [Release notes](https://github.com/EH-bitcoin/true-story-video/releases/tag/v2.0.0) · [Finished films](https://eh-bitcoin.github.io/true-story-video/#films) · [User guide](OPEN.md) · [中文说明](README.zh-CN.md)
 
-## Try True Story Video Open RC.6.1
+## Get started with True Story Video 2.0
 
 For a night rescue, should the audience see the aircraft at once or find its blinking light in the dark? Try both cuts with the same narration. Open also adds topic checks, Mandarin script editing, blind listening and a comparison between the master and a rebuild from the edit ZIP.
 
-[Download Open](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-2.0.0-rc.6.1.zip) · [Side-by-side ZIP](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-rc6-2.0.0-rc.6.1.zip) · [Release notes](https://github.com/EH-bitcoin/true-story-video/releases/tag/v2.0.0-rc.6.1) · [Workflow diagram in Chinese](https://eh-bitcoin.github.io/true-story-video/docs/media/agent-flow-rc61.html) · [Open guide](OPEN.md)
+Extract the standard ZIP, keep the `true-story-video` folder intact and ask your agent to read its `SKILL.md`. Alternatively, run the following command in your project directory.
 
 ```sh
-npx skills add EH-bitcoin/true-story-video --skill true-story-video-open
+npx skills add EH-bitcoin/true-story-video --skill true-story-video
 ```
 
-> Use $true-story-video-open to pick a true story, write and audition the narration, then cut the pictures to the recording. Include an editable MotionHarness Pro project.
+> Use $true-story-video to pick a true story, write and audition the narration, then cut the pictures to the recording. Include an editable MotionHarness Pro project.
 
-**2.0.0-rc.6.1 is a prerelease.** Choose the standard Open download for a first install. See [installation and rollback](docs/release-rc6.md) if you already have an Open build. The gallery and instructions for the stable release remain below.
+**Upgrading from 1.x?** The call stays `$true-story-video`. Back up the old directory, install the new version and check that `SKILL.md` reports `2.0.0`. To keep both versions, choose the [side-by-side build](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0/true-story-video-open-v2.zip) and explicitly select `$true-story-video-open-v2`. [Installation and rollback](docs/release-v2.md) · [Workflow comparison in Chinese](https://eh-bitcoin.github.io/true-story-video/docs/media/agent-flow-rc61.html) · [MotionHarness Pro](skills/true-story-video/references/motionharness.md)
 
 [![Three frames from the Harvard Mark II logbook film. A handwritten 15:45 entry leads to a moth taped to the page.](docs/media/logbook.gif)](https://eh-bitcoin.github.io/true-story-video/)
 
@@ -32,47 +32,13 @@ Open a title to watch or download the film. All three have Mandarin narration by
 | [DART’s last transmission · relaxed remaster](https://eh-bitcoin.github.io/true-story-video/#dart) | 63.6 s | The last two exposures are 0.963 seconds apart. A partial row marks exactly where the final transmission ended. [Sources and credits](examples/dart/SOURCE.md) |
 | [Who moved the rocks in Death Valley? · Yui edition](https://eh-bitcoin.github.io/true-story-video/#death-valley) | 47.6 s | Two stones stay put while a third slides across four field photographs. [Sources and credits](examples/death-valley/SOURCE.md) |
 
-## Make your first short with stable v1.2.1
+## Try an offline example
 
-Install with the open Agent Skills CLI from the directory where you want to use the skill.
+Follow [the first-run guide](skills/true-story-video/START-HERE.md) to build a 15-second Apollo 11 short from the bundled recording or a silent film from the original logbook. Both exercises use Python 3.8+ and FFmpeg. A writing-only request works without them.
 
-```sh
-npx skills add EH-bitcoin/true-story-video --skill true-story-video
-```
+By default a finished film comes with an MP4 and an independent [edit ZIP](skills/true-story-video/references/edit-pack.md). To continue in MotionHarness, ask for a separate Pro project. The agent delivers a `.vmg` and reports which controls it verified after reopening it.
 
-For a manual install, unzip the release into a skill directory your agent reads. Keep `SKILL.md`, `references`, `assets`, `scripts` and `agents` together inside the `true-story-video` folder. In a file-based chat you can attach the folder and ask the agent to start at `SKILL.md`. [Download ZIP](https://github.com/EH-bitcoin/true-story-video/releases/latest/download/true-story-video.zip) · [Skills CLI](https://github.com/vercel-labs/skills)
-
-Try this with the museum entry linked above.
-
-```text
-Use $true-story-video to make a short about the Harvard Mark II logbook.
-Give the viewer a moment to find the moth in the original photograph.
-Show how the handwritten entry identifies it. Deliver a playable MP4
-and a separate editable production ZIP. Keep both local for review.
-```
-
-By default, a finished film comes as two files side by side. Play the MP4, then unzip the editing materials to change a subtitle, mute the narration or reframe a shot. The pack includes a clean picture, the sound layers used in the film, an editable timeline, covers, evidence and assembly instructions. You can still ask for just the script or just the MP4. An agent that can only write can deliver a timed handoff and identify the remaining render step. The local checkers use Python 3.8+ and FFmpeg. [Edit-pack contents and acceptance test](skills/true-story-video/references/edit-pack.md)
-
-To continue editing in MotionHarness Studio, add “Also deliver an editable MotionHarness Pro project.” The agent supplies a third file, a separate `.vmg` in which you can retime a caption, adjust an evidence shot or mute a sound layer, and reports which edits it verified after reopening the file. [MotionHarness project handoff](skills/true-story-video/references/motionharness.md)
-
-## Check a real export
-
-From a clone of this repository, run the command against the included film.
-
-```sh
-python skills/true-story-video/scripts/review_cut.py examples/logbook/film.mp4 --contract examples/logbook/cut.json --srt examples/logbook/en.srt
-```
-
-The example produces a JSON report with **288 frames, 12 seconds and four English caption cues**. The film is intentionally silent. Add `--frames review-stills` to extract the marked moments into a new directory. For another film, supply its own settings or omit the contract to inspect the media as delivered. [Example contract](examples/logbook/cut.json) · [Chinese captions](examples/logbook/zh.srt) · [Configurable review tolerances](skills/true-story-video/references/edit-room.md#portability-and-tolerances)
-
-| When you have… | What the agent can hand back |
-| --- | --- |
-| One surprising claim | A primary locator, a filmable question and a frame that repays it |
-| An opening you already chose | A timed continuation with the chosen opening carried forward |
-| A finished cut | A technical report and frames for checking the actual evidence |
-| Audience data from a published short | A time-specific editing hypothesis and one change to test |
-
-A separate shot record follows the earlier 85.12-second Parkes cut from a radio telescope to a kitchen. Its shot record distinguishes a measured pulse, a sound made from that measurement, and an optical photograph of a different astronomical source. [Parkes edit record](skills/true-story-video/assets/parkes.cut.json)
+[Archived v1.2.1](https://github.com/EH-bitcoin/true-story-video/releases/tag/v1.2.1) · [RC.6.1 preview](https://github.com/EH-bitcoin/true-story-video/releases/tag/v2.0.0-rc.6.1) · [All releases](https://github.com/EH-bitcoin/true-story-video/releases)
 
 ## Bring a filmable source
 

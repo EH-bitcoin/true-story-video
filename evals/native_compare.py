@@ -6,7 +6,7 @@ import re
 import subprocess
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills/true-story-video-open/scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills/true-story-video/scripts"))
 from runtime import LOCAL, Parser, digest, executable, run_report
 
 W, H, LIMIT = 108, 192, 7200

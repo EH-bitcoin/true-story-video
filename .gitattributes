@@ -10,4 +10,4 @@
 *.woff2 binary
 *.flac binary
 # Preserve the line-ending space in the upstream Plex license notice.
-skills/true-story-video-open/assets/apollo/OFL-Mono.txt linguist-vendored whitespace=-blank-at-eol
+skills/true-story-video/assets/apollo/OFL-Mono.txt linguist-vendored whitespace=-blank-at-eol

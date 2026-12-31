@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEMO = ROOT/"examples/logbook"
-CHECK = ROOT/"skills/true-story-video-v2/scripts/check_edit_pack.py"
+CHECK = ROOT/"tests/fixtures/rc1/scripts/check_edit_pack.py"
 
 
 class Handoff(unittest.TestCase):

@@ -6,7 +6,7 @@ import sys
 import tempfile
 import unittest
 
-SCRIPT = Path(__file__).resolve().parents[1] / "skills/true-story-video-open/scripts/try_angle.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "skills/true-story-video/scripts/try_angle.py"
 
 
 class Angle(unittest.TestCase):

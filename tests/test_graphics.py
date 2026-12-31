@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 import unittest
 
-SKILL = Path(__file__).resolve().parents[1] / "skills" / "true-story-video-open"
+SKILL = Path(__file__).resolve().parents[1] / "skills" / "true-story-video"
 sys.path.insert(0, str(SKILL / "scripts"))
 from apollo_art import INK, W, Plate
 

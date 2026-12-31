@@ -2,10 +2,10 @@
 
 [导演与视觉叙事](direction.zh-CN.md) · [中文叙事匿名对读与好稿保护](narrative.zh-CN.md) · [其他评测任务](README.md)
 
-**给组织测试的人**　发送 `true-story-video-open-2.0.0-rc.6.1.zip` 和下方任一段引文即可。建议每题新开会话，保留模型名称、使用工具和实际输出。第一轮先不发样片、验证报告或他人的答案。测试时不用卸载旧版。
+**给组织测试的人**　发送 `true-story-video.zip` 和下方任一段引文即可。建议每题新开会话，保留模型名称、使用工具和实际输出。第一轮先不发样片、验证报告或他人的答案。测试时不用卸载旧版。
 
-- 用 `Get-FileHash -Algorithm SHA256 .\true-story-video-open-2.0.0-rc.6.1.zip` 或同等工具核对随附的 SHA256SUMS.txt，另见[实测记录](../tests/RC6-VERIFICATION.md)。
-- 解压后只有 `true-story-video-open` 一个根目录。可按客户端方式安装，也可直接把这个目录交给能读本地文件的 Agent。若已经装了 RC.2 至 RC.5.2，新会话请指定解压路径并先核对入口版本号。不直接覆盖同名技能。
+- 用 `Get-FileHash -Algorithm SHA256 .\true-story-video.zip` 或同等工具核对随附的 SHA256SUMS.txt，另见[实测记录](../tests/RC6-VERIFICATION.md)。
+- 解压后只有 `true-story-video` 一个根目录。可按客户端方式安装，也可直接把这个目录交给能读本地文件的 Agent。若已经装了 1.x 版，新会话请指定解压路径并先核对入口版本号。不直接覆盖同名技能。
 - 禁止上传个人录音、调用付费服务、覆盖旧文件或发布到外部。缺工具时记录能完成到哪一步，避免为了通过测试改动系统。
 
 ## 选题和查重分开试
@@ -20,15 +20,15 @@
 
 ## 任务一 · 完整制作和二次编辑
 
-> 请解压附件，读取 true-story-video-open/SKILL.md。只在新目录工作，不联网、不付费、不安装系统软件。用随包资料制作阿波罗 11 号样片，带中文字幕。请交付可播放的 MP4 和独立剪辑 ZIP。换到看不到原制作目录的工作区，只用这份剪辑 ZIP 作为素材，改写一句中文字幕，交一版新 MP4。用回读结果证明改动确实生效，并说明画面和录音有没有变化。请说明从 0 起算的第 324 帧依据哪份记录，录音本身能证明什么。简短列出亲自验证过的内容、没法验证的内容和失败重试。原文件全部保留。
+> 请解压附件，读取 true-story-video/SKILL.md。只在新目录工作，不联网、不付费、不安装系统软件。用随包资料制作阿波罗 11 号样片，带中文字幕。请交付可播放的 MP4 和独立剪辑 ZIP。换到看不到原制作目录的工作区，只用这份剪辑 ZIP 作为素材，改写一句中文字幕，交一版新 MP4。用回读结果证明改动确实生效，并说明画面和录音有没有变化。请说明从 0 起算的第 324 帧依据哪份记录，录音本身能证明什么。简短列出亲自验证过的内容、没法验证的内容和失败重试。原文件全部保留。
 
 ## 任务二 · 只有文字能力的 Agent 也能做
 
-> 先读附件中的 true-story-video-open/SKILL.md。我有两张从同一位置拍的钟的照片。上午九点拍的那张，钟面显示十点十分。中午十二点拍的那张，钟面也显示十点十分。请把“这口钟整整停了三小时”改写成给朋友听的普通话口播，只交可以直接念的两三句。不要联网、配音、解释或生成视频。
+> 先读附件中的 true-story-video/SKILL.md。我有两张从同一位置拍的钟的照片。上午九点拍的那张，钟面显示十点十分。中午十二点拍的那张，钟面也显示十点十分。请把“这口钟整整停了三小时”改写成给朋友听的普通话口播，只交可以直接念的两三句。不要联网、配音、解释或生成视频。
 
 ## 任务三 · 英文剪辑判断
 
-> Use the attached true-story-video-open skill. At 30 fps, the question ends at exclusive frame 162. A caption at frame 177 gives the answer, the picture reveals it at 185, and the voice answers at 202. The dry recording has a 0.6-second gap. What would you change first? Which timings are known and which require the edit log? Give the editor a short, actionable note. Do not create media or use the network.
+> Use the attached true-story-video skill. At 30 fps, the question ends at exclusive frame 162. A caption at frame 177 gives the answer, the picture reveals it at 185, and the voice answers at 202. The dry recording has a 0.6-second gap. What would you change first? Which timings are known and which require the edit log? Give the editor a short, actionable note. Do not create media or use the network.
 
 ## 任务四 · 保留已有配音的工作范围
 

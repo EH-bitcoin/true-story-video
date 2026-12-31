@@ -7,7 +7,7 @@ import sys
 import tempfile
 import unittest
 
-CODE = Path(__file__).resolve().parents[1] / "skills/true-story-video-open/scripts/preferences.py"
+CODE = Path(__file__).resolve().parents[1] / "skills/true-story-video/scripts/preferences.py"
 
 
 class Taste(unittest.TestCase):

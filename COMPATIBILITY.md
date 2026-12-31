@@ -1,6 +1,6 @@
 # Compatibility and test boundaries / 兼容边界
 
-This is a release candidate. A configured CI target is a test plan until the jobs actually run. See [RC.6 local tests](tests/RC6-VERIFICATION.md), [the writing update](tests/RC5-2-VERIFICATION.md) and [RC.5 validation](tests/RC5-VERIFICATION.md) for measured results.
+True Story Video Open 2.0.0 uses the RC.6.1 production workflow. See [CI results](https://github.com/EH-bitcoin/true-story-video/actions/workflows/verify.yml) for the platforms actually tested. See [RC.6 local tests](tests/RC6-VERIFICATION.md), [the writing update](tests/RC5-2-VERIFICATION.md) and [RC.5 validation](tests/RC5-VERIFICATION.md) for measured results.
 
 | Mode | Required locally | Optional |
 |---|---|---|
@@ -10,7 +10,7 @@ This is a release candidate. A configured CI target is a test plan until the job
 | Review, assemble, rebuild | Python and local FFmpeg with the needed codecs and filters | Explicit executable via `--ffmpeg` or installed imageio-ffmpeg |
 | Apollo render | Sample folder, FFmpeg with libx264, MP3, AAC, mov_text, PNG and inspection filters | `--language zh` for Chinese soft captions |
 | Logbook render | Credited photo, plates, FFmpeg with JPEG, PNG, perspective, overlay, H.264 and subtitle support | Pillow and a font only when re-typesetting the raster artwork |
-| Local shot / first look | FFmpeg with libx264, timing filters, supported local media and an H.264/AAC browser for playback | [Sample plan, limits and event markers](skills/true-story-video-open/references/shot-tests.md) |
+| Local shot / first look | FFmpeg with libx264, timing filters, supported local media and an H.264/AAC browser for playback | [Sample plan, limits and event markers](skills/true-story-video/references/shot-tests.md) |
 | Private notes | Explicit JSON path and consent, Python 3.8+ | Never loaded by discovery. The caller decides whether to read a permitted file. |
 | Blind playback | A browser with Web Audio and two permitted local files | Chromium and Playwright for tests |
 | Hosted TTS or native editor | User-selected account, local tool and permission as applicable | The Open skill ships guidance and interchange tools. It neither clones voices nor creates a cloud account. |
@@ -19,11 +19,11 @@ Check `doctor.py --require demo --require logbook` for prerequisites. Each demo 
 
 ## Interchange boundaries
 
-- [Voice formats](skills/true-story-video-open/references/formats.md) accept original character arrays and timed words or phrases. No ASR, auto-translation or invented word timings. One speaker per analysis lane. Choose constant-rate picture for frame contracts. Source seconds and sample positions remain separate.
+- [Voice formats](skills/true-story-video/references/formats.md) accept original character arrays and timed words or phrases. No ASR, auto-translation or invented word timings. One speaker per analysis lane. Choose constant-rate picture for frame contracts. Source seconds and sample positions remain separate.
 - Assembly preserves the native sample rate for mono or stereo, supports non-overlapping cuts, fades and inserted space and writes float32 WAV. It does not time-stretch dialogue, denoise or mix layers. Keep a separately processed stem outside the optional sample-recipe equivalence check.
-- [Pair checks](skills/true-story-video-open/references/edit-pack.md) compare one primary video, the first audio stream and the first embedded text subtitle with a new viewing copy. Frame changes, sample aspect ratio and dialogue timing matter. The audio test tolerates small compression differences. Inspect intentional overlays, additional streams, alternate languages, color rendering and subtitle styling separately.
-- [OTIO](skills/true-story-video-open/references/editors.md) carries plate cuts, aligned layers and claim IDs. Captions travel as SRTs. An OTIO reader test does not certify a specific editor. A matching `.vmg` hash does not prove a Pro project opens.
-- [Evidence maps](skills/true-story-video-open/references/evidence.md) validate links, locators and time bounds. Source credibility, attribution, consent and editorial judgment require human review.
+- [Pair checks](skills/true-story-video/references/edit-pack.md) compare one primary video, the first audio stream and the first embedded text subtitle with a new viewing copy. Frame changes, sample aspect ratio and dialogue timing matter. The audio test tolerates small compression differences. Inspect intentional overlays, additional streams, alternate languages, color rendering and subtitle styling separately.
+- [OTIO](skills/true-story-video/references/editors.md) carries plate cuts, aligned layers and claim IDs. Captions travel as SRTs. An OTIO reader test does not certify a specific editor. A matching `.vmg` hash does not prove a Pro project opens.
+- [Evidence maps](skills/true-story-video/references/evidence.md) validate links, locators and time bounds. Source credibility, attribution, consent and editorial judgment require human review.
 - Standard input examples are checked offline. Service model availability and reproduction of a specific performance are outside the package test. Japanese direction is a writing guide, without a native performance evaluation.
 
 ## Reviewing a short excerpt

@@ -1,40 +1,45 @@
 # 更新日志 · Changelog
 
-## 2026-12-31 · True Story Video Open 2.0.0-rc.6.1
+## 2026-12-31 · True Story Video v2.0.0 正式版
 
-[下载预览版](https://github.com/EH-bitcoin/true-story-video/releases/tag/v2.0.0-rc.6.1) · [中文使用指南](OPEN.zh-CN.md) · [English guide](OPEN.md) · [交互流程图](https://eh-bitcoin.github.io/true-story-video/docs/media/agent-flow-rc61.html) · [查看代码差异](https://github.com/EH-bitcoin/true-story-video/compare/v1.2.1...v2.0.0-rc.6.1)
+[下载正式版](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0/true-story-video.zip) · [GitHub Release](https://github.com/EH-bitcoin/true-story-video/releases/tag/v2.0.0) · [安装与回退](docs/release-v2.md) · [中文指南](OPEN.zh-CN.md) · [English guide](OPEN.md) · [与 v1.2.1 的代码差异](https://github.com/EH-bitcoin/true-story-video/compare/v1.2.1...v2.0.0)
 
-这是 Open 系列的公开预览。**原版 v1.2.1 继续作为稳定版**，已经安装的 `true-story-video` 可以照常用。Open 的入口是 `true-story-video-open`，已有项目无需转换。
+**一句话就能开始。** 可以把选题交给 Agent，也可以直接给它一份资料或一篇写好的口播稿。想先听效果，说一句“只给我试读最难念的那段”。需要继续剪辑，说明要交付的工程格式。
 
-### 已经在用 RC.6
+> 用 $true-story-video 选一个真实故事，做一部中文旁白短片。先写稿试音，再按录音做画面，另交一份能导入帧驭的 Pro 工程。
 
-**这次只改了画面上该留什么。** 例如，旁白已经交代了年份，插画也一眼能看出是手绘，画面顶部就不必再常驻一条横线、一串编号和“艺术示意”。
+### 安装与升级
 
-- 做决定时先关掉标记和底板，连看前后两个镜头。去掉以后丢了线索、节奏、笑点或作者指定的视觉设计，就保留。必要的字幕、来源、版权说明照常保留。
-- 复原镜头如果可能被误认成现场实录，要在观众可能误解的地方说明。复用素材时检查片头、中段、结尾和接缝，避免旧标记随素材回到成片里。
-- 随包的阿波罗 11 号示例只在开头介绍任务和日期。实测 360 帧中，从第 65 帧起顶部腾空，倒计时、实测间隔和来源还在各自需要的位置。这个帧号只适用于示例。
-- 两个安装目录名沿用 RC.6。没有新增账号要求、项目迁移或自动删标工具。[RC.6 与 RC.6.1 的试验记录](tests/RC6-VERIFICATION.md)
+| 需要 | 下载 | Codex 调用名 |
+| --- | --- | --- |
+| 首次安装，或从 1.x 升级 | [v2.0.0 标准包](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0/true-story-video.zip) | `$true-story-video` |
+| 保留 1.x，同时使用 2.0 | [v2.0.0 并行包](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0/true-story-video-open-v2.zip) | `$true-story-video-open-v2` |
+| 回退到历史版本 | [v1.2.1](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.2.1/true-story-video.zip) | `$true-story-video` |
 
-### 从稳定版 v1.2.1 升级
+**从 1.x 升级**　调用名仍是 `$true-story-video`。本机旧版不会因 GitHub 发布自动升级。请先备份同名目录，再安装新版，在新会话确认 `SKILL.md` 的版本号为 `2.0.0`。
+
+**从 RC.6.1 升级**　正式版沿用它的创作、渲染和检查逻辑。标准包从 `$true-story-video-open` 改回 `$true-story-video`。并行包使用独立的 `$true-story-video-open-v2`。项目和选题记录无需迁移。[校验值](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0/SHA256SUMS.txt) · [RC.6.1 存档](https://github.com/EH-bitcoin/true-story-video/releases/tag/v2.0.0-rc.6.1)
+
+### 从 v1.2.1 升级，有哪些变化
 
 原版已经支持先录旁白再定镜头时长、解包重建、实际试改和按需另交帧驭 Pro 工程。Open 把下面这些决定提到具体的创作步骤里。
 
 | 碰到的情况 | Open 会怎么做 |
 | --- | --- |
-| 总选到同一个故事 | 先从原始材料找线索，定题前再比对事件和发现。换标题仍是同一件事就换题，确有独立发现可以保留。默认只用本次能看到的记录，跨会话查重需要你提供或授权题目记录。[查重范围](skills/true-story-video-open/references/topics.md) |
-| 中文稿听起来像在卖关子 | 去掉断行，把别扭的句子连着上下文读。缺了前因就改上句，停顿有笑点就保留。只委托润色时，尊重原句、引语和指定范围。[口播改稿](skills/true-story-video-open/references/chinese-spoken.md) |
-| 旁白念得僵，反复重录也不对 | 用难句试音，必要时盲听两种读法。文字别扭就回到文稿，干声正常就先查剪点和混音。没法实际回听时提供可播放片段，标明听感待核。支持已有录音，不锁定 Yui 或云服务。[试听](skills/true-story-video-open/references/quick-listen.md) |
-| 画面只是在复述旁白 | 在最容易拍平的一幕换视角。比如夜间搜救，可以直接切到飞机，也能先让观众在黑暗里找红灯。可以固定同一句录音，只换画面比较效果。[试拍与对照](skills/true-story-video-open/references/shot-tests.md) |
-| 想知道这一帧的说法从哪来 | 用证据表把帧号、具体论断和原始记录连起来，区分观察、转述、推断和假设。脚本能查对应关系，史料是否支持结论仍需核实。[证据索引](skills/true-story-video-open/references/evidence.md) |
-| 剪辑包能打开，但内容对不上 | 脚本从 ZIP 单独重建，逐帧比画面、分段比混音、逐条比对第一轨软字幕。另做一次改字或静音测试。帧驭工程仍需在目标工具中重开、试改、复渲。[剪辑包验收](skills/true-story-video-open/references/edit-pack.md) · [帧驭 Pro](skills/true-story-video-open/references/motionharness.md) |
+| 总选到同一个故事 | 先从原始材料找线索，定题前再比对事件和发现。换标题仍是同一件事就换题，确有独立发现可以保留。默认只用本次能看到的记录，跨会话查重需要你提供或授权题目记录。[查重范围](skills/true-story-video/references/topics.md) |
+| 中文稿听起来像在卖关子 | 去掉断行，把别扭的句子连着上下文读。缺了前因就改上句，停顿有笑点就保留。只委托润色时，尊重原句、引语和指定范围。[口播改稿](skills/true-story-video/references/chinese-spoken.md) |
+| 旁白念得僵，反复重录也不对 | 用难句试音，必要时盲听两种读法。文字别扭就回到文稿，干声正常就先查剪点和混音。没法实际回听时提供可播放片段，标明听感待核。支持已有录音，不锁定 Yui 或云服务。[试听](skills/true-story-video/references/quick-listen.md) |
+| 画面只是在复述旁白 | 在最容易拍平的一幕换视角。比如夜间搜救，可以直接切到飞机，也能先让观众在黑暗里找红灯。可以固定同一句录音，只换画面比较效果。[试拍与对照](skills/true-story-video/references/shot-tests.md) |
+| 想知道这一帧的说法从哪来 | 用证据表把帧号、具体论断和原始记录连起来，区分观察、转述、推断和假设。脚本能查对应关系，史料是否支持结论仍需核实。[证据索引](skills/true-story-video/references/evidence.md) |
+| 剪辑包能打开，但内容对不上 | 脚本从 ZIP 单独重建，逐帧比画面、分段比混音、逐条比对第一轨软字幕。另做一次改字或静音测试。帧驭工程仍需在目标工具中重开、试改、复渲。[剪辑包验收](skills/true-story-video/references/edit-pack.md) · [帧驭 Pro](skills/true-story-video/references/motionharness.md) |
 
 [查看两版的执行路径](https://eh-bitcoin.github.io/true-story-video/docs/media/agent-flow-rc61.html) · [高清 PNG](docs/media/agent-flow-rc61.png) · [矢量图](docs/media/agent-flow-rc61.svg) · [可编辑流程图](docs/media/agent-flow-rc61.drawio)
 
-图中以“自选一个真实故事，制作一部中文旁白短片”为例。原版画出 4 个判断点和 3 条回退路径，Open 画出 11 个判断点和 12 条回退路径。数字只描述这个例子。用户只要文稿时，交稿就结束。
+流程图记录了 v1.2.1 和 RC.6.1 的创作流程，v2.0.0 沿用后者。图中以“自选一个真实故事，制作一部中文旁白短片”为例。原版画出 4 个判断点和 3 条回退路径，Open 画出 11 个判断点和 12 条回退路径。数字只描述这个例子。用户只要文稿时，交稿就结束。
 
 ### 实测能发现哪些交付错误
 
-同一条 15 秒、360 帧的样片，主片不变，每次只换剪辑包里的一项并更新校验值。下表比较两个版本的 `check_edit_pack.py`，人工复核另算。
+同一条 15 秒、360 帧的样片，主片不变，每次只换剪辑包里的一项并更新校验值。这组实测来自 v1.2.1 与 RC.6.1，正式版沿用同一检查逻辑。下表比较两个版本的 `check_edit_pack.py`，人工复核另算。
 
 | 改动 | v1.2.1 脚本 | Open RC.6.1 脚本 |
 | --- | --- | --- |
@@ -45,31 +50,35 @@
 
 检查器不会判断角标是否多余，也不能证明旁白自然。时长检查失败时，新版仍能导出有效的抽帧点，并列出跳过的越界点。[配对检查原始结果](tests/rc61-pair-results.json) · [抽帧结果](tests/rc61-extract-results.json) · [复验方法](CONTRIBUTING.md)
 
-### 安装和回退
+### 画面上该留什么
 
-| 需要 | 下载 | Codex 调用名 |
-| --- | --- | --- |
-| 首次使用 Open | [标准包](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-2.0.0-rc.6.1.zip) | `$true-story-video-open` |
-| 和已有 Open 版本并排试用 | [并行包](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-rc6-2.0.0-rc.6.1.zip) | `$true-story-video-open-rc6` |
-| 继续使用稳定版 | [v1.2.1](https://github.com/EH-bitcoin/true-story-video/releases/download/v1.2.1/true-story-video.zip) | `$true-story-video` |
+例如，旁白已经交代了年份，插画也一眼能看出是手绘，画面顶部就不必再常驻一条横线、一串编号和“艺术示意”。
 
-两个 Open 包的脚本和素材相同。并行包有独立名称，Codex 需显式点名。**RC.6 和 RC.6.1 的并行包同名**，已有 RC.6 时请用新目录或独立配置。回退时重新选用保留的旧入口即可。[校验值](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/SHA256SUMS.txt) · [安装说明](docs/release-rc6.md)
+- 做决定时先关掉标记和底板，连看前后两个镜头。去掉以后丢了线索、节奏、笑点或作者指定的视觉设计，就保留。必要的字幕、来源、版权说明照常保留。
+- 复原镜头如果可能被误认成现场实录，要在观众可能误解的地方说明。复用素材时检查片头、中段、结尾和接缝，避免旧标记随素材回到成片里。
+- 随包的阿波罗 11 号示例只在开头介绍任务和日期。实测 360 帧中，从第 65 帧起顶部腾空，倒计时、实测间隔和来源还在各自需要的位置。这个帧号只适用于示例。
+
+详见[画面标注的试验记录](tests/RC6-VERIFICATION.md)。
+
+### 已知兼容问题
+
+在 Windows 上测试的一份 FFmpeg 7.1 构建中，局部看片工具会拒绝时序不匹配的片段。相同测试在 FFmpeg 9.0.2 通过。[兼容说明](COMPATIBILITY.md)
 
 ### English summary
 
-Open ships under its own skill name. Stable v1.2.1 remains available. With RC.6.1, try the scene without optional overlays and their backing, keep useful graphics, and label reconstructions that viewers could mistake for evidence. The Apollo study now clears the opening title after its introduction.
+True Story Video Open v2.0.0 is the stable release. It retains the production workflow of RC.6.1 and updates the version, install names and documentation. [Install the standard ZIP](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0/true-story-video.zip) as `$true-story-video` or [use the side-by-side build](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0/true-story-video-open-v2.zip) as `$true-story-video-open-v2`. The standard skill shares its name with 1.x. Back up the existing folder before upgrading. Existing projects need no conversion.
 
 Since v1.2.1, Open has added opt-in topic history, Mandarin editing in context, blind voice comparisons, shot tests using the same performance, frame-to-source evidence links and automated comparison of a ZIP rebuild against the master. In the 15-second fixture, both checkers passed the original pair. Open rejected the inverted picture and reversed mix, and flagged the edited second subtitle for review. See the [test data](tests/rc61-pair-results.json) and [compatibility notes](COMPATIBILITY.md).
-
-Use the [standard ZIP](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-2.0.0-rc.6.1.zip) or the [parallel installation](https://github.com/EH-bitcoin/true-story-video/releases/download/v2.0.0-rc.6.1/true-story-video-open-rc6-2.0.0-rc.6.1.zip). RC.6 and RC.6.1 share the same alias. Extract to a fresh location. A separate [MotionHarness Pro handoff](skills/true-story-video-open/references/motionharness.md) remains optional.
 
 ---
 
 ## Development history
 
-Earlier RC entries describe the development stages leading to this public preview.
+Earlier RC entries describe the development stages leading to v2.0.0.
 
 ## 2.0.0-rc.6.1 · Graphics in the frame
+
+[预发布记录 / Archived prerelease](https://github.com/EH-bitcoin/true-story-video/releases/tag/v2.0.0-rc.6.1) · [当时的安装说明](docs/release-rc6.md)
 
 - Skip automatic numbering, decorative headers and generic badges. Review inherited footage and any embedded previews. Keep purposeful typography, accessibility, required notices and room for visual invention.
 - Distinguish a visibly drawn scene from a reconstruction that could be mistaken for evidence. The evidence map keeps its existing schema.
@@ -113,7 +122,7 @@ Earlier RC entries describe the development stages leading to this public previe
 ## 2.0.0-rc.3 · Story direction and proof of reconstruction
 
 - New story, visual and sound direction. Choose the narrator by brief, audition hard lines, let the record carry the wit, keep a film silent when it benefits and close on something the viewer can verify.
-- Two standalone, offline studies. The logbook film adds editable framing and timing, bilingual artwork, switchable captions and a separate plate without type. See [the first run](skills/true-story-video-open/START-HERE.md).
+- Two standalone, offline studies. The logbook film adds editable framing and timing, bilingual artwork, switchable captions and a separate plate without type. See [the first run](skills/true-story-video/START-HERE.md).
 - The local listening page adds independent line markers, same/different copy notes and unique playback duration. The player snapshots decisions at reveal. The broken headphone path is fixed. Browser checks include the console.
 - Explicit provider labels and optional custom controls travel to pack verification. More informative loudness errors preserve extracted frames and other measurements. Corrected language-list handling, consistent rational frame rates, English navigation and selective ZIP compression.
 - A valid digest can accompany a wrong asset. The checker now separates integrity, actual reconstruction and comparison. Test primary picture content, display aspect, the first mix and first embedded text subtitle independently. Review-only builds keep a nonzero exit code.
@@ -134,4 +143,4 @@ Install `true-story-video-open` alongside `true-story-video` and `true-story-vid
 
 ## Historical comparison
 
-`v2.0.0-rc.1` remains available under [the Mandarin preview](skills/true-story-video-v2/SKILL.md). `v1.2.1` remains under [the original name](skills/true-story-video/SKILL.md). Do not rename the Open ZIP to a previous release's filename.
+See the [archived Mandarin RC.1 instructions](tests/fixtures/rc1/SKILL.md.in) and [v1.2.1 release](https://github.com/EH-bitcoin/true-story-video/releases/tag/v1.2.1) for historical versions. The main branch now installs v2.0.0 under the original skill name.

@@ -30,7 +30,7 @@ def package(destination):
                              compresslevel=9)
         with zipfile.ZipFile(ready) as z:
             if z.testzip():
-                raise ValueError("Preview integrity failure.")
+                raise ValueError("Side-by-side package integrity failure.")
         payload = ready.read_bytes()
         with destination.open("xb") as out:
             out.write(payload)

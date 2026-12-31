@@ -14,7 +14,7 @@ try:
 except ImportError:
     sync_playwright = None
 
-SCRIPT = Path(__file__).resolve().parents[1] / "skills/true-story-video-open/scripts"
+SCRIPT = Path(__file__).resolve().parents[1] / "skills/true-story-video/scripts"
 sys.path.insert(0, str(SCRIPT))
 from runtime import executable, digest
 

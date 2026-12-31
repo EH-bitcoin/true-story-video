@@ -1,6 +1,8 @@
-"""A preview is opt-in, named separately and cannot replace existing files."""
+"""The parallel build is opt-in, named separately and cannot replace existing files."""
 
+import json
 import os
+import subprocess
 from pathlib import Path
 import sys
 import tempfile
@@ -9,7 +11,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from install_preview import ALIAS, install
+from install_preview import ALIAS, VERSION, install
 from package_open import build, NAME
 from package_preview import package
 
@@ -36,6 +38,12 @@ class SideBySide(unittest.TestCase):
             data = (preview / "agents/openai.yaml").read_text(encoding="utf8")
             self.assertIn("$" + ALIAS, data)
             self.assertIn("allow_implicit_invocation: false", data)
+            info = json.loads(subprocess.check_output(
+                [sys.executable, "-I", "-S", "-B", str(preview / "scripts/doctor.py")], cwd=parent
+            ))
+            self.assertEqual((info["skill"], info["version"]), (ALIAS, VERSION))
+            for guide in ("START-HERE.md", "START-HERE.zh-CN.md"):
+                self.assertIn("**" + VERSION + "**", (preview / guide).read_text(encoding="utf8"))
             self.assertEqual(mark.read_bytes(), b"keep")
             with self.assertRaises(ValueError):
                 install(original, parent)

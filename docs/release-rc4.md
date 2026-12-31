@@ -1,6 +1,6 @@
 # True Story Video Open · 2.0.0-rc.4
 
-Local release candidate. Nothing in this checkout publishes an episode. [中文试用](../skills/true-story-video-open/START-HERE.zh-CN.md) · [English quick start](../skills/true-story-video-open/START-HERE.md) · [Tested scope](../tests/RC4-VERIFICATION.md)
+Local release candidate. Nothing in this checkout publishes an episode. [中文试用](../skills/true-story-video/START-HERE.zh-CN.md) · [English quick start](../skills/true-story-video/START-HERE.md) · [Tested scope](../tests/RC4-VERIFICATION.md)
 
 ## Which archive?
 
@@ -42,4 +42,4 @@ python -B tools/test_extended.py
 python -B evals/test_native_compare.py
 ```
 
-[Check for repeated frames](../evals/README.md) · [Contributing](../CONTRIBUTING.md) · [Privacy](../SECURITY.md) · [Source notices for audio](../skills/true-story-video-open/assets/apollo/CREDITS.md) · [Photograph](../skills/true-story-video-open/assets/logbook/CREDITS.md) · [Test prompts](../evals/TEST.zh-CN.md)
+[Check for repeated frames](../evals/README.md) · [Contributing](../CONTRIBUTING.md) · [Privacy](../SECURITY.md) · [Source notices for audio](../skills/true-story-video/assets/apollo/CREDITS.md) · [Photograph](../skills/true-story-video/assets/logbook/CREDITS.md) · [Test prompts](../evals/TEST.zh-CN.md)

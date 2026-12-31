@@ -14,7 +14,7 @@ import zlib
 from fractions import Fraction
 from pathlib import Path
 
-VERSION = "2.0.0-rc.6.1"
+VERSION = "2.0.0"
 ROOT = Path(__file__).resolve().parent.parent
 # Local media only. In particular, never follow a network playlist from an edit pack.
 LOCAL = [

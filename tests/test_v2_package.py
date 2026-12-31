@@ -12,7 +12,7 @@ import zipfile
 from test_public_package import assert_links, local_targets, ROOT, DEMO
 
 NAME = "true-story-video-v2"
-SOURCE = ROOT/"skills"/NAME
+SOURCE = ROOT/"tests/fixtures/rc1"
 
 
 class V2Package(unittest.TestCase):
@@ -22,7 +22,7 @@ class V2Package(unittest.TestCase):
             hashes = []
             for n in ["release.zip","second.zip"]:
                 fn = home/n
-                subprocess.run([sys.executable,"-I","-S",str(ROOT/"tools/package_v2.py"),str(fn)],cwd=home,check=True)
+                subprocess.run([sys.executable,"-I","-S",str(SOURCE/"build.py"),str(fn)],cwd=home,check=True)
                 hashes.append(hashlib.sha256(fn.read_bytes()).digest())
             self.assertEqual(*hashes)
             with zipfile.ZipFile(fn) as z:

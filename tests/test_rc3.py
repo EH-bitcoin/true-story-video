@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 REPO = Path(__file__).resolve().parents[1]
-SK = REPO / "skills" / "true-story-video-open"
+SK = REPO / "skills" / "true-story-video"
 sys.path.insert(0, str(SK / "scripts"))
 from check_edit_pack import check_sources, comparison_options
 from runtime import VERSION, executable, rate

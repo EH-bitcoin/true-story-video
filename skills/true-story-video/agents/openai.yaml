@@ -1,4 +1,4 @@
 interface:
-  display_name: "True Story Video"
-  short_description: "Make a factual short and its editable production pack"
-  default_prompt: "Use $true-story-video to turn my selected story into a verified local MP4 and a separate edit ZIP I can reopen and recut."
+  display_name: "True Story Video Open · 真事短视频"
+  short_description: "Find true stories, revisit a script or direct an editable short"
+  default_prompt: "Use $true-story-video to find a true story or use the one I named. Make a short documentary in my language. Choose a fitting voice unless I specify one. Keep the evidence and edit files."

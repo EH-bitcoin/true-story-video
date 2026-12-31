@@ -1,42 +1,79 @@
-# 让另一个 Agent 接手真事短片
+# 真事短视频 Open · 使用指南
 
-## 已装 Skill 的会话
+**2.0.0**　只解压这一份 ZIP，保留 `true-story-video` 整个目录。文件夹内的 [SKILL.md](SKILL.md) 是入口。支持本地技能的客户端可以把它装入自己的技能目录。Codex 可点名 `$true-story-video`。其他客户端按各自方式调用，或直接读入口。已有 v1.x 标准包时，先备份旧目录，或把新版解压到新位置并指定入口的完整路径。确认版本号为 2.0.0。
 
-直接发下面这句话。已有原片、选中的开场或资料链接时，一起附上。
+## 第一次只要说一句话
 
-> 用 $true-story-video，把【题材或一手出处】做成给【观众】看的【语言、画幅】短片。保留已选开头，让观众亲眼看到证据。在同一个目录交付成片 MP4 和可重新剪辑的 ZIP。解压试改一条字幕或单独静音旁白后，把两个文件都发给我。我看片后决定发布。
+> 给我找个值得拍的真事，先讲一小段，再指给我看关键细节在哪里。先不做视频。
 
-暂时没有题材，可以把第一句换成「先找三个能用一个镜头讲出疑问的真事，核对各自的一手出处，选证据最好上镜的一条继续做到成片」。已有题材时可直接开剪。
+想换题就说“再来一批”。无需建库。需要跨窗口认出做过的题时，可单独启用[本地选题记录](references/topics.md)。历史作品和个人偏好另行授权。
 
-## 普通 Agent，没有 Skill 功能
 
-支持附件的 Agent 可以解压整个包，从 `SKILL.md` 读起。只支持文字时，把下面这一段随素材发给它。
+> 给我做一部看完想讲给朋友听的真事短片，题材你选，做好后我还想自己剪。
 
-```text
-你是一名事实短片导演兼剪辑。为【受众】把【题目、来源或已有版本】做成【语言、画幅、时长、想要的交付物】。已有选择是【已选开头或版本，没有就写“由你选”】。有发行目标时，采用我本次给定的平台、指标和观察期。先本地交片，发布由我看片后决定。
+也可以只说“请先让我听两种读法”，或补一句“另交帧驭 Pro 工程”。[制作与权限](references/production.md)供执行者按需参考。
 
-先写出观众第一眼看见什么、心里会问什么、最后靠哪幅画面找到答案。新选题可以构思几个开头。给已选开头续片时，保留我喜欢的部分。逐个打开支撑关键转折的一手来源，记下图号、页码或时间点。对照原文，区分实测、当事人的解释及你的类比。为关键画面确定可用文件、许可和署名。如果原件暂时用不了，说明自己能画或拍什么、它能证明到哪一步。
+## 复制给第一次试用的 Agent
 
-按真实口播时长排分镜。每一镜写明入点、画面动作、台词、出处和观众应该看见的细节。用实物、对照或档案兑现开头。在揭晓处让观众先看一眼，再给解释。重演和合成影像在第一次出现时标清。声音经过转换时，说清把什么量变成了什么声音。让片尾留下一幅能用一句话讲给朋友的画面。
+> 请解压我附的技能包，从 true-story-video/SKILL.md 读起。只使用本机和随包素材，在全新目录完成阿波罗 11 号有声样片，选中文字幕。交付 MP4、剪辑 ZIP，并只用这份剪辑 ZIP 再做一次看得出来的字幕修改。请说明第 324 帧的结论依据什么、能否从播音员的停顿推出来。列出实际运行的检查和未能验证的部分。不联网，不调用收费服务，不覆盖任何旧文件。
 
-默认交付两个同目录文件，一份成片 MP4，一份可重新剪辑的 ZIP。制作时保留无对白字幕的静音画面底片、成片混音和实际使用的各条独立音轨。包里放入可编辑字幕、逐镜时间线及口播、封面、能随件交付的原始素材、出处授权和组装说明。用到观测数据就附对应数据和单位，委托包含发布方案就附投稿文案和空白复盘表。无声片保留可改画面或标题的材料。文件名与轨道按本片实际内容取。
+只支持读写文字的环境可换成这条。
 
-重新打开成片，全片解码。把最终 ZIP 解压到空目录，只用包内文件重新组装，检查首镜、揭晓和结尾，再试改一条字幕或单独静音一轨。交付时分别链接 MP4 和 ZIP，写清哪些图文可以重做。若只能还原部分素材，交出现有成果并点明缺项。明确只要脚本或只要 MP4 时，按这次要求交付。[剪辑包交付规范](references/edit-pack.md)
+> 阅读随包的阿波罗资料，把“口令之间的间隔能证明火箭何时离地吗”写成一段普通话口播。只交可直接读的正文和一句出处说明。不要合成语音。区分从材料里得知的内容和你亲自听到的内容。
 
-如果拿到真实后台数据，将播放、分享、完播和留存秒点记在同一个作品 ID 和时间窗口下。按具体掉点只改一个镜头，与可比版本复核。没有真实数据时，保留假设和待测项。涉及对外发布，按这次委托约定的范围执行。
+## 在本地运行
+
+在解压后的 `true-story-video` 目录打开终端。使用 Python 3.8 或更新版，按系统替换成 `python3` 或 `py -3`。视频示例需要本地 FFmpeg，支持 `--ffmpeg` 指向可执行文件。只有时间表或史料时可以不装 FFmpeg。
+
+```sh
+python scripts/doctor.py
+python scripts/check_evidence.py assets/apollo/evidence.json --frame 324
+python scripts/analyze_pauses.py assets/gallop-natural/timeline.json --focus C12 --focus C38
+python scripts/doctor.py --require demo
+python scripts/render_demo.py ../demo-01 --language zh
+python scripts/check_edit_pack.py ../demo-01/liftoff.mp4 ../demo-01/edit.zip
+python scripts/rebuild_cut.py ../demo-01/edit.zip ../demo-01/english.mp4 --caption-index 1
 ```
 
-## 需要帧驭可编辑工程时
+每次换新目录名。成片应为 15 秒、720 × 1280、24 fps。录音为 NASA 英文发射实录，片内英文字卡已烘焙，中文是可开关的软字幕，必要时在播放器中开启。`source` 可直接检查剪辑记录、OTIO、两套字幕、原声、画面和逐镜出处。独立 ZIP 可以在没有 `source` 目录的地方重建。改写一条字幕后用 `--srt 替换.srt --subtitle-language zho` 重新封装，或用 `--silent --no-captions` 得到纯画面。
 
-想在帧驭 Studio 里继续剪，把下面这段接在任一委托后面。[帧驭工程交付与验收](references/motionharness.md)
+## 再试一条静音片
 
-> 请另外交付帧驭（MotionHarness）Pro 可编辑工程，把独立的 `.vmg` 放在成片 MP4 和剪辑 ZIP 旁边。我需要能改字幕文字和入出点、调整关键证据镜头、单独静音本片实际使用的音轨。用官方 CLI 打包，再从这个文件解到新目录。在副本上试改并导出，对照原版检查画面和声音。请告诉我试改的时间点，哪些现成画面只能整镜替换。
+```sh
+python scripts/doctor.py --require logbook
+python scripts/render_logbook.py ../page-01 --language zh
+python scripts/check_edit_pack.py ../page-01/logbook.mp4 ../page-01/edit.zip
+python scripts/check_evidence.py ../page-01/source/evidence.json --frame 401
+```
 
-## 帕克斯天文台案例
+片长 19 秒。先静静看完，再打开 `source/picture/camera.mp4`，找出日志里的玩笑。复制 `source/assets/logbook`，在副本的 `scene.json` 中把第一镜的 `frames` 从 72 改到 84。用 `--assets 副本目录` 渲染到另一个新目录，检查后面的切点、字幕和证据表是否跟着晚了半秒。画内版式用 `--titles zh` 或 `--titles en`，补充软字幕用 `--language`，可用 `--no-captions` 关掉。详见[原件、授权与改镜头方法](assets/logbook/CREDITS.md)。
 
-- 创作者选了炉门开场。前 3.52 秒保留这一问，后面才接上实验。观众先认出厨房里的物件，再去理解射电天线。
-- 研究人员分别做过等加热周期结束和提前开门的实验。3 月 17 日那轮，员工厨房三次成功复现同类脉冲。把这个条件写进口播，就能避免把每次开门都说成一次成功。[实验原文第 3.4 节](https://arxiv.org/pdf/1504.02165#page=4)
-- 第 40.296 秒起，用实测曲线的强度控制一个音的音量，画面光标跟着同一组数值移动。第 70.20 秒换到另一个源的宿主星系原图，把红圈中央和圈边那颗亮星一起留在画面里，观众自己就能对位置。[脉冲曲线图 5](https://arxiv.org/pdf/1504.02165#page=5) · [天文台原图](https://noirlab.edu/public/images/gemini1701a/)
-- 先做出能播的 85.12 秒母片，再逐项检查。选中 B 是创作决定。作品播放量、哪一秒流失、是否有人愿意转发，都留给发布后的观众回答。
+改完后，末镜起点从第 330 帧移到第 342 帧。用 `check_evidence.py` 分别查两份 `source/evidence.json` 的第 335 帧，原版落在末镜，改版还在前一镜。打开 `source/timeline.otio`，最后一个视频片段的 `source_range.start_time.value` 应为 342。第 2 到 5 条字幕整体后移 0.5 秒，第一条出字时间随镜头长度重算。别只抽镜头中点，末句出字前后也看一眼。修改画内字样需另换 `marks.png`。
 
-换一个题材，只保留这套找问题、给证据和审成片的做法。时长、声音设计和是否需要第二个案例，都由新故事决定。
+配对报告分开记录 `integrity`、`rebuild` 和 `content`，对应素材检查、独立重建和具体内容比对。技术通过后仍要实看、实听并试改。`review_required` 是复核提醒，`status` 和退出码说明本次命令有没有通过。
+
+## 换成自己的题目
+
+先看[中文导演手记](references/direction.zh-CN.md)。试两种不同的开场，选一条最值得拍的，在最难接的几句和镜头上先排练一次。旧片修补可直达问题段。配音由使用者选择。幽默留给事情本身，片尾不强行讲人生道理。
+
+- **只写稿**　“把这两张照片能证明的事讲给一位朋友听。只交普通话正文，保留不确定性。”见[中文口播](references/chinese-spoken.md)。
+- **换录音**　“用我的录音，先独听，再按实际时间排镜头。只调整第 3 句，保持已确认的画面。”见[试听与补录](references/voice-direction.md)、[剪点](references/narration.md)和[本机盲听](assets/listen.html)。指定 Yui 时再读[音色参考](references/yui-profile.md)。
+- **无旁白**　“静音片不要生成声音。证据第一次出现时让我有时间看清它，保留图号和来源。”
+- **可编辑交接**　“另交独立剪辑包，包括底片、实际分轨、字幕、证据和组装方法。需要时提供 OTIO。”如指定帧驭，再按 [Pro 工程指南](references/motionharness.md) 单独打包、重新打开、试改并复渲染。仅通过文件哈希不能证明可导入。
+
+[示例出处与使用说明](assets/apollo/CREDITS.md) · [命令和格式](references/formats.md) · [English](START-HERE.md)
+
+## 现场试一镜
+
+[按实际声音拍一镜并匿名看两个剪法](references/shot-tests.md) · [听两个读法](references/quick-listen.md)。在临时副本根目录可直接试用以下两条。个人偏好默认关闭，只有明确要求记住才在包外保存。可查看、纠正、停用或清除。
+
+```sh
+python scripts/stage_scene.py assets/logbook/shot.json first.mp4
+python scripts/review_moment.py first.mp4 --window 0 84 --out first.html
+```
+
+## 画面对得上，故事却没拍出来
+
+> 请保留我的配音和事实，重做这段最没意思的分镜。拍法你定。
+
+有自己喜欢的风格就说一句，留空也能开拍。想判断画面有没有提前交代结果，试试[先看一半](references/shot-tests.md#first-impressions)。[换个视角](references/visual-routes.md#another-way-in)只给创作者一道可丢弃的题，无需提供故事或个人资料。

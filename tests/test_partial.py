@@ -10,7 +10,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
-SCRIPTS = Path(__file__).resolve().parents[1] / "skills" / "true-story-video-open" / "scripts"
+SCRIPTS = Path(__file__).resolve().parents[1] / "skills" / "true-story-video" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 from normalize_alignment import compare
 from review_cut import review

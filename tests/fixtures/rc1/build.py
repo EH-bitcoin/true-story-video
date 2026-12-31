@@ -5,9 +5,9 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent
 NAME = "true-story-video-v2"
-SOURCE = ROOT / "skills" / NAME
+SOURCE = ROOT
 FILES = (
     "LICENSE", "SKILL.md", "START-HERE.zh-CN.md", "agents/openai.yaml",
     "assets/parkes.cut.json", "assets/listen.html", "assets/gallop-natural/case.md",
@@ -30,10 +30,10 @@ def build(destination):
         output = Path(folder) / "build.zip"
         with zipfile.ZipFile(output, "w") as bundle:
             for relative in sorted(FILES):
-                path = SOURCE / relative
+                path = SOURCE / ("SKILL.md.in" if relative == "SKILL.md" else relative)
                 if SOURCE.resolve() not in path.resolve().parents or path.is_symlink():
                     raise ValueError("Unexpected source link " + relative)
-                data = path.read_text(encoding="utf-8").encode("utf-8")
+                data = path.read_text(encoding="utf-8").replace("](SKILL.md.in)", "](SKILL.md)").encode("utf-8")
                 entry = zipfile.ZipInfo(NAME + "/" + relative, (1980, 1, 1, 0, 0, 0))
                 entry.create_system = 3
                 entry.external_attr = 0o100644 << 16

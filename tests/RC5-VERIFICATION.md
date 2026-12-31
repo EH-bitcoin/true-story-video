@@ -6,7 +6,7 @@ Run `python -B -m unittest discover -s tests -p test_topics.py -v` from a clean 
 
 Open a separate session per [brief](../evals/TEST.zh-CN.md). Keep historical files unavailable. Mask group identity from reviewers. Preserve nonanswers. Record the first proposed event and what the viewer would discover. A new angle does not imply a new event. Report the count of repeated selections divided by verified deliveries only if the denominator is positive.
 
-For a replay with authorized test records, use [the local tool](../skills/true-story-video-open/references/register.md). Check exact repeats, translated descriptions, independent discoveries from the same document, explicit continuations and simultaneous attempts against one local file. Repeat without shared storage. The two cases have different guarantees.
+For a replay with authorized test records, use [the local tool](../skills/true-story-video/references/register.md). Check exact repeats, translated descriptions, independent discoveries from the same document, explicit continuations and simultaneous attempts against one local file. Repeat without shared storage. The two cases have different guarantees.
 
 The scripts cannot prove that a claim is true or that audiences prefer a film. Test records and unpublished materials stay outside the installation archives.
 

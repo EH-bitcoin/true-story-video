@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEMO = ROOT / "examples/logbook"
-CHECK = ROOT / "skills/true-story-video-open/scripts/check_edit_pack.py"
+CHECK = ROOT / "skills/true-story-video/scripts/check_edit_pack.py"
 
 
 class Handoff(unittest.TestCase):

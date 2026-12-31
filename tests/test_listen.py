@@ -15,7 +15,7 @@ try:
 except ImportError:
     sync_playwright = None
 
-HTML = Path(__file__).resolve().parents[1] / "skills/true-story-video-open/assets/listen.html"
+HTML = Path(__file__).resolve().parents[1] / "skills/true-story-video/assets/listen.html"
 
 
 @unittest.skipUnless(sync_playwright, "Optional browser test needs Playwright")

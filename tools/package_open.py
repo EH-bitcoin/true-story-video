@@ -1,4 +1,4 @@
-"""Build a standalone RC from an explicit allowlist, without overwriting any previous build."""
+"""Build a standalone Open release from an explicit allowlist, without overwriting any previous build."""
 
 import argparse
 import hashlib
@@ -7,7 +7,7 @@ import tempfile
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-NAME = "true-story-video-open"
+NAME = "true-story-video"
 SOURCE = ROOT / "skills" / NAME
 FILES = (
     "LICENSE",

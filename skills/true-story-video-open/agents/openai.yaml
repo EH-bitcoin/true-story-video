@@ -1,4 +1,0 @@
-interface:
-  display_name: "True Story Video Open · 真事短视频"
-  short_description: "Find true stories, revisit a script or direct an editable short"
-  default_prompt: "Use $true-story-video-open to find a true story or use the one I named. Make a short documentary in my language. Choose a fitting voice unless I specify one. Keep the evidence and edit files."

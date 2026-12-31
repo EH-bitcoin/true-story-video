@@ -10,7 +10,7 @@ import unittest
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPTS = ROOT / "skills" / "true-story-video-open" / "scripts"
+SCRIPTS = ROOT / "skills" / "true-story-video" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import render_logbook as film
 

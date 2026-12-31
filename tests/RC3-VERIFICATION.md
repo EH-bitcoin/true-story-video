@@ -1,6 +1,6 @@
 # RC.3 release verification · 2.0.0-rc.3
 
-[中文试用卡](../skills/true-story-video-open/START-HERE.zh-CN.md) · [五题盲读与局限](../evals/blind/README.md) · [Release notes](../CHANGELOG.md) · [RC.2 record](OPEN-VERIFICATION.md)
+[中文试用卡](../skills/true-story-video/START-HERE.zh-CN.md) · [五题盲读与局限](../evals/blind/README.md) · [Release notes](../CHANGELOG.md) · [RC.2 record](OPEN-VERIFICATION.md)
 
 ## 可以核对的交付物
 
@@ -32,7 +32,7 @@ python -B tools/test_extended.py
 python -B evals/blind/check_reader.py
 ```
 
-The first two commands exercise packaging and the main regression suite. The third requires the optional browser, schema and OTIO dependencies. The fourth is a separate browser check for the source-tree reader. Set `TEST_CHROME` to a suitable browser executable when using an existing Chrome installation. For hands-on tests after extraction, run the [English guide](../skills/true-story-video-open/START-HERE.md) or the [eight agent tasks](../evals/TEST.zh-CN.md).
+The first two commands exercise packaging and the main regression suite. The third requires the optional browser, schema and OTIO dependencies. The fourth is a separate browser check for the source-tree reader. Set `TEST_CHROME` to a suitable browser executable when using an existing Chrome installation. For hands-on tests after extraction, run the [English guide](../skills/true-story-video/START-HERE.md) or the [eight agent tasks](../evals/TEST.zh-CN.md).
 
 ### Local matrix
 
@@ -50,7 +50,7 @@ The three optional cases are Playwright playback, draft 2020-12 validation and i
 ### What the checks cover
 
 - **Registration.** Agent Skills reference validation, metadata reading and prompt generation succeeded on the canonical tree, a path containing Chinese and a space, and the opt-in alias. The skill-creator validator passed on the standard and preview copies. The preview changes only `SKILL.md`, `agents/openai.yaml` and the two first-run guides. Its implicit invocation is disabled. The preview's doctor passed both demo requirements. An explicit call and successful parsing give no client-wide discovery rate.
-- **Data and media.** Exercised explicit control labels, forbidden omissions, sample and frame clocks, rational rates, damaged input, unavailable measurements, failed contracts that still yield frames, stale audio, wrong media with updated digests, display geometry, compressed copies, plural subtitle tracks and intentionally different copies. A note on a review copy cannot override a hard failure. See [content tests](test_content.py), [partial reports](test_partial.py) and [the actual comparison](../skills/true-story-video-open/scripts/verify_content.py).
+- **Data and media.** Exercised explicit control labels, forbidden omissions, sample and frame clocks, rational rates, damaged input, unavailable measurements, failed contracts that still yield frames, stale audio, wrong media with updated digests, display geometry, compressed copies, plural subtitle tracks and intentionally different copies. A note on a review copy cannot override a hard failure. See [content tests](test_content.py), [partial reports](test_partial.py) and [the actual comparison](../skills/true-story-video/scripts/verify_content.py).
 - **Offline work.** Ran the extracted tools under isolated Python with `-I -S` and a specified FFmpeg. Traced frame 324 to the record shot and its two timing claims. Checked the demo, real edit ZIP, rebuilt alternate, narration timeline and separate radio master. The reference documents distinguish range zero from a spoken cue.
 - **Listening and reading.** Chrome tests covered the headphone SVG and console, local-only playback, separate phrase positions, locking and export. The [reader smoke test](../evals/blind/check_reader.py) also checks five decisions, alternate submissions, malformed or partial data, preserving an existing file and output JSON. It runs independently of the 79 cases. A local screening page was checked at widths 320, 390 and 1260 with the browser offline. All three edit downloads and the skill download matched the local files. Media links opened the intended files. The launcher uses the actual 11 translated cues in the edit ZIP. These are viewport tests in desktop Chrome.
 

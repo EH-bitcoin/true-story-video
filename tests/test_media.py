@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-SK = ROOT / "skills/true-story-video-open"
+SK = ROOT / "skills/true-story-video"
 sys.path.insert(0, str(SK / "scripts"))
 from runtime import dumps, executable
 from assemble_voice import assemble

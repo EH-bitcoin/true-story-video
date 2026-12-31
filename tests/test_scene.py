@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parents[1] / "skills/true-story-video-open"
+BASE = Path(__file__).resolve().parents[1] / "skills/true-story-video"
 sys.path.insert(0, str(BASE / "scripts"))
 from runtime import executable
 from review_cut import decode

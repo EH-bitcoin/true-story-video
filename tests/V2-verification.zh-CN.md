@@ -4,7 +4,7 @@
 
 ## 重跑
 
-在仓库根目录运行。`tools/package_v2.py` 只创建新的输出文件，使用新的文件名重建。测试包含控制台命令、合成的本地测试信号、原有静音影片、压缩包和浏览器行为。建议使用 Python 3.10+、FFmpeg 或 imageio-ffmpeg。浏览器测试另用 Playwright 和本机 Chromium，可用 `TEST_CHROME` 指向可执行文件。未安装浏览器时查看跳过项。
+下方命令对应当时的源码。当前分支在 [历史回归测试](fixtures/README.md) 中保留这些样例。`tools/package_v2.py` 只创建新的输出文件，使用新的文件名重建。测试包含控制台命令、合成的本地测试信号、原有静音影片、压缩包和浏览器行为。建议使用 Python 3.10+、FFmpeg 或 imageio-ffmpeg。浏览器测试另用 Playwright 和本机 Chromium，可用 `TEST_CHROME` 指向可执行文件。未安装浏览器时查看跳过项。
 
 ```sh
 python -B -m unittest discover -s tests -v

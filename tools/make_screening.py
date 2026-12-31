@@ -95,7 +95,7 @@ def build(args):
                         str(media / key / "poster.jpg")], check=True)
     for i in range(1, 4):
         copy(args.takes / f"{i}.wav", media / "takes" / f"{i}.wav")
-    copy(ROOT / "skills/true-story-video-open/assets/listen.html", media / "listen.html")
+    copy(ROOT / "skills/true-story-video/assets/listen.html", media / "listen.html")
     copy(ROOT / "tools/screening-notes.zh-CN.txt", media / "试听与盲审.txt")
     build_reader(destination / "五题盲读.html")
     source = ROOT / "tools/screening.html"

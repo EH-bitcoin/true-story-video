@@ -38,7 +38,7 @@ python -B tools/test_extended.py
 python -B tools/package_open.py dist/local-check.zip
 ```
 
-Extract the ZIP and follow [the English test](../skills/true-story-video-open/START-HERE.md) or [中文试用卡](../skills/true-story-video-open/START-HERE.zh-CN.md). Read [the credits](../skills/true-story-video-open/assets/apollo/CREDITS.md) before reusing the sample. For blind agent tests, send the ZIP and one prompt without this report.
+Extract the ZIP and follow [the English test](../skills/true-story-video/START-HERE.md) or [中文试用卡](../skills/true-story-video/START-HERE.zh-CN.md). Read [the credits](../skills/true-story-video/assets/apollo/CREDITS.md) before reusing the sample. For blind agent tests, send the ZIP and one prompt without this report.
 
 ## 实测边界
 

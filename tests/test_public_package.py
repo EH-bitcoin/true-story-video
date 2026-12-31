@@ -1,4 +1,4 @@
-"""Exercise the same files and example an external skill user downloads."""
+"""Keep the v1.2.1 archive and historical reader reproducible alongside current public docs."""
 import hashlib
 import json
 import re
@@ -37,7 +37,7 @@ class PublicPackage(unittest.TestCase):
         cls.addClassCleanup(cls.temp.cleanup)
         cls.work = Path(cls.temp.name)
         cls.zip = cls.work / "true-story-video.zip"
-        subprocess.run([sys.executable, str(ROOT / "tools/package_skill.py"), str(cls.zip)], check=True, capture_output=True)
+        subprocess.run([sys.executable, str(ROOT / "tests/fixtures/v1.2.1/build.py"), str(cls.zip)], check=True, capture_output=True)
         with zipfile.ZipFile(cls.zip) as z:
             z.extractall(cls.work / "fresh install")
         cls.skill = cls.work / "fresh install" / NAME
@@ -70,15 +70,16 @@ class PublicPackage(unittest.TestCase):
         assert_links(self, self.skill.rglob("*.md"), self.skill)
         assert_links(self, [ROOT / "README.md", ROOT / "README.zh-CN.md", ROOT / "CONTRIBUTING.md", DEMO / "SOURCE.md"], ROOT)
         again = self.work / "second.zip"
-        subprocess.run([sys.executable, str(ROOT / "tools/package_skill.py"), str(again)], check=True, capture_output=True)
+        subprocess.run([sys.executable, str(ROOT / "tests/fixtures/v1.2.1/build.py"), str(again)], check=True, capture_output=True)
         self.assertEqual(hashlib.sha256(again.read_bytes()).digest(), hashlib.sha256(self.zip.read_bytes()).digest())
 
     def test_optional_project_guide_is_reachable_after_install(self):
         guide = Path("references/motionharness.md")
         installed = (self.skill / guide).resolve()
         source = ROOT / "skills" / NAME / guide
+        legacy = ROOT / "tests/fixtures/v1.2.1" / guide
         self.assertTrue(installed.is_file(), "The release ZIP must contain the optional editor guide.")
-        self.assertEqual(installed.read_text(encoding="utf-8"), source.read_text(encoding="utf-8"))
+        self.assertEqual(installed.read_text(encoding="utf-8"), legacy.read_text(encoding="utf-8"))
         for entry in (self.skill / "SKILL.md", self.skill / "START-HERE.zh-CN.md"):
             self.assertIn(installed, local_targets(entry), entry.name)
         for readme in (ROOT / "README.md", ROOT / "README.zh-CN.md"):

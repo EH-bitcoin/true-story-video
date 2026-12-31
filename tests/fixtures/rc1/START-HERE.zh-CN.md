@@ -1,6 +1,6 @@
 # 把真事短片交给另一个 Agent
 
-安装包内只有 `true-story-video-v2` 一个目录。支持技能的环境按其安装方式放入同名目录，新会话可直接点名 `$true-story-video-v2`。原版命令仍是 `$true-story-video`。只装一个版本也能工作。未发现技能时，让 Agent 解压后从 [SKILL.md](SKILL.md) 读起，按相对路径打开需要的材料。纯文字环境可用文末短委托。
+安装包内只有 `true-story-video-v2` 一个目录。支持技能的环境按其安装方式放入同名目录，新会话可直接点名 `$true-story-video-v2`。原版命令仍是 `$true-story-video`。只装一个版本也能工作。未发现技能时，让 Agent 解压后从 [SKILL.md](SKILL.md.in) 读起，按相对路径打开需要的材料。纯文字环境可用文末短委托。
 
 ## 五种常用委托
 

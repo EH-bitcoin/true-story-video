@@ -25,4 +25,4 @@ From a source checkout build with [the documented commands](../CONTRIBUTING.md).
 
 RC.6.1 与 RC.6 的并行包同名，仍可与 RC.5.2 并存。比较或回退时，把原版包解压到另一目录，新开会话指定对应的 SKILL.md。不要把两个版本混在同一文件夹里。项目和选题库无需迁移。
 
-[Try a cut](../skills/true-story-video-open/references/shot-tests.md#first-impressions) · [中文复验](../evals/direction.zh-CN.md) · [Measured limits](../tests/RC6-VERIFICATION.md) · [RC.5.2](release-rc5-2.md)
+[Try a cut](../skills/true-story-video/references/shot-tests.md#first-impressions) · [中文复验](../evals/direction.zh-CN.md) · [Measured limits](../tests/RC6-VERIFICATION.md) · [RC.5.2](release-rc5-2.md)

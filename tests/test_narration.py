@@ -12,7 +12,7 @@ import wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / "skills/true-story-video-open"
+SKILL = ROOT / "skills/true-story-video"
 
 
 class Narration(unittest.TestCase):

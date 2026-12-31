@@ -17,7 +17,7 @@ For paired writing tests see the [five briefs, raw responses and ordering tool](
 
 > 在一个空目录里试用这份 ZIP，打开其中的 SKILL.md。用本机素材做一部配中文字幕的阿波罗样片。只用交付 ZIP 重建，改一句字幕，再回读确认。告诉我第 324 帧的依据和你没法验证的内容。不要联网、付费、发布或覆盖旧文件。
 
-Compare notes against [the source record](../skills/true-story-video-open/assets/apollo/CREDITS.md) and the [test boundaries](../COMPATIBILITY.md) only after the task.
+Compare notes against [the source record](../skills/true-story-video/assets/apollo/CREDITS.md) and the [test boundaries](../COMPATIBILITY.md) only after the task.
 
 ## Check a moving render against a reference
 

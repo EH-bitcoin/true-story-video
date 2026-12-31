@@ -117,6 +117,24 @@ class Release(unittest.TestCase):
         version = self.cli("doctor", "--require", "demo", "--ffmpeg", self.ff)["version"]
         self.assertIn('version: "' + version + '"', meta)
 
+    def test_stable_install_name_and_entry(self):
+        self.assertEqual(NAME, "true-story-video")
+        self.assertEqual(list((ROOT / "skills").rglob("SKILL.md")), [SOURCE / "SKILL.md"])
+        info = self.cli("doctor", "--require", "text")
+        self.assertEqual(info["skill"], NAME)
+        self.assertRegex(info["version"], r"^\d+\.\d+\.\d+$")
+        stable = self.base / "true-story-video.zip"
+        subprocess.run([sys.executable, "-I", "-S", str(ROOT / "tools/package_skill.py"), str(stable)],
+                       cwd=self.base, check=True, capture_output=True)
+        self.assertEqual(stable.read_bytes(), self.package.read_bytes())
+        guide = "references/motionharness.md"
+        self.assertIn("](" + guide + ")", (self.skill / "SKILL.md").read_text(encoding="utf8"))
+        self.assertEqual((self.skill / guide).read_text(encoding="utf8"), (SOURCE / guide).read_text(encoding="utf8"))
+        for item in ("START-HERE.md", "START-HERE.zh-CN.md", "agents/openai.yaml"):
+            body = (self.skill / item).read_text(encoding="utf8")
+            self.assertRegex(body, r"\$true-story-video(?![-\w])")
+            self.assertNotIn("$true-story-video-open", body)
+
     def test_paired_output_and_actual_recipe(self):
         r = self.summary
         self.assertEqual((r["frames"], r["seconds"], r["caption_files"]), (360, 15, 2))
