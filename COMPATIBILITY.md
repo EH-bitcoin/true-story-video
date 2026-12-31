@@ -26,7 +26,15 @@ Check `doctor.py --require demo --require logbook` for prerequisites. Each demo 
 - [Evidence maps](skills/true-story-video-open/references/evidence.md) validate links, locators and time bounds. Source credibility, attribution, consent and editorial judgment require human review.
 - Standard input examples are checked offline. Service model availability and reproduction of a specific performance are outside the package test. Japanese direction is a writing guide, without a native performance evaluation.
 
+## Reviewing a short excerpt
+
+The Windows build of FFmpeg 7.1 bundled with imageio-ffmpeg 0.6.0 failed the excerpt timing check in `review_moment.py` during release testing. The same tests passed locally with FFmpeg 9.0.2. For this tool, try the verified binary with `--ffmpeg` and recheck the result. The tool rejects an excerpt if the exported frame count, timing or audio presence changes. The executable on PATH takes precedence over the Python fallback.
+
+The optional topic register and local catalogue expect a direct filesystem path. Use the real parent directory if the temporary folder is an alias. Keep private records outside the skill.
+
 ## 中文
+
+**局部看片遇到时间轴报错时**，先核对实际调用的 FFmpeg。Windows 下用 imageio-ffmpeg 0.6.0 随附的 FFmpeg 7.1 复现了片段时序检查失败。可通过 `--ffmpeg` 指定已验证的 FFmpeg 9.0.2 再试。选题库与本地目录清单要求使用真实路径，避开临时目录别名和符号链接。
 
 只写稿无需 Python 或账号。时间数据与证据检查无需 FFmpeg。涉及音视频时先运行 `python scripts/doctor.py`。提示缺工具时列出缺项，继续能完成的部分。`status=passed` 表示请求的技术项目通过，请同时看 `warning_count`、`review_required` 和听审状态。
 

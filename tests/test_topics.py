@@ -48,7 +48,7 @@ class Ledger(unittest.TestCase):
     def setUpClass(cls):
         tmp = tempfile.TemporaryDirectory(prefix="独立 安装 ")
         cls.addClassCleanup(tmp.cleanup)
-        root = Path(tmp.name)
+        root = Path(tmp.name).resolve()
         build(root / "tool.zip")
         with zipfile.ZipFile(root / "tool.zip") as z:
             z.extractall(root)
@@ -57,7 +57,9 @@ class Ledger(unittest.TestCase):
     def setUp(self):
         t = tempfile.TemporaryDirectory(prefix="两间 工作室 ")
         self.addCleanup(t.cleanup)
-        self.base = Path(t.name)
+        # The register requires direct paths, including on runners where
+        # TMPDIR spans a symlink or a Windows short-name alias.
+        self.base = Path(t.name).resolve()
         self.db = self.base / "a.sqlite3"
 
     def cli(self, action, *opts, card=None, code=0, db=None, scope="story"):
