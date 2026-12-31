@@ -8,6 +8,7 @@ import sys
 import tempfile
 import unittest
 import zipfile
+from contextlib import closing
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -177,8 +178,10 @@ class Ledger(unittest.TestCase):
         h2 = self.hold()
         self.assertEqual(h2["ticket"], h["ticket"])
         self.finish(h, "renew")
-        with sqlite3.connect(self.db) as c:
+        # Commit the simulated expiry and release the Windows file handle before cleanup.
+        with closing(sqlite3.connect(self.db)) as c:
             c.execute("UPDATE leases SET expiry=0")
+            c.commit()
         f = self.hold(FOREIGN, "other-task")
         for mode in ("renew", "deliver", "release"):
             self.finish(h, mode, code=1)
